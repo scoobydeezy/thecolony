@@ -1,0 +1,184 @@
+date: '2026-11-29'
+scope: Bounded chat-history recovery for the Acts II and III production pass.
+status: evidence-reviewed
+authority: >-
+  Current user instructions and accepted repository rulings govern, followed by current canonical owners and
+  reconciled source exports. Historical assistant suggestions are not accepted canon merely because they
+  appear in a chat. This record supplies context and production preferences, not replacement mechanics.
+retrieval:
+  method: >-
+    Listed the first 150 active ChatGPT history entries and the archived listing, selected Colony chats by
+    exact title and known IDs, and read sixteen chats with turnLimit 10 and maxOutputCharsPerItem 20000.
+    Reviewed returned user messages and relevant assistant context. Compared applicable statements with
+    current scene/rule/NPC owners and the migration review records.
+  activeListing: Three pages inspected; Colony project entries appeared in the first page. Older listing pages remain available and were not exhaustively enumerated.
+  archivedListing: Empty; no archived chats returned.
+  messageLimit: >-
+    The sixteen reads returned eighty bounded turn records in total. Every page reported nextCursor null and
+    hasMore false, so no older turn cursor could be followed. Most chats exposed five recent turn records;
+    Encounter Design exposed six and Campaign Prop Ideas four. This is not exhaustive historical recovery.
+  truncation: >-
+    The oldest returned assistant architecture review in Plan Act III Structure was truncated, as were two
+    assistant UI briefs in Adding Narrative Threads. Earlier dialogue and source file/image attachments
+    were not exposed. No original token artwork, maps, miniatures, or attached exports were inspected.
+  priorRecords:
+    - sources/remaining-reconciliation.yaml
+    - sources/act-one-production.yaml
+    - sources/design-review.md
+    - ../CONVERSION-REVIEW.md
+    - ../MIGRATION-REVIEW.md
+chats:
+  - { id: 6a562330-d7b8-83ea-9161-f90209f0293e, title: Idea Inbox Framework, turns: 5 }
+  - { id: 6aca3f4b-9484-83ea-a26f-241c3a038d44, title: Plan Act III Factions, turns: 5 }
+  - { id: 6af3323f-53e8-83ea-9351-f66204c376be, title: Plan Act III Structure, turns: 5 }
+  - { id: 6a846526-f644-83ea-b93f-15c5ef460945, title: Encounter Design, turns: 6 }
+  - { id: 6ae0b7b4-8d08-83ea-98c3-3ed836bee8e3, title: Encounter Design Part II, turns: 5 }
+  - { id: 6a63b0ee-7404-83ea-b6e2-d68583aa4559, title: Campaign Narrative Outline, turns: 5 }
+  - { id: 6a8273ec-85d4-83ea-b489-e22b7e47fdd7, title: Campaign Prop Ideas, turns: 4 }
+  - { id: 6a886534-d5f0-83ea-ab17-b93b579e0b02, title: Sketch Goblin Baby Boss, turns: 5 }
+  - { id: 6a67ae69-72d8-83ea-9d18-78d27147d142, title: NPC Design Process, turns: 5 }
+  - { id: 6a74ecfc-7f54-83ea-b2e4-ecc5d2215f57, title: Adding Narrative Threads, turns: 5 }
+  - { id: 6ab3f17e-0498-83ea-a36c-4ce6308379ec, title: Wood Sculpture Description, turns: 5 }
+  - { id: 6a45794e-39c0-83ea-8582-350c4bdc076e, title: General Campaign Discussion, turns: 5 }
+  - { id: 6a650b8f-5340-83ea-b6b6-c6d8b65a4aca, title: Veiled vs Forgotten, turns: 5 }
+  - { id: 6af9f678-ea00-83ea-a5d5-70c65bb585d4, title: Source document audit, turns: 5 }
+  - { id: 6a231078-9ef0-83ea-aef5-80b4a38db3bb, title: GM Scenario Ideas, turns: 5 }
+  - { id: 6a46bada-4cd0-83ea-acf1-100fae4d67c3, title: Faction History and Identity, turns: 5 }
+recoveredUserDecisions:
+  - chat: Idea Inbox Framework
+    message: 3e4c6721-7096-4d4d-a58b-0ada2c7dbb09
+    decision: Veiled should twist reality according to remembered meaning; Evin's size is subjective memory made literal.
+    application: Let a manifestation's behavior and silhouette reveal the mistaken reconstruction; do not merely add generic horror adjectives or invent unrelated powers.
+  - chat: Idea Inbox Framework
+    message: 226fa317-1abc-4e1c-96c4-7b5f6ef6766d
+    decision: Context and Choice are distinct Identity lessons, emerging from the Veiled House and agency themes.
+    application: Witness Me restores circumstances, while Revolutionaries concerns agency; neither should collapse into generic Relationship recovery.
+    supersededDetail: The older five-Keystone model is superseded by the accepted six-Keystone ruling; Dawn Charter supports Choice, Context remains local.
+  - chat: Idea Inbox Framework
+    message: 28f1041c-013b-4519-9495-21f491de6715
+    decision: Identity evidence comes from the world; reusable artifacts improve access without becoming mandatory keys.
+    application: Include local routes to required evidence even when optional Manor investigations or faction access were skipped.
+  - chat: Campaign Prop Ideas
+    message: f316b209-c862-4d08-9f81-3f3734784b77
+    decision: Observer's Map is useful persistent context for factions, people, and places; players may populate it.
+    application: Inventory a map or board and movable labels. It organizes discoveries and relationships without turning the final answer into a board-placement puzzle.
+    optionalFabrication: A magnetic backing and markers were possibilities, not required hardware.
+  - chat: Campaign Prop Ideas
+    message: b8ec9bfa-4b86-491b-b112-f9e87f31cb17
+    decision: User has a 3D printer and laser cutter, was developing a pass-around Engram, and wanted Observer notes and map pieces.
+    application: Separate necessary table functions from optional fabrication; paper cards remain valid substitutes. Do not assume the objects have been completed.
+  - chat: Campaign Prop Ideas
+    message: 8a5a92a9-e668-4427-adca-3194549e9b4a
+    decision: Featureless reflective Face is thematically appropriate because the viewer supplies the Form.
+    application: A small smooth reflective mask suits the central Face prop; do not add a secretly definitive face.
+    tentative: Message 83564af3-0889-4bdf-9894-5d1131b2e844 asks about a hollow-face illusion; this was exploratory fabrication, not a required effect or verified finished object.
+  - chat: Sketch Goblin Baby Boss
+    message: f4bc0251-8c30-4207-ad44-eef32f0076ee
+    decision: >-
+      The Shape of Someone needs six outer single-square plinths for round Totems, one central plinth with
+      the small polished reflective Face, a formless miniature displaying three active tokens, and twelve
+      round Form tokens. Plinths should resemble simple art stands or museum pedestals.
+    application: Use these counts and readable form-state displays in the production inventory; current creature and encounter owners retain mechanics.
+  - chat: Sketch Goblin Baby Boss
+    message: fcebf091-5ac8-4fd4-a348-24af51830f8f
+    decision: The twelve token icons already exist; reference cards should use the same icons, with no numbering necessary.
+    application: Preserve matching icon language across cards, plinths, carried Totems, and the Shape's active slots. The image itself was unavailable.
+  - chat: Wood Sculpture Description
+    message: b2271e92-7abd-4de5-a374-699de8c4c59b
+    decision: Prefer bold simple icons readable across the table over fine detail.
+    orderedRequestedIcons: [antlers, hand, door, eye, butterfly, two-link chain, flame, diamond, hammer, fish, broken chain, childlike smile]
+    boundary: The list refers to an unavailable image; verify exact artwork-to-Form mapping against current owners rather than infer it from position alone.
+  - chat: NPC Design Process
+    message: e5588a53-6cd4-42f1-8a59-30d3beb3d4f9
+    decision: Do not deliberately hint the Observer is an established deity; leave age and background mysterious.
+    application: Silas asks precise sincere questions, can be surprised, and is personally affected by forgotten relationships. No Shyka or Saloc reveal or foreknown solution.
+    owner: npc.silas-venn
+  - chat: General Campaign Discussion
+    message: 5f14e1db-f68d-4f02-856e-fe2598ab7f76
+    decision: Put the possible forgotten-relative PC hook aside until the actual backstories and campaign participation are known.
+    application: Do not install a mandatory PC sibling, inherited Keeper ancestry, or Aletheia lineage in narration.
+  - chat: Campaign Narrative Outline
+    message: db41fa77-4748-49bc-8709-44a3ad61f523
+    decision: On the stopped path, Vara finishes her second Reading but the Book rejects her Name; the eclipse remains and she is not Forgotten.
+    application: Preserve her prior choice and continued presence; the later attempt does not erase the Party's Act I result.
+    currentPlacement: Current Confluence and Observer owners determine exact timing and act boundary.
+  - chat: Campaign Narrative Outline
+    message: 359b096f-3024-43f0-b203-5753b65e3877
+    decision: Faction insight at the Assembly influences its later contribution even if Darkwing did not personally solve that faction's crisis.
+    application: Track what a faction actually learned separately from whether the Party likes it and whether its people or Assets survive.
+  - chat: Encounter Design
+    message: 01445c9a-c821-4279-9f75-45e9ea7a23ff
+    decision: Act II reveals blind spots; faction resolution can continue into Act III instead of requiring every faction to finish its arc by Confluence.
+    application: Confluence brings learned beliefs into implementation, not a universal reconciliation or verdict.
+  - chat: Encounter Design
+    message: 2070de98-db31-427a-93c7-5e9db40df503
+    decision: Totality has a brief eerie silence followed by simultaneous alarms, including the Broken Bell, EGRESS, and the impossible Milltown flood.
+    application: Shift from choosing investigative leads to choosing responses and delegates. Current Totality owner supplies the exact signals and quiet-front timing.
+  - chat: Plan Act III Structure
+    message: afe1fc7f-0277-417a-a2be-8310be93a6c3
+    decision: Retain Act III title The Reckoning, call its Old Town encounter Sunny, and call the earlier encounter Old Town.
+    application: Use current scene names consistently on preparation cards and table inventories.
+    supersededDetail: Proposed visit-order outcome ceilings and old pressure suggestions do not override current encounter deadlines and rule.act-three-fronts.
+  - chat: Plan Act III Structure
+    message: 575f9953-a6af-4a68-aa36-45c90ae42bfd
+    decision: >-
+      Five front outcomes establish EGRESS, Dawn, Shattered, Witnesses, and Cult operational capability.
+      Perrik's decision to stay depends primarily on his relationship with the Party; Claims Registry
+      access matters secondarily. Kelda's role similarly depends on her personal choices and relationship.
+    application: Do not add Aspis or Order fronts or make their headquarters an automatic gate on personal aid.
+    spelling: The chat's Kenda is treated as the current canonical Kelda, not a new character.
+  - chat: Plan Act III Structure
+    message: a95e27a1-6d65-44b6-b788-b5e031923332
+    decision: Hall and Pilgrim's Rest need playable encounters so all five fronts support real choices and delegation.
+    application: Prepare every front even though the Party may attend only a subset. Direct attendance is not automatic success.
+  - chat: Plan Act III Factions
+    message: 22a078e9-ddf9-4e58-9398-f2f5f2935ab4
+    decision: Unchampioned Act III goals intentionally leave choices about support and priorities; earlier completed goals can free champions.
+    application: Check actual champion availability instead of silently supplying an ideal delegate for every front.
+  - chat: Plan Act III Factions
+    message: 075899df-2db3-4c23-acf5-f992a2110282
+    decision: Conditions replace old goal World State fields and can be triggered by goals, entities, or manual Events.
+    application: Follow current app capabilities; do not invent another parallel status sheet or apply a consequence twice.
+  - chat: Encounter Design
+    messages: [ea315bb5-4a29-4e21-8850-cd2634f3675f, 65cd89b7-b65c-46d1-8b9f-644b7672baf6]
+    decision: The Burden deserves a standalone operational owner; universal rules and narrative summaries should point to it instead of duplicating its details.
+    application: Preserve the repository's existing finale encounter/phase/rule ownership and phase handoffs; production aids summarize tracked state and link owners.
+  - chat: Veiled vs Forgotten
+    messages: [e1d262b6-43ec-4e34-8d4a-df2748dc53c2, 049bcc72-e247-42d0-8c79-01f69bd864e3]
+    decision: The finale becomes more truthful through successive reconstructions, with Aletheia and the entire Book's inheritance at its center.
+    application: Describe each phase's changed false conclusion; Aletheia is not a newly introduced villain. Current Wound/Composite/Echo/Chorus order and local evidence routes govern.
+supersededOrUnaccepted:
+  - Historical five-Keystone and universal double-lock suggestions are superseded by current six-Keystone and viable Identity-path rules.
+  - Historical Inherited Pressure boss modules and nine-condition Totality boards are retired; current front outcome, Pressure, and capability share one record.
+  - The early Hall archive-triage and Open Door room-management concepts were assistant proposals; current Tangled Web and Open Door own their developed procedures.
+  - Automatic first-visit Stable, second-visit Damaged, third-unavailable suggestions are not current universal rules; use actual capability, prior damage, and announced deadlines.
+  - A prior outline let Vara become Forgotten at Confluence; the explicit later user correction rejects that result.
+  - An assistant suggestion to rename Act III The Burden was rejected; The Reckoning is the act, The Burden is the finale.
+  - Serevan as a secret Duskwood conspirator and Tarn as his agent remained tentative; do not add them as reveal facts.
+  - Observer deity identities, foreknowledge, PC forgotten-relative hooks, and a compulsory magnetic or hollow-face prop were not settled canon.
+sceneContextCoverage:
+  - scenes: [event.the-morning-after, event.the-manor]
+    context: Campaign Prop Ideas supports persistent Observer map and later Pépé evidence packet; current branch owners supply the actual opening and discovery sequence.
+  - scenes: [event.the-broken-bell, encounter.old-town]
+    context: Plan Act III Structure confirms the name Old Town; current owners supply the original route mechanics because its full design discussion was not exposed.
+  - scenes: [event.the-thin-place, encounter.the-shape-of-someone]
+    context: Direct recovered physical-kit and icon decisions, reflective Face concept, and the general remembered-meaning principle.
+  - scenes: [event.the-institute, encounter.playing-for-keeps]
+    context: Prop Ideas supports a pass-around Engram; returned chats do not expose the full Memory encounter design. Current owners govern identity, participant knowledge, and procedure.
+  - scenes: [event.the-way-out, encounter.revolutionaries]
+    context: Idea Inbox directly distinguishes Choice as agency; no detailed tunnel staging recovered from returned excerpts.
+  - scenes: [event.the-veiled-house, encounter.witness-me]
+    context: Idea Inbox directly distinguishes Context from Relationship; current chapter owns house sequence and evidence.
+  - scenes: [event.the-confluence, event.the-observer]
+    context: Direct user correction preserves living Vara after Book rejection; Act II insight need not finish faction arcs; Observer remains sincere and non-omniscient.
+  - scenes: [event.eclipse, event.totality]
+    context: Simultaneous-alarm genre shift and current five-front structure; no revival of the nine-condition board.
+  - scenes: [encounter.sunny, encounter.the-breach, encounter.milltown, encounter.the-tangled-web, encounter.the-open-door]
+    context: Direct five-front and delegation decisions; full individual design conversations are not exposed in these recent excerpts. Use current encounter procedures and one outcome per front.
+  - scenes: [encounter.the-burden, event.aletheia, event.the-light-remains]
+    context: Standalone finale ownership, successive truthful reconstruction, faction contributions, and player-constructed answer. Current finale owners supply dialogue facts, phase mechanics, Host reunions, and ending conditions.
+productionUse:
+  - New read-aloud, response cues, reference cards, and schematic staging must be labeled in the production ledger as authored connective material rather than recovered chat quotations.
+  - Cross-check dialogue against current NPC overview, personality, motives, blind spot, pressure response, and relationships; this history record does not replace them.
+  - Keep the true historical constraints while allowing player Acceptance to express meaning; do not force a scripted philosophical answer.
+  - Physical assets mentioned as already designed in chat are not assumed present in the repository without inspecting the actual file.

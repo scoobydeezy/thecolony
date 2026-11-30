@@ -1,0 +1,70 @@
+date: '2026-11-29'
+scope: Act I introductions compared with canonical character, faction, thread and setting entries.
+authority: >-
+  Existing canonical owners govern. This pass changes scene presentation and GM continuity guidance, not
+  NPC biographies, faction doctrine, encounter statistics, Trust, branching or the source exports.
+method: >-
+  Read the seven faction descriptions, Act I character profiles and relationships, relevant thread entries,
+  Everyday Life and Traditions, and Promises and Threads; compare against all nine production scene pages.
+  The new small exchanges are authored staging, not quotations recovered from campaign history.
+findings:
+  - owners: [npc.perrik-tallow, faction.aspis, thread.pepe-sylvya]
+    gap: The helpful administrator risked making Aspis wholly benevolent and detached from its practical leverage.
+    revision: A delivery brings Perrik's precise competence into view; guarantees, receipts and fees remain part of helping.
+  - owners: [npc.vara-cairn, thread.bad-maps, thread.the-missing-father]
+    gap: The map dialogue leaned toward replacing errors, and did little to show usefulness as the price of belonging.
+    revision: Vara preserves old marks beside corrections, offers work before accepting care, and handles the compass with unexplained familiarity.
+    boundary: No father named, new ancestral inscription, or universal map-to-Identity solution supplied.
+  - owners: [npc.uldren-harthwright, npc.celia-harthwright, faction.witnesses, thread.the-first-witnesses]
+    gap: Competent helpers lacked their shared domestic life and the limits of humane administration and preservation.
+    revision: Uldren directs questions to Vara while rearranging ceremony; the spouses exchange ordinary care; Celia preserves provenance but initially reaches for archival housing.
+    boundary: Marriage is not a mystery; the historical Witnesses incident is not prematurely explained.
+  - owners: [npc.gressa-peakwalker, faction.fractured, thread.the-cloth-toy]
+    gap: Gressa first appeared principally as the endangered mother needed to trigger the Incursion.
+    revision: Her merchant background appears in an ordinary counting correction; neighbours feed her while avoiding an unanswered question.
+    boundary: No new permanent NPC relationship, adult-son knowledge or required survival outcome.
+  - owners: [npc.kivren-quozot, faction.shattered, thread.the-reckoning-is-coming]
+    gap: A generic visitor did not give players the distinctive face or behavior needed for later recognition.
+    revision: Pale eye patch, object wrapping, absorbed interest and attention to exits precede any ideological defence.
+    boundary: No automatic identification of the faction, forced escape or confession.
+  - owners: [npc.kelda-varruk, npc.serevan-ilvar, faction.order-of-theia, thread.the-reading]
+    gap: Operational and institutional authority needed distinct everyday expressions and knowledge limits.
+    revision: Kelda clears exits and records rescues accurately; Serevan waits for treatment and sets terms quietly; their pressure responses recur at the Reading.
+    boundary: Kelda does not know the concealed cost; compassionate behavior does not change Serevan's mechanical opposition.
+  - owners: [npc.veyra-kess, npc.orlombuthalde-nix, faction.egress-institute, thread.egress]
+    gap: The production dialogue had Veyra spontaneously seek informed agreement, softening the established institutional blind spot.
+    revision: Veyra announces the next procedure; Gressa asks about leaving; Nix provides comfort and methodological honesty without accepting consent as a veto.
+    boundary: The read-aloud does not perform the transfer; Gressa and the Party retain an actual opportunity to respond.
+  - owners: [npc.tarn, faction.cult-of-the-unknown, thread.the-face-of-the-unknown]
+    gap: A competent forest guide alone did not introduce the Cult's genuine hospitality or Tarn's distinctive consent blind spot.
+    revision: Prepared guest room, route maintenance, practical return arrangements, listening to experience, and the plain sword establish the approach.
+    boundary: No forced offering, mandatory Pilgrim's Rest detour, Maelyn history dump or early Face solution.
+  - owners: [npc.miriel-stoutfoot, npc.julian-arrett, faction.dawn-assembly, asset.dawn-charter, thread.the-dusk-of-the-dawn]
+    gap: The first conversation began with an abstract agency question before demonstrating civic competence.
+    revision: A resident's unfinished repair, the work list, public credit and a working revised Charter precede a request for the Party's actual findings.
+    boundary: No free Keystone acquisition, manufactured historical Charter wording, or change to the faction side-choice requirement.
+colony:
+  owner: docs/setting/everyday-life.md
+  continuityOwner: docs/running/promises-and-threads.md
+  ordinaryUses:
+    - The Open Place seats a visitor in the Clearing House.
+    - The Second Portion reaches Gressa as useful food, without resolving her isolation.
+    - The Spare Hand appears through an apprentice already able to take over work.
+    - The Unfinished Likeness is an optional ordinary portrait composition at the House.
+    - Objects in passage supply the social background to a possession without remembered provenance.
+    - The Resting Stroke and The Light Remains recur only where people use them naturally.
+  limits:
+    - Choose a few details and reuse what the players actually noticed; do not perform every custom in each scene.
+    - No authoritative hidden origin for a custom, no claim that all old belongings are Sources.
+    - Residents have daily work, humor, impatience, disagreement and care beyond the campaign mystery.
+    - Actual Colony Turn changes and played consequences override repeatable scene dressing.
+    - Skipped routes do not grant character knowledge or require another NPC to deliver their exposition.
+supportingChanges:
+  - Preparing Act I gains an introductions/callbacks matrix and guidance on ordinary speech and place continuity.
+  - Campaign Record gains a small noticed-detail and pressure-response record.
+  - Component inventory names Nix as one existing staff marker and preserves both versions of Vara's map.
+validation:
+  sourceAwareCheck: 'Pass: 381 entities, 236 Markdown files, 17 migration concepts.'
+  gmBuild: '425 pages; 188014 internal links checked; 877 files clean, including 259 private snippets.'
+  designerBuild: '444 pages; 200813 internal links checked.'
+  scope: 'Presentation and continuity only; no encounter mechanics or application code changed in this follow-up.'

@@ -30,6 +30,8 @@ readiness:
 inventory:
   - id: inventory.book-of-names-prop
     note: The countdown. Turn one page per Read a Name-Page.
+  - id: inventory.act-one-the-reading-kit
+    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 4 — Eclipse
@@ -38,7 +40,7 @@ provenance:
 ---
 
 :::design
-Representative section for the vertical slice, compiled from :cite[Encounters §5]{doc=encounters anchor=5-the-reading--ritual-chamber} and the Vara Trust, Appeal and Book Clock material in :cite[Creatures]{doc=creatures anchor=vara-trust-and-appeal}. Kelda's Tactical Priority and nonlethal default moved here from her stat block (ruling 2026-11-17). Not yet written as finished prose.
+Compiled from :cite[Encounters §5]{doc=encounters anchor=5-the-reading--ritual-chamber} and the Vara Trust, Appeal and Book Clock material in :cite[Creatures]{doc=creatures anchor=vara-trust-and-appeal}. Kelda's Tactical Priority and nonlethal default moved here from her stat block (ruling 2026-11-17). Production narration, map brief and execution checklist added 2026-11-29; encounter values remain unplaytested.
 :::
 
 :::gm-note
@@ -48,6 +50,36 @@ The Reading is the climax of Act I's relationship with :ref[Vara]{#npc.vara-cair
 
 The Order does not need to defeat the Party. It needs the Reading to finish.
 :::
+
+## GM Preparation
+
+**Pack:** [M5 chamber and P7 Book](/docs/act-1/components/), all five supporting combat profiles, six principal NPC/guard tokens, the Resolve counters, one Appeal marker per PC, and the [Reading worksheet](/docs/act-1/campaign-record/#reading-worksheet). Check both possible Morning After branches before play. Put only player-safe evidence on the table.
+
+Calculate Trust, the lock, Agency Stance, Appeal DC and starting Resolve before initiative. Recover one specific shared moment from the campaign record for Vara to recognize. List one distinct reason to continue for each Resolve point; for a larger party, add reasons grounded in her actual experience rather than repetitions of “duty.”
+
+Confirm where the access plan lets the Party stand and whether the rite has begun. Use the map brief's front-pew observation position for a timely, unopposed arrival. A late arrival retains elapsed pages; an early arrival creates room to speak before the clock. Do not start three pages ahead merely to punish a conversation the GM invited.
+
+### At the Threshold
+
+For an arrival before the first page:
+
+:::read-aloud
+The stair opens into a long chamber lined with pews. At its far end, shafts of daylight cross a circular dais. Their pattern repeats the great symbol set into the floor.
+
+Vara stands before an open book. Uldren is beside her. Serevan watches the approach, and Kelda takes her place in the aisle.
+
+Vara smooths a fold in her sleeve with her thumb. When she notices you, the movement stops.
+:::
+
+If play established another small anxious habit, use it instead. Let an early greeting happen. Vara can explain why she intends to read and hear a sincere concern. If that conversation materially changes whether she begins, honor it; the Book clock exists only while a Reading is actually underway.
+
+### Familiar People in a Different Room
+
+Uldren puts water within reach, as he did at the House, and checks with Vara before adjusting anything she is wearing. Kelda inspects the side approaches and moves an obstruction from a route someone might need in an emergency. Serevan waits until Vara has finished drinking before giving the next instruction. These are the same habits of care the Party has already seen, now making the ritual possible.
+
+Use one callback the players actually noticed. The parting “The light remains” can reach them from the procession as they descend; a ceremonial recitation can leave the familiar resting stroke. Do not add a new ominous verse or have every NPC repeat the phrase. The people upstairs still expect to finish their work, share a meal, and see another day because this ceremony is being performed.
+
+Vara's humour has fallen away under pressure. She can recognize a private joke or a kept promise without being talked out of the Reading by the mere mention of it. Let her ask about someone the Party helped if that relationship was established. That person is one reason the Colony matters to her, not a cue for an NPC speech about sacrifice. When the argument becomes urgent, Serevan grows gentler and more absolute; Kelda gives shorter orders; Uldren attends to what Vara is choosing. Preserve those different responses even when all three stand on the same side of the room.
 
 ## The Ritual Chamber
 
@@ -67,7 +99,7 @@ The room's tactical grammar:
 - **Dais:** Vara, Uldren, the Book, and the ritual's fixed Keeper position.
 
 :::design
-Open design: final visual dressing and exact opening placements can still move during map production. The topology must stay: the Party approaches from the nave; Kelda makes the direct route costly; side aisles and pews give alternate access; Serevan works behind the front line; Uldren stays close to Vara; the Book and dais remain the focus.
+The production map brief fixes a usable default observation position and defender layout. Illustrated map production can preserve that geometry while adding visual dressing. Actual access, reconnaissance and late arrival supersede the default positions.
 :::
 
 ## Opening State
@@ -132,6 +164,24 @@ The twelfth page ends the inherited names and holds the space where Vara writes 
 
 The four-page ceiling exists mainly for the free page a critically failed Appeal can cause.
 
+## Running the Clock in View
+
+Before the first contested action, explain the practical choices: appeal to Vara, interrupt her ability to read, or make space to do either. Explain the two-action Appeal and usual once-per-character limit. The players should not discover the action cost after spending their turn trying to speak.
+
+When a page is read, turn the prop and announce the completed count. Mark pages since the start of Vara's current turn separately; reset that count at the start of her next turn. A critical-failure free page uses the same four-page ceiling. Do not advance the Book for real-world discussion, long player speeches, GM rules lookup, or an atmospheric eclipse cue.
+
+Use these short cues **when the corresponding page count is reached**. They show the same clock; they do not cause additional advances or conditions.
+
+| Completed pages | Observable change |
+|---:|---|
+| First page | Vara's voice steadies around a life she is discovering as she reads. The first line of sunlight narrows. |
+| 3 | The room's bright pattern has begun to lose its edges. Vara pauses between names as though reluctant to leave each one. |
+| 6 | Daylight has thinned across half the dais. Uldren follows Vara's face rather than the page. |
+| 9 | The chamber darkens. Serevan's attention sharpens on every interruption. Vara is close to the final page. |
+| 11 | Only the final page remains. Say so plainly; do not hide the remaining opportunity behind atmosphere. |
+
+Vara can convey the human weight of what she reads without reciting a fabricated canonical list: someone raised a child, kept an appointment, worked, worried, and mattered. Her growing recognition supports her willingness to continue. Reading is not a magical personality switch that makes all previous conversation irrelevant.
+
 ## Handling the Book
 
 The Book is fixed at the lectern during this encounter.
@@ -172,6 +222,22 @@ The character makes a meaningful argument directly to Vara: a **Diplomacy** chec
 - **Critical Failure** No change to Resolve. If Vara has read fewer than four pages since the start of her current round, she immediately reads a Name-Page as a free action.
 
 When Resolve reaches 0, Vara chooses to stop the Reading.
+
+## Giving an Appeal Its Meaning
+
+Ask the player which reason or fact the character is addressing. A fluent speech is not required; a concise statement of intent and evidence is enough. Connect circumstance bonuses to concrete relevant evidence under the action above, not to how much the GM likes the performance.
+
+Vara's responses can keep the argument specific:
+
+- **Responsibility:** “If I stop, what happens to everyone outside?” An honest admission of uncertainty can accompany a real plan; do not require a proven final solution in Act I.
+- **Commitment:** “You asked me to look. I did. I am looking at them now.” Respecting her choice does not mean agreeing with it.
+- **Burden:** “If I put it down, somebody still has to carry it.” Evidence that the inherited method is incomplete matters; denying every cost does not automatically reassure her.
+
+When an Appeal succeeds, remove Resolve and show the affected reason weakening. On a failure, she can understand the point without accepting it. On a critical failure, narrate her renewed attention to the Book only if the rules permit the extra page. Do not add an additional page because the speech was insulting or the Order is impatient.
+
+Uldren listens to her. When she voluntarily stops, announce his changed position immediately: “Then we're leaving.” This is automatic under the scene, not another Diplomacy check. Serevan's continued opposition does not undo her decision or restart the Book.
+
+If the Party restrains or incapacitates her, apply the ordinary effects and keep the current page. Temporary inability to read is not a voluntary decision and does not by itself settle the confrontation. Do not label the strongest branch merely because the Party used a nonlethal method.
 
 ## Player Leverage
 
@@ -220,6 +286,40 @@ Vara is forgotten by the Colony and by the Party's characters. The players remem
 :::
 ::::
 
+## Closing Narration and Campaign Handoff
+
+Choose the ending that actually occurred. Finish any continuing confrontation using the living characters' intentions and positions; do not remove opponents or evacuate Vara automatically because a box below applies.
+
+**When Vara chooses to stop:**
+
+:::read-aloud
+Vara's hand stays above the next page. She looks away from it, toward the people asking her to leave.
+
+“I don't know what happens next.”
+
+Uldren moves beside her. “Then we find out.”
+
+She steps away from the lectern.
+:::
+
+**When the Party prevents completion against her choice:** describe the successful restraint or denial actually used. If she is conscious and able to speak, she asks, “What are we going to do with what is still here?” Give her anger, fear or uncertainty room in the aftermath. Do not narrate gratitude as the automatic reward for survival.
+
+**When the final page is completed:**
+
+:::read-aloud
+She writes the last name in the space waiting at the end of the Book.
+
+The narrow light above the dais opens. Someone beside the lectern draws breath to speak, and does not.
+
+The Book remains. The ceremony has ended. There is a place in the room no one can explain.
+:::
+
+Then state the player/character boundary out of character: the players remember Vara; the characters no longer consciously remember her. Ask them to preserve the ache, habits and material consequences without using player memory as a recovered identity. Do not destroy their real notes or treat a forgotten relationship as permission to rewrite every unrelated event.
+
+Carry one ordinary detail into the aftermath rather than inventing a tableau in which everyone instantly understands the loss. An object genuinely left behind is handled according to its actual custody; someone still has a meal to deliver or a doorway to clear. The Colony continues doing things that helped before. Let the Morning After reveal what those habits now preserve or conceal. On a stopped path, keep those same people and practical obligations present; disagreement over the rite does not make the whole town a hostile crowd.
+
+For either stopped outcome, describe the eclipse recoiling as established by the branch, while keeping the unresolved Weight and political conflict real. Record Vara's choice, who remains alive or injured, custody of the Book and other objects, agreements broken, and whether the chamber is still contested. Move to :ref[The Morning After]{#event.the-morning-after} when the immediate confrontation has actually resolved. Run the next Colony Turn at the next session boundary, not as an extra ritual consequence.
+
 ## Supporting Combat Profiles
 
 - :ref[Vara at the Reading]{#creature.vara-cairn}
@@ -228,3 +328,14 @@ Vara is forgotten by the Colony and by the Party's characters. The players remem
 - :ref[Order Chamber Guard]{#creature.order-chamber-guard} (two)
 
 The chapter owns Trust, Appeal, and the Book clock. These profiles own individual actions and reactions. Keep any successfully completed pages when the rite is interrupted; do not restart the clock to prolong the encounter.
+
+
+## Production Layout
+
+Map specification: :ref[Ritual Chamber Floor]{#map.ritual-chamber-floor}. These are the encounter's default keyed positions; actual play takes precedence.
+
+Use a **100-foot-long nave**, **60 feet wide**, opening into an **80-foot-wide northern cross arm**. Put the dais in the final 20 feet, the lectern at its centre, and the stair entrance at the southern end. Two banks of pews flank a 10-foot central aisle; leave side aisles and cross passages. State which pews provide cover and require movement over them before initiative. Do not assign invented damage or checks to ordinary furniture.
+
+For an unopposed arrival, let the Party take the positions its access agreement allows before the rite. The default observation position is at the front pews, **30 feet south of the lectern**, not at the far entrance. Vara stands at the lectern; Uldren is adjacent; Serevan is 10 feet behind and to one side. Kelda holds the central aisle between observers and dais; one guard covers each side approach. If the Party arrives after the rite starts or fights its way in, use its actual position and pages already completed. Do not reset either to recreate the default.
+
+The concealed wall behind the dais belongs on the GM layer only. This first Reading does not need a player label for Crescent Island.

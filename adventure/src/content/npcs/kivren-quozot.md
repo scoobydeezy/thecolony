@@ -74,6 +74,10 @@ Their first operation reveals a genuine forgotten relationship through an act of
 
 Animated and intellectually delighted by dangerous patterns until attention turns directly toward them. Their body is always preparing to flee even when their mouth is still asking questions. Insight and irresponsibility should remain equally visible.
 
+## Voice at the Table
+
+Use the David Dastmalchian inspiration for watchful stillness broken by sudden, eager explanation. Their attention moves between the listener and an exit. Let a half-finished justification become a very precise observation when someone engages the idea. Do not use a sinister laugh or let nervousness excuse the harm they chose to expose others to.
+
 ## Pressure Response
 
 Their intellectual confidence collapses into physical flight. Once escape is impossible, excitement rapidly returns if someone engages the underlying idea.

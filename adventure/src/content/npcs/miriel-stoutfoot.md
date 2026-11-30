@@ -85,6 +85,10 @@ Their arc tests whether reform can survive its own political success. When Dawn 
 
 Earnest, capable, and more comfortable with a petition than a platform. Speak in concrete processes, responsibilities, and consequences. Their idealism is durable because it has learned how much paperwork meaningful participation requires.
 
+## Voice at the Table
+
+Use the Amy Poehler inspiration for brisk civic energy, prepared follow-through and occasional impatience with an avoidable practical failure. She knows who agreed to do the work and wants an actual date. Let enthusiasm emerge in quick specifics, then narrow to a firm demand when someone evades responsibility. She speaks to the person who must carry out the promise, rather than performing Julian's version for an audience.
+
 ## Pressure Response
 
 Restraint becomes firmness. They stop mediating personalities and name the promise, procedure, or consequence that cannot be negotiated away.

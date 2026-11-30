@@ -21,6 +21,9 @@ links:
   - asset.hall-of-remembrance
   - asset.ledger
 status: draft
+inventory:
+  - id: inventory.act-three-the-tangled-web-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -35,6 +38,25 @@ provenance:
 ## At the Table
 
 **Objective:** protect the Ledger and establish true provenance. **Puzzle:** the original Focus plus exactly three historical heirlooms; four staged performances advance the Spider’s new craft. **Truth:** 02 teacup, 03 thimble, 04 key. **Counterfeit:** apparent Dispersal is voluntary withdrawal; persistent webs betray it. **Actual foe:** a level-20 entity, not a routine fight.
+
+
+## GM Preparation and the First Performance
+
+**Production layout:** use a 240-by-80-foot gallery crop with its long axis west–east. Place the testing plinth at the center and mark the 100-foot radius. Keep the unused candidates in the outermost 15 feet at either end, beyond that radius; use side passages if the actual Hall arrangement requires them. Celia's desk is at the eastern end. Stage two defenders on each side of the central manifestation and the neutral routines in distant alcoves. Keep routes to the holdings and desk open enough for the actual miniatures. This authored extension is a tactical schematic, not a change to the city's surveyed geography.
+
+Prepare four Witness defender tokens, Celia, the Spider, four neutral manifestations, the separate devotional Focus, twelve candidate objects/cards, and the four existing player-only document exports. Keep the correct trio and craft progress off player cards. Use a measured gallery with holdings beyond the 100-foot test radius; Act I's small Hall crop is insufficient for this operation.
+
+:::read-aloud
+The defenders are watching the center of the gallery. Between the displays, an enormous black leg bends, then folds away. Celia has the Ledger open at her desk. She keeps one finger on a line while reaching for another page. “Oh, good. Come round this side, please. Twelve possibilities. I've checked them. I'd very much like another pair of eyes.”
+:::
+
+Let the opening web attack occur under the scene's stated sequence, honoring immediate player interventions rather than granting cutscene immunity. Give Celia's field procedure through her desk if she cannot speak. Her work is competent and incomplete; she did not collect twelve random objects. The web remaining during the apparent Window is visible evidence. Mention it without naming the deception for the players.
+
+The Spider is amused and attentive, not a cackling deity. **“She was being very careful. You may finish.”** She can draw attention toward a true but unhelpful relationship—several objects share a worksite—without falsifying a record. If challenged about the enduring web: **“Would you prefer I let them fall?”** Her response evades the physical contradiction; it does not explain it away mechanically.
+
+Present the documents together, then help players navigate actual references when they ask. Print the existing records, not an abbreviated three-object answer key. Give time to inspect evidence; four formal performances are not four arbitrary six-second reading intervals. Warn about the consequences of cutting web before resolving an attempt.
+
+**Record:** selected trio, whether all other candidates are excluded, valid submitted tests, craft progress, defender state, decoded conventions, Focus custody, the new object's existence and carrier, and the Ledger's actual front condition. Restoring the craftsperson or preserving the Ledger does not retroactively unmake an independently completed object.
 
 ## Reference and Handouts
 

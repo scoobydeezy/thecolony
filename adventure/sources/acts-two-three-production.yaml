@@ -1,0 +1,150 @@
+date: '2026-11-29'
+scope: GM production pass for all Act II and III scenes and the four Burden phase chapters.
+status: compiled
+authority: >-
+  Current user decisions and canonical repository owners govern. The twelve reconciled source documents
+  supply the campaign outline; Campaign Synopsis is retired. Historical assistant proposals do not become
+  canon by appearing in a recovered chat. Source exports and live app state were not edited.
+evidence:
+  canonicalOwners:
+    - BOOK-STRUCTURE.md ownership and scene conventions
+    - Current Act II and III events, encounters, four Burden phases and act overviews
+    - Linked NPC summaries, personalities, blind spots, portrayal notes and pressure responses
+    - Act III Front Outcomes, Book handling, Identity, Anchoring and Source owners
+    - Existing Act I preparation, campaign record and Introduction app checklist
+    - GM Design Guide planning principles
+  historyRecord: sources/acts-two-three-history.yaml
+  historyLimits: >-
+    A dedicated context agent retrieved sixteen relevant chats, including Idea Inbox and prop discussions.
+    Eighty bounded turn records were available. Reads reported no older cursor; some assistant messages
+    were truncated and attachments were unavailable. This is additional context, not exhaustive recovery
+    of the original design conversations. The history record identifies exact messages and superseded ideas.
+  authoredMaterial: >-
+    Read-aloud, dialogue, practical cues, worksheets and staging in this pass are newly authored adaptations.
+    They are not transcripts, recovered quotations, or claims of user-approved physical geometry.
+coverage:
+  actTwoEvents: [the-morning-after, the-manor, the-broken-bell, the-thin-place, the-institute, the-way-out, the-veiled-house, the-confluence, the-observer]
+  actTwoEncounters: [old-town, the-shape-of-someone, playing-for-keeps, revolutionaries, witness-me]
+  actThreeEvents: [eclipse, totality, aletheia, the-light-remains]
+  actThreeEncounters: [sunny, the-breach, milltown, the-tangled-web, the-open-door, the-burden]
+  finalePhases: [the-burden-phase-1, the-burden-phase-2, the-burden-phase-3, the-burden-phase-4]
+  commonAdditions:
+    - Preparation, reveal order, GM narration and dialogue where characters speak
+    - Observable behavior, evidence delivery, refusal and intervention guidance
+    - Actual availability, knowledge, relationships, custody and consequences to carry forward
+    - Linked scene kit with counts, substitutes and preparation in the act component inventory
+  actGuides:
+    - docs/act-2/preparing-act-2.md
+    - docs/act-2/components.md
+    - docs/act-2/campaign-record.md
+    - docs/act-3/preparing-act-3.md
+    - docs/act-3/components.md
+    - docs/act-3/campaign-record.md
+characterization:
+  - person: Vara, Uldren and Marek
+    handling: Retain actual Reading branch and consent; practical care and map corrections never decide for Vara.
+  - person: Perrik and Kelda
+    handling: Competent crisis work; Registry support and Kelda's allegiance remain separate from the five front scores.
+  - person: Damaris, Kivren and Tavia
+    handling: Distinct provenance, caution and political aims; exposing abuse does not itself repair its consequences.
+  - person: Tom
+    handling: Specific place and task knowledge despite Name-fracture; no premature Sundara revelation or automatic cure.
+  - person: Maelyn and Tarn
+    handling: Service and practical protection reveal limits around willingness, readiness and authority.
+  - person: Orlo and Veyra
+    handling: Procedural precision and urgency preserve intentional experimentation and the distinction between validation and consent.
+  - person: Miriel and Julian
+    handling: Family history and promises differ from public certainty; actual participants and relationships govern their aid.
+  - person: Celia
+    handling: Clinical precision and protective custody do not guarantee recovered Context or truthful identity.
+  - person: Silas
+    handling: Precise, attentive and implicated; no omniscient mastermind, final answer, or deity-identification clues.
+  - person: Serevan and Aletheia
+    handling: Quiet compassionate authority versus a practical person who made a choice; no protected monologue or final philosophy check.
+  - person: Pépé, Willow and Portia
+    handling: Sparse summaries remain sparse; use established relationships and Company roles without inventing elaborate biographies.
+components:
+  sceneKits: 24
+  newMapBriefs: 12
+  newHandouts: 4
+  delivery: >-
+    Inventories and schematic briefs specify what to assemble. They are not finished artwork, fabricated
+    props, a complete miniature collection or evidence of physical playtesting. Fabrication remains designed.
+  maps:
+    - old-town-cemetery
+    - pilgrims-ritual-floor
+    - engram-vault-board
+    - dawn-extraction-faceoff
+    - veiled-house-hearth
+    - occlusion-containment-plan
+    - milltown-rescue-board
+    - hall-totality-gallery
+    - burden-monument-arena
+    - burden-ruined-chamber
+    - burden-memory-strip
+    - burden-succession-bank
+  handouts:
+    - id: handout.manor-map-annotations
+      ownership: Six lead transcriptions; questions and damaged OCC notation without GM solutions.
+    - id: handout.vault-comparison-catalog
+      ownership: Existing five quarantine labels and eighteen authentic candidates moved from encounter to handout; Institute links to this owner. Hidden matching key remains GM-only.
+    - id: handout.house-waypoint-observations
+      ownership: Printable observations adapted from six keyed rooms; reveal room by room, keeping the historical answer and score private.
+    - id: handout.carrying-the-weight
+      ownership: Final agreement worksheet, without an additional ritual, test, mandatory sacrifice or living-Anchor requirement.
+  recoveredPropPreferences: >-
+    Shape uses six outer single-square plinths and a seventh central plinth, a polished reflective Face,
+    three active slots and twelve round Form tokens. Existing symbols should match cards and tokens;
+    unavailable original artwork is not claimed as reproduced. The Observer's map remains a persistent
+    contextual prop rather than a compulsory finale puzzle.
+authoredStagingDefaults:
+  - scene: The Shape of Someone
+    staging: 80-foot-square floor; station centers roughly 30 feet from the Face; 15-foot-square control zones around single-square plinths.
+  - scene: Playing for Keeps
+    staging: Existing seven-node/eighteen-connection topology; proposed 20-foot outer rooms and labelled 30-foot corridor sections; diagram crossings are not junctions.
+  - scene: The Tangled Web
+    staging: 240-by-80-foot gallery with central test plinth; outermost 15-foot holding areas lie outside the existing 100-foot radius.
+  - scene: Burden Phase II
+    staging: 80-by-60-foot ruined chamber, central dais and actual rear tunnel approach.
+  - scene: Burden Phase IV
+    staging: 80-foot-square riverbank crop; four Captains roughly 25 feet from the central confrontation, with Host arcs behind.
+  - scene: Other boards
+    staging: Preserve existing cemetery, Milltown, Monument and Memory dimensions; use zone or topology diagrams where no fixed tactical geometry is established.
+stagingReview: >-
+  These local staging defaults make preparation concrete. Check base fit, movement, sightlines and pacing
+  before play. They do not establish a surveyed city map or replace existing encounter and Source rules.
+continuitySafeguards:
+  - Six Keystones including Dawn Charter; Context does not gain a seventh object.
+  - Optional Act II routes never become finale permission gates.
+  - Stopped-path second Reading completes and is rejected during the Assembly; Vara remains living.
+  - Observer ends Act II on both branches; eclipse timing follows the established branch.
+  - Five fronts have one result each; prior caps, Pending state, separate side effects and actual delegates persist.
+  - No new global round clock or automatic penalty for visiting a front third.
+  - Lock actual finale contributions; Phase III correctly allows zero, one or two Memory Frames.
+  - Living, absent and dead NPC states persist; use the established Exceptional Continuity case if needed.
+  - Sundara is separate from the four Keeper companies; fallback does not retroactively award a front result.
+  - Final agreement must be viable before the Final Reading; no additional final test.
+appInstructions:
+  - Reuse the implemented Sessions workflow and campaign-wide Colony Turn checklist.
+  - Record direct outcomes before the next real session's Turn; no extra Turn for a route or overnight rest.
+  - Defer goals resolved in play, resolve actual outcomes and inspect existing effects before adding an Event effect.
+  - Track front Pressure, contributions and continuity in GM records; do not invent an app dashboard or new NPC statistics.
+ownership:
+  - NPC and faction owners retain identity and characterization; scenes own their performance in context.
+  - Creature and rule owners retain mechanics; no opposition rebalance or application code changes in this pass.
+  - Maps own grid, scale and orientation; scenes own keyed staging.
+  - Handouts own printable text; no nested directives or GM keys in player-only exports.
+  - Source exports remain unchanged; no live database changes or commits.
+remainingProduction:
+  - Physical assembly, finished map artwork and print/layout checks with actual components
+  - Encounter balance, action economy and pacing tests with the actual Party
+  - Advancement schedule and full treasure allocation
+  - Further history recovery if older messages or original attachments become available
+  - Table-specific adaptation to prior outcomes, actual NPC availability and player-authored commitments
+validation:
+  sourceAwareCheck: 'Passed: 422 entities, 285 Markdown files, 17 migration concepts.'
+  documentationTests: 'Passed: 15 of 15.'
+  gmBuild: 'Passed: 450 pages, 210280 internal links; privacy scan clean across 934 files and 258 private snippets.'
+  designerBuild: 'Passed: 469 pages, 223748 internal links.'
+  handoutDownloads: 'Four built downloads exactly match their player-only extraction; GM notes and hidden keys excluded. Inspected the five quarantine rows and eighteen authentic candidates.'
+  diffWhitespace: Passed.

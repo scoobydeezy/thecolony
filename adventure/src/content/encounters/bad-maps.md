@@ -30,6 +30,9 @@ links:
 status: draft
 readiness:
   status: compiled
+inventory:
+  - id: inventory.act-one-bad-maps-kit
+    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 2 — Bad Maps
@@ -42,7 +45,7 @@ provenance:
 :::design
 Opening-chapter reconciliation, 2026-11-18. The encounter flow follows Encounters; the concrete Baby and Source profiles come from Creatures; The Veiled owns the reusable procedures. The existing Part I rule drafts are reused. The map arrangement and read-aloud below are editorial staging, not new geographical canon.
 
-This is compiled, not playtested or closed. Outstanding preparation: battle map; timing and combat roster for the Order; ordinary cloth-vessel durability; the dead-Gressa and Scar edge cases; the unresolved universal Window restart question. Do not add guessed timings, HP, or DCs as settled rules. Keep the finale payoff for Evin visible even if A Life is skipped. See sources/opening-reconciliation.yaml.
+The 2026-11-29 production pass supplies a schematic map, a compact Guard roster and an arrival cue. Creature and Source entries still own mechanical values; the scene does not introduce a new universal Window rule. Keep the finale payoff for Evin visible even if A Life is skipped. See sources/opening-reconciliation.yaml and sources/act-one-production.yaml. Not playtested.
 :::
 
 ## At the Table
@@ -56,6 +59,36 @@ This is compiled, not playtested or closed. Outstanding preparation: battle map;
 | The critical distinction | Breaking Resonance prevents reconstruction, but leaves the active Baby present and triggers its Tantrum |
 | After Dispersal | Keep initiative; use the Source profile and the embedded Window procedure below |
 | Handoff | Intact toy → Witnesses; living Gressa as Source → EGRESS; the Duskwood investigation remains available |
+
+## GM Preparation
+
+**Pack:** [M1 street and Bad Maps kit](/docs/act-1/components/), the Baby and toy profiles, the embedded procedures below, and Prisoners. Before play, check the toy's active handling and Ward rules. A tiny-looking prop is not permission to ignore its active Source Bulk.
+
+Choose the three visible civilian priorities: someone pinned behind the stall, someone helping a slower neighbour, and a doorway that can shelter people if the approach is cleared. These give rescuers meaningful work without adding three mandatory skill challenges. Use actual positions and ordinary actions when danger reaches them.
+
+### The Street Before the Incident
+
+Let the Party have one ordinary exchange here before Kivren arrives. A baker gives an apprentice the next order while taking a delivery; the apprentice already knows the work. The bread set aside from a household meal reaches Gressa wrapped in a clean cloth. These are the Spare Hand and Second Portion in use, not terms the residents stop to define.
+
+Gressa notices that someone has counted the change incorrectly and corrects it with a merchant's ease. Then she asks whether they have seen her boy. The neighbour makes sure she has the bread, says they must get back, and leaves the question unanswered. Give the players room to remain with her. Her grief is real; so are her competence and the things she can still offer another person. The street's kindness does not mean it has found a way to stay with her distress.
+
+If Vara is present, she asks about the old well and keeps the answer beside the old drawing. Let a resident correct an outsider's assumption about the neighbourhood without turning the exchange into another mnemonic mystery. These streets include work, affection, impatience and repairs that have nothing to do with the coming attack.
+
+### Before the Toy Changes Hands
+
+Read while the Party is still checking the map, before Kivren completes the return:
+
+:::read-aloud
+Someone has chalked today's prices on the bakery's old stone surround. Across the street, Gressa pauses in her doorway. A tengu with a pale patch around one eye unwraps a small bundle, checks over a shoulder, and offers it to her.
+
+“I thought this might be yours.”
+
+The woman's hands lift toward a worn cloth toy.
+:::
+
+Pause for action. If Vara is present, she has been correcting the street on her map; if not, the mismatched landmarks still bring the Party here. Describe Kivren's visible behavior without naming their faction or intent. An attentive PC can remember a face, follow their departure, or stop the handoff. Do not demand the Incursion to preserve the prepared fight.
+
+Kivren watches Gressa's first response with sudden, absorbed interest. If questioned before the handoff, they ask whether she recognizes it while folding away the wrapping and its mismatched tags. At a direct accusation, their attention snaps to the exits. Keep the recognizable face and the change of attention; save their defence of the operation for an actual confrontation. No shouted Shattered slogan is needed to establish the person the Party may meet again.
 
 ## Availability and Opening State
 
@@ -89,6 +122,30 @@ The immediate task is safety, not discovering Evin's entire biography. A success
 - **Vara**, when present, is a participant whose observations matter. Her relationship with Darkwing continues through the danger; this encounter grants no extra automatic Trust point.
 - **Uldren**, when present, alerts the Guard and protects Vara. Without him, the disturbance still gives the Order reason to respond; its arrival does not depend on her attendance.
 - **Kelda and the Order** protect civilians, fight alongside the Party, and secure the Source. They investigate responsibility after immediate danger is controlled.
+
+## Running the Emergency
+
+At the first manifestation, identify the mother, toy, creature and escape routes separately. Ask where the PCs are and roll initiative when immediate competing actions require it. Use the read-aloud above only once Gressa has actually taken the toy.
+
+**Guard response:** use Kelda and two guards with the Order Chamber Guard profile. In the default street setup, signal the response during round 1: Uldren calls for help if present; otherwise the street's alarm carries. At the end of round 2, describe approaching whistles and boots. At the start of round 3, place the response team at the marked east edge and have it act on its initiative. This is the response time for this prepared street, not a general Colony rule. If help was summoned earlier, the road blocked, or the emergency averted, use the actual circumstances instead.
+
+Kelda calls:
+
+:::read-aloud
+“Class Two Echo. Source unsecured. Get the street clear!”
+
+Her attention moves from the enormous infant to the woman and the toy. “Tell me what changed. Who's hurt?”
+:::
+
+She begins with the endangered people and asks the Party to help. The guards open evacuation routes and protect anyone handling the vessel. They use actions and movement; they do not end the encounter on arrival. If the Party already secured it, Kelda acknowledges that rather than demonstrating the solution again. Use :ref[Kelda]{#creature.kelda-varruk} and :ref[the guard profile]{#creature.order-chamber-guard} if their actions need full combat resolution.
+
+Kelda gives the PC already protecting civilians a real job: “Keep that doorway clear. I'll hold this side.” She takes their report while checking the escape route herself. Once the street is safe, the same economical manner turns to custody: “You fought well. I still need you to come with us.” Her respect does not suspend the Order's authority; that is the tension to play.
+
+If Vara is present, her joking and nicknames stop as soon as someone is endangered. She listens, then says what she intends to do; use her actual position and capabilities when resolving it. Uldren's warmth becomes exact, practical instructions. Neither should deliver a lesson about bravery over an injured neighbour.
+
+At each change in state, describe the visible evidence: Baby's attention follows Gressa; separation intensifies its distress without erasing its body; Dispersal exposes a dangerous interval around the surviving vessel. State what the PCs can observe, then let them choose what to try. Keep initiative through the Window. Do not advance it while explaining an unfamiliar rule out of character.
+
+Kivren tries to leave once attention shifts to the emergency, using the actual exits. Follow, capture or expose them if the Party makes that possible; do not grant an automatic escape between paragraphs. The Guard distinguishes witness evidence from a guess about their intentions.
 
 ## The Opposition
 
@@ -153,3 +210,12 @@ Once the immediate emergency is under control, continue to :ref[Prisoners]{#even
 The Order responds to the emergency. Its objective remains protection and containment, and the surviving vessel still determines what follows. Gressa's survival and the street's losses are not predetermined. Resolve them from the established situation; do not invent an automatic casualty result or assume the Party earned trust merely by being present.
 
 The unresolved relationship remains a campaign promise. If the Party never follows A Life, Evin's adult life and the cloth-toy child's later fate still need a deliberate payoff.
+
+
+## Production Layout
+
+Map specification: :ref[Abiding Way Street]{#map.abiding-way-street}. These are the encounter's default keyed positions; actual play takes precedence.
+
+Use a **90 × 60 foot** area. An east–west street occupies the middle 30 feet, with building fronts north and south. Gressa begins beside the north doorway near the centre; Kivren approaches from the east. Darkwing arrives from the west. Leave a 15-foot-square space for Baby beside Gressa without overlapping occupied squares. Put two doorways and both street ends in view as civilian exits. Show the Guard's east approach and two piles of ordinary cover that do not seal the street.
+
+Place three civilian group markers by the doorway, the west stall, and the east crossing. They indicate rescue priorities, not troop stat blocks. Resolve individual exposure where an action actually threatens someone. Keep Gressa and the toy separable, and leave space beyond the drawn edge when testing the Source's range.

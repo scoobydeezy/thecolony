@@ -37,6 +37,22 @@ A Ready to Resolve task means an ambition has reached a point needing resolution
 
 Once the session begins, people act and the world changes through play. Record those effects directly; no general faction draw ratifies a victory or supplies an unseen penalty. Use the encounter's authored deadline where one exists.
 
+## Running the Colony Turn in the App
+
+Run **one Turn before each actual session from Session 2 onward**, after recording the previous session's consequences. Do not run a Turn after every encounter, and do not change the session number merely to generate another faction result. :ref[The Colony Turn rule]{#rule.colony-turn} owns the mechanics; the checklist below describes the app workflow.
+
+1. Open **Sessions**. In the previous session, use **+ Add Event**, give the event a title and description, and **Save**. Add the supported effects for changes actually established in play. Use the session's **Edit → Summary** for the recap. Save these changes before drawing the next Turn.
+2. Use **+ New Session** to create the coming session with its actual number, title, Act and Week. Find that session's **Colony Turn** card beneath its events. Its Turn prepares that session, not the session below it in the newest-first list.
+3. Check champion vacancies and current campaign state. Then select **Start**. This draws a draft; nothing is saved until confirmation. The Opening is calculated automatically rather than presented as a separate button.
+4. On **Factions**, examine operations and their consequences. For a goal that reaches resolution, **Accept** means it will be accomplished when the Turn is confirmed. Use **Defer** when its outcome belongs in an encounter or a meaningful player decision. Do not resolve an assassination or a confrontation simply because the interface offers Accept.
+5. Use the forward arrow to review **Characters**, then **Review**. Inspect departures, crises, changed conditions and the resulting circumstances. These results tell you what to prepare; they do not dictate the Party's response.
+6. Select the checkmark labelled **Confirm the turn** to save the whole Turn. Verify the card displays its completed results. If history changed while the draft was open, follow the stale-draft message and **Reset** before reviewing again. Reset redraws the Turn; it is not an undo of a completed Turn or a way to shop for a preferred story.
+7. Translate relevant results into visible preparations, rumors with identifiable speakers, changed access, or a new request. Keep secret results behind the screen until their evidence is encountered.
+
+During play, resolve direct interventions as they happen. A deferred task appears with the session's resolution tasks; select **Accomplished**, **Failed**, or **Remains Progressing** only when the fiction supports that result. Accomplished can apply declared target effects, so check for effects already recorded in another event. Do not enter the same transfer twice.
+
+The app's live history owns faction state, goal progress and supported effects. Vara's Act I Trust, her confidence, and Agency Stance are encounter notes, not a substitute for Influence or a new NPC psychological statistic. Put them in the GM record or an event's description. Do not edit canonical starting values to record a played outcome.
+
 ## The Narrative Handoff
 
 Alongside the app's live state, keep brief session notes on:

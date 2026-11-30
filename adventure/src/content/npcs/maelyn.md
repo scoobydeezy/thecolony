@@ -36,8 +36,16 @@ relationships:
     type: Trusted Companion
     summary: |-
       She values the Roadwarden’s caution, practical judgment, and willingness to close doors she might leave open too long.
-      Their attachment is visible in familiarity rather than confession. She always knows when they are expected home and listens more carefully when they challenge her than when anyone else does.
-      She has relinquished almost everything she once considered irreplaceable. She has not admitted that they may be the exception.
+      Their attachment is visible in familiarity rather than confession. She knows when he is expected home, sees the tenderness beneath his grumbling, and listens when he challenges her.
+      She has relinquished almost everything she once considered irreplaceable. She has not admitted that he may be the exception.
+  - to: npc.serevan-ilvar
+    type: Estranged Confidant
+    state: Estranged
+    visibility: GMOnly
+    summary: >-
+      They were once deeply close, drawn together by care for the Colony's vulnerable people.
+      His increasing insistence on protective control and her commitment to willing reception drove them apart.
+      Familiarity and affection remain, but neither can accept the other's answer to who may decide for someone else.
 provenance:
   - doc: Character Briefs
     heading: Host of Pilgrim’s Rest - Maelyn
@@ -80,6 +88,10 @@ She demonstrates that hospitality and emotional connection can change mnemonic p
 
 Quietly authoritative without creating distance. Deliver theology while doing ordinary work—serving food, folding linen, repairing a shutter. She makes people feel received before they have decided whether they trust her interpretation of what arrived.
 
+## Voice at the Table
+
+Use the Michelle Yeoh inspiration for deliberate movement, close attention and authority that does not need display. Let her finish pouring or folding before answering a difficult question. Speak plainly about the person and the immediate need; do not turn every offer of tea into a proverb. Under pressure, an invitation becomes an instruction without changing volume.
+
 ## Pressure Response
 
 Hospitality becomes command. She closes doors, assigns care, and speaks with the authority of someone deciding what may safely be received.
@@ -121,5 +133,15 @@ She answers questions directly, offers hospitality without demanding agreement, 
 ## Relationship to the Roadwarden
 
 She values the Roadwarden’s caution, practical judgment, and willingness to close doors she might leave open too long.
-Their attachment is visible in familiarity rather than confession. She always knows when they are expected home and listens more carefully when they challenge her than when anyone else does.
-She has relinquished almost everything she once considered irreplaceable. She has not admitted that they may be the exception.
+Their attachment is visible in familiarity rather than confession. She knows when he is expected home and recognizes which grumbles mean that he is worried. She can offer him food or ask to inspect an injury without making his tenderness a public joke. He listens when she asks him to stay; she listens when he says something is dangerous.
+She has relinquished almost everything she once considered irreplaceable. She has not admitted that he may be the exception. Her fear of losing him must not become a right to keep him, particularly during The Open Door.
+
+## History with Serevan
+
+Long before the Party arrived, Maelyn and :ref[Serevan]{#npc.serevan-ilvar} were deeply close. They shared work, private worries and affection while trying to protect people the Colony struggled to care for. Neither began by regarding the other as an ideological enemy.
+
+They separated over decisions that stopped being exceptional. Serevan increasingly believed that protecting someone could require deciding where they stayed, what they encountered and which risks they were allowed to take. Maelyn believed those protections too often closed the possibility of relationship before the person concerned could answer. He saw her welcome as exposing people she could not guarantee to keep safe. She saw his caution becoming permanent custody. Each knew the other's care was sincere; that made the division harder to dismiss.
+
+Their exact dates and whether the closeness was romantic remain undefined. No marriage, betrayal or single founding quarrel is established. The history explains familiarity, not the origin of either faction. It does not give Maelyn Serevan's knowledge of the Reading's concealed cost, the Book's handling recognition or the Last Secret.
+
+In company, she may use his first name before choosing his title when the disagreement becomes official. She still notices when he is tired. If asked directly, she can acknowledge that they used to be close, then return to the person whose future is being decided. She will not ask Tarn to vindicate her past or choose her position for her.

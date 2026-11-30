@@ -39,6 +39,9 @@ variants:
     synopsis: >-
       The eclipse reaches Totality and stops. The Book has rejected Vara's resumed attempt; she is not Forgotten. Five simultaneous fronts now open in the Colony actually established by play.
 status: draft
+inventory:
+  - id: inventory.act-three-totality-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -63,6 +66,21 @@ The Party’s distributed reconstruction of Vara has reopened the closed inherit
 ## At the Table
 
 **Objective:** coordinate responses to simultaneous emergencies. **Board:** the whole Colony. **Clocks:** actual operations and each encounter’s stated progression. **State:** five fronts, each with one outcome; Aspis and Kelda are independent relationship-led contributions.
+
+
+## GM Preparation and First Reports
+
+Put five front cards on the table, initially recording only information available to the Party. Behind the screen, note each relevant Asset's current condition, the operation and champion actually present, the announced deadline, and the consequence if no response arrives. Use the [front worksheet](/docs/act-3/campaign-record/) rather than five independent pressure tracks.
+
+:::read-aloud
+The shadow stops. For a few breaths the city seems to be waiting for the next thing to happen. Then a bell sounds from Old Town. Another warning comes from the direction of the Institute. Nearer at hand, someone calls for help by name.
+:::
+
+Give concrete reports: black streets and an unstruck bell; a containment breach with staff already responding; people swept through Milltown without visible water. The Hall report concerns an organized defense and endangered records. The Rest's silence becomes information when expected people fail to return, or sooner if the Party checks. Do not announce its hidden Wound in the first briefing.
+
+For each proposed delegate, ask **who, with what capability, to do what, by when?** Establish communication and what would count as success. A willing NPC cannot be in two places at once. Give the Party information sufficient to make that allocation; no secret visit-order penalty or guaranteed success for personal attendance.
+
+At the end of each played scene, update only the front outcome actually established and check the owning rule's finale trigger. Resolve the current scene before handing off to The Burden. A new real-world session still uses the normal pre-session app process, with direct outcomes recorded first and played resolutions deferred; it does not reset the emergency or the remaining time.
 
 ## The First Alarms
 

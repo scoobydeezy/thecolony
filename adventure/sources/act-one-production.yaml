@@ -1,0 +1,142 @@
+date: '2026-11-29'
+scope: First full Act I production pass, handout-export safeguard, and Old Town Response condition.
+status: authored-and-inventoried-not-playtested
+precedence:
+  - Current user instructions and accepted 2026-11-19 repository rulings.
+  - Current twelve local source exports, reconciled through existing canonical owners.
+  - Recovered user chat decisions where not superseded.
+  - New connective prose and practical staging, identified below rather than presented as recovered quotations.
+ownership:
+  sources: The twelve local exports are unchanged; Campaign Synopsis remains retired.
+  scenes: Events and encounters own narration, tactical placements, decisions and handoff.
+  maps: Five map entries own schematic grid, scale and orientation; no finished image is claimed.
+  inventory: Nine linked kit entries feed the fabrication view; the Act I component page owns the packing list.
+  mechanics: Existing creature, Source and general-rule owners retain numerical mechanics.
+  liveState: App session history owns live effects; no database or baseline NPC state was changed.
+sourceRoles:
+  - doc: Campaign Vision
+    use: Competing goods, no easy villains, player-created meaning and institutional consequences.
+  - doc: Campaign Outline
+    use: Act I causality, scene order, alternative investigations, Trust, Agency Stance and Reading branches.
+  - doc: Character Briefs
+    use: NPC motives, knowledge and portrayal; compass thread; Julian's political calculation and Miriel's practical sincerity.
+  - doc: Creatures
+    use: Existing imported mechanical owners, Evin manifestations, patient tracking and Reading procedures; no stat rebalance.
+  - doc: Encounters
+    use: Bad Maps, A Life, Containment, Duskwood and The Reading flows and observable counterplay.
+  - doc: Faction Goals
+    use: Session 2 onward Colony Turns, app-owned consequences and deferral of played resolution.
+  - doc: GM Design Guide
+    use: Session and revelation planning questions; five spotlights; motives, refusal, props and consequence recording.
+  - doc: The Burden — Final Veiled Encounter
+    use: Later-payoff constraint and Book handling ownership; no finale procedure transplanted into Act I.
+  - doc: The Colony — Foundational Truths
+    use: Ordinary culture of absence, Calling traditions, the Book and inherited ritual.
+  - doc: The Ledger — Hall of Remembrance Source Records
+    use: First-visit display labels and evidence discipline; later Spider records withheld from the first Hall packet.
+  - doc: The Veiled
+    use: Identity, Source state, containment, Restoration and Anchoring through their existing reference owners.
+  - doc: The Witnesses — Material Concordance
+    use: Archival evidence versus inference; matching marks alone do not establish full Identity or a Name.
+historyRecovery:
+  method: Listed ChatGPT history and archives, selected Colony chats by title, and freshly read the relevant chats with turnLimit 10.
+  limitation: >-
+    Each selected chat returned only five recent turns with nextCursor null and hasMore false. There was no older
+    cursor to follow. Many original Act I discussions are not exposed in those excerpts. Attachments were not
+    available. This pass does not claim exhaustive recovery or inspection of old miniature/map attachments.
+  priorWork: Existing opening-reconciliation.yaml and remaining-reconciliation.yaml retain earlier source mapping.
+  chats:
+    - { id: 6a562330-d7b8-83ea-9161-f90209f0293e, title: Idea Inbox Framework }
+    - { id: 6a846526-f644-83ea-b93f-15c5ef460945, title: Encounter Design }
+    - { id: 6ae0b7b4-8d08-83ea-98c3-3ed836bee8e3, title: Encounter Design Part II }
+    - { id: 6a8273ec-85d4-83ea-b489-e22b7e47fdd7, title: Campaign Prop Ideas }
+    - { id: 6a63b0ee-7404-83ea-b6e2-d68583aa4559, title: Campaign Narrative Outline }
+    - { id: 6a67ae69-72d8-83ea-9d18-78d27147d142, title: NPC Design Process }
+    - { id: 6a231078-9ef0-83ea-aef5-80b4a38db3bb, title: GM Scenario Ideas }
+    - { id: 6a74ecfc-7f54-83ea-b2e4-ecc5d2215f57, title: Adding Narrative Threads }
+    - { id: 6a45794e-39c0-83ea-8582-350c4bdc076e, title: General Campaign Discussion }
+    - { id: 6a886534-d5f0-83ea-ab17-b93b579e0b02, title: Sketch Goblin Baby Boss }
+    - { id: 6ab3f17e-0498-83ea-a36c-4ce6308379ec, title: Wood Sculpture Description }
+    - { id: 6a6bd040-7d78-83ea-96fc-f05f89cdc911, title: Location Concept for Colony }
+recoveredDecisions:
+  - userMessage: 3e4c6721-7096-4d4d-a58b-0ada2c7dbb09
+    chat: Idea Inbox Framework
+    decision: Giant Baby is a distorted true memory, not a historically giant child.
+    application: Bad Maps behavior and A Life's successive literal reconstructions, with the ordinary adult at Coherence.
+  - userMessage: 29608e23-bd8c-4f6c-8996-b374e142cdf8
+    chat: Idea Inbox Framework
+    decision: Prefer the Keeper-forgetting realization late, potentially at the Empty Lectern/Reading.
+    application: Preserve pacing and gradual discovery, but do not suppress current-source Dawn disclosures or early player deductions.
+  - userMessage: f316b209-c862-4d08-9f81-3f3734784b77
+    chat: Campaign Prop Ideas
+    decision: A dense Pépé packet can distract from Vara's arrival; the bad map and Book are useful physical props.
+    application: Calling gives short records first; later investigation packet deferred; map and twelve-page Book in the manifest.
+  - userMessage: b8ec9bfa-4b86-491b-b112-f9e87f31cb17
+    chat: Campaign Prop Ideas
+    decision: Printer and laser cutter available; complex Keystone props are substantial projects.
+    application: Label paper substitutes as sufficient; do not require fabrication of later books, masks or Engrams for Act I.
+  - userMessage: d78a4a52-8ed1-498c-b3f3-165cddef39f8
+    chat: Encounter Design Part II
+    decision: Ravine with fire from above; Tarn-as-agent was only a tentative idea.
+    application: Ridge ambush with sincere Tarn and no invented conspiracy proof.
+  - userMessage: 1a3844a1-2b22-4e94-8b7b-e14a99882d32
+    chat: Encounter Design Part II
+    decision: Two Vemeraks and four to six kobolds.
+    application: Preserve the accepted local four-harrier/two-gatewright roster.
+  - userMessage: fdefdadc-d12d-420d-b749-59754b109dd1
+    chat: Encounter Design Part II
+    decision: Engineers run to a simple counterweight release after the first predator reaches half HP.
+    application: Visible half-HP cue, actual movement turns and a measured 90-foot default route.
+sceneCoverage:
+  - scene: event.the-calling
+    sources: [Campaign Outline, Character Briefs, The Colony — Foundational Truths]
+    chatContext: Prop Ideas gives the packet-pacing constraint; original full opening discussion unavailable.
+  - scene: event.the-house-of-abiding
+    sources: [Campaign Outline, Character Briefs]
+    chatContext: General Discussion leaves PC-family hooks undecided; do not manufacture one. Prior accepted local opening rulings preserved.
+  - scene: encounter.bad-maps
+    sources: [Campaign Outline, Encounters, Creatures, The Veiled]
+    chatContext: Idea Inbox distorted-size principle; Baby-art chat now exposes later Act II work, not its original attachment.
+  - scene: event.prisoners
+    sources: [Campaign Outline, Character Briefs]
+    chatContext: No new full compass/interview discussion exposed; current source and existing ownership used.
+  - scene: encounter.a-life
+    sources: [Campaign Outline, Encounters, Creatures, The Ledger — Hall of Remembrance Source Records]
+    chatContext: Idea Inbox distorted memory and late-revelation preference; detailed original encounter discussion unavailable.
+  - scene: encounter.containment
+    sources: [Campaign Outline, Encounters, Creatures, The Veiled]
+    chatContext: Encounter Design excerpts now cover later acts; current source owns the Nurse/Bed procedure.
+  - scene: encounter.duskwood
+    sources: [Campaign Outline, Encounters, Creatures]
+    chatContext: Encounter Design Part II exposes the accepted ambush and release sequence directly.
+  - scene: event.an-opportunity
+    sources: [Campaign Outline, Character Briefs]
+    chatContext: Latest repository side-choice ruling governs; no neutral third invitation restored.
+  - scene: encounter.the-reading
+    sources: [Campaign Outline, Encounters, Creatures, The Burden — Final Veiled Encounter]
+    chatContext: Idea Inbox and General Discussion inform reveal pacing and intervention expectations; accepted local formula governs.
+authoredStaging:
+  - All new read-aloud, conversation prompts, evidence-slip wording and practical transitions; not historical chat quotations.
+  - Five schematic map footprints and default placements; map images remain unfabricated.
+  - Bad Maps response in round 3 after cues in rounds 1 and 2, with Kelda and two guards using the existing Chamber Guard profile.
+  - Prisoners' default supervised interview and release after evidence and custody are recorded; negotiated outcomes override it.
+  - Containment records arrive through prearrangement or an actual messenger after safe working conditions, not instant research during combat.
+  - Reading front-pew observation 30 feet from the lectern for timely promised access; actual access and elapsed pages override defaults.
+  - Generic paper map corrections and evidence summaries; no new owner Names, exact historical dates or mission-order contents.
+preservedRulings:
+  - Six Keystones, with Dawn Charter supporting Choice; no new universal bonuses from older Idea Inbox proposals.
+  - Advancement schedule remains open; current expected Party level 12–13 possibly higher retained.
+  - No GM provisional labels, no changed Act II Observer timing, no second-Reading interruption.
+  - No extra Trust for repeated invitations; refusal of the first invitation still locks Act I Trust at zero.
+remainingProduction:
+  - Assemble and verify actual props, miniatures, prints and optional illustrated maps from the manifest.
+  - Review encounter balance at the actual Party level, then playtest; no runReady or validated flags asserted.
+  - User's detailed UFO mission order remains intentionally unwritten.
+  - Older inaccessible chats can refine later passes if their content becomes available; this does not block using this draft.
+validation:
+  sourceAwareCheck: 'Pass: 381 entities, 236 Markdown files, 17 migration concepts.'
+  documentationTests: '15 passed, including handout boundary regressions.'
+  gmBuild: '425 pages; 187966 internal links checked; 877 files clean in privacy scan, 259 private snippets.'
+  designerBuild: '444 pages; 200765 internal links checked.'
+  appTests: '96 passed with CANON_TEST_CONTENT pointing to an ignored LF-normalized copy of current content.'
+  appTestLimit: 'Existing Windows CRLF byte-round-trip issue is not repaired or hidden by changing source line endings.'

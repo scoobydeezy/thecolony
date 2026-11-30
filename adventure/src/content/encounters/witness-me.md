@@ -18,6 +18,9 @@ links:
   - npc.celia-harthwright
   - asset.ledger
 status: draft
+inventory:
+  - id: inventory.act-two-witness-me-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -30,6 +33,25 @@ provenance:
 ## At the Table
 
 **Objective:** reconstruct the house’s last correct Context, then submit the whole arrangement at the Hearth. **Board:** repeated Hearth thresholds, waypoint rooms and six Context slots. **Track:** tested arrangement, five scored relationships, slate state and whether the Keeper is manifested. **Finish:** a correct submission restores the Wound; an incorrect submission sets the next manifestation’s Class.
+
+
+## GM Preparation and Room Handling
+
+Prepare the 22 topology cards, one master Hearth diagram with six thresholds, six object cards, the slate, and a two-way connection ledger. Label the sixteen Hearth variants conspicuously. A repeated room keeps its established variant, objects, and exits; the draw procedure discovers a fixed topology rather than revising it to create drama.
+
+Before rupture, draw the actual Parlor-to-South connection in view. If the knocker is removed:
+
+:::read-aloud
+The sound travels through the house before the walls move. For a moment every doorway seems to lead back into this room. Then the far side of the threshold is different. The table is still here. So is the slate.
+:::
+
+The visible passage now uses the owner's topology procedure. Narrate each variant with one strong detail, then state its functional exits. Give :ref[waypoint observation slips]{#handout.house-waypoint-observations} only when those rooms are examined. A found clue describes historical architecture, not the random entrance by which the Party arrived. Keep current topology and historical Context on different sheets.
+
+For the House Keeper, begin with custodial behavior: closing a door, reaching for an object, or trying to secure evidence. **“That has been moved. Leave it where I can account for it.”** The voice belongs to a former Order institutionalist enforcing an incomplete answer. Do not play it as Celia's obedient assistant. The slate's refusals and the Keeper's actions remain those in the owning procedure.
+
+When the arrangement is correct, let the settled rooms provide confirmation before conversation. The coherent Keeper can read the Study evidence and reconsider: **“These were my instructions. They followed them.”** A pause, then a question about what the Witnesses preserved. Instant conversion to Witness doctrine is unnecessary.
+
+**Record:** every reciprocal edge and local orientation, discovered rooms, object custody, submitted arrangements and wrong-count only, current Class, active manifestation, Keeper's response, and any knocker gift. Preserve the graph on a break or retreat. The Storage cache is ordinary treasure to allocate for the actual Party, not an additional puzzle reward already priced here.
 
 ## Reference at the Table
 

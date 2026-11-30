@@ -1,8 +1,8 @@
 ---
 title: GM Truths
-description: What the GM knows that no one at the table does.
+description: The hidden history and metaphysics behind the Colony's institutions.
 sidebar:
-  order: 3
+  order: 4
 readiness:
   status: compiled
 canon:

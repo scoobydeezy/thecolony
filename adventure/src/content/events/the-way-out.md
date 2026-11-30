@@ -18,6 +18,9 @@ links:
   - npc.miriel-stoutfoot
   - asset.dawn-charter
 status: draft
+inventory:
+  - id: inventory.act-two-the-way-out-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -26,6 +29,20 @@ provenance:
   - doc: Campaign Outline
     heading: Manor Route 4 — Dawn Assembly > The Way Out → Revolutionaries > The Historical Operation
 ---
+
+## GM Preparation and Quiet Evidence
+
+Prepare a sketch connecting Crescent Island, the tunnel, and the rear of the Ritual Chamber; a copy of the old family mark; and the encounter's formation diagrams with the fourth maneuver damaged. Do not expose the completed stand-down instruction before its evidence supports it. Confirm Miriel's availability and the encounter's target priority.
+
+:::read-aloud
+The passage was made for people who expected to use it. A brace has been fitted around a difficult patch of stone. The narrow places have been worked smooth where equipment would catch. Near the far end, the old masonry gives way to a different repair.
+:::
+
+Miriel checks the workmanship and the route back to the river. **“Look at that brace. They checked the route, did the work, and came back ready. This wasn't just talk.”** Let pride in practical competence precede the painful historical discovery. She can recognize the family sign without knowing how the operation ended. If Vara is present, direct questions about her participation to her; Miriel's inheritance is not a substitute for Vara's choice.
+
+Offer the preparation evidence through inspection: supplies, the real breach, and disciplined maneuvering. Reopening the route is a deliberate action. Explain the physical alteration before resolving it, and honor a decision to leave it sealed. Do not turn the approach into a surprise initiative roll simply because this is the Dawn route.
+
+**Record:** the route opened or still sealed, evidence of the operation, target and companions, and what Miriel has actually inferred. The original cooperative rescue and the Keeper's later refusal are distinct truths; reveal each at the appropriate stage of Revolutionaries.
 
 ## Opening State
 

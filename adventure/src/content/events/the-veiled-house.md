@@ -18,12 +18,29 @@ links:
   - npc.celia-harthwright
   - asset.ledger
 status: draft
+inventory:
+  - id: inventory.act-two-the-veiled-house-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
   - doc: Campaign Outline
     heading: Manor Route 5 — Witnesses > The Veiled House → Witness Me > The Veiled House
 ---
+
+## GM Preparation and Custodial Warning
+
+Prepare the original Hearth/Parlor sketch, the knocker marker, and the room materials listed in the [Act II inventory](/docs/act-2/components/). Put the warning before the temptation. If Celia accompanies the Party, use her actual knowledge; otherwise an available custodian can state the recorded caution without inheriting her biography or all her expertise.
+
+:::read-aloud
+The house has been cared for without being made comfortable. Marks show where things once stood. At one doorway a round iron fitting remains in place, its worn mounting surrounded by the traces of repeated inspection. The instruction beside it is short: do not move it.
+:::
+
+Celia examines the relation between the fitting and the doorway before touching either. **“No, leave that where it is, please. The last person moved it. Things became considerably worse.”** Her competence includes admitting the boundary of the evidence. Her blind spot appears when she prefers keeping the arrangement safe to asking whether anyone should recover the person within it.
+
+Let the Party observe the real Parlor connection, ask about earlier interventions, and decide how to proceed. A custodian can state that other things have been moved; they cannot name the whole solution. Do not have an NPC remove the knocker merely because the players heed the warning.
+
+**Record:** what was inspected, who authorized any movement, who holds each object, and whether the Wound opened. If it does, keep the six placement relationships separate from the randomized present-day corridor graph. The house's decorative errors are not additional clues.
 
 ## Opening State
 

@@ -69,6 +69,9 @@ variants:
       - npc.pepe-sylvya
       - npc.uldren-harthwright
 status: draft
+inventory:
+  - id: inventory.act-two-the-manor-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -79,6 +82,24 @@ provenance:
   - doc: Character Briefs
     heading: The Observer - Silas Venn > The Manor
 ---
+
+## GM Preparation and Arrival
+
+Prepare the :ref[Manor map annotations]{#handout.manor-map-annotations}, a large sheet for the evolving map, and a private list of people and objects actually present. The map can be a labelled sketch: exact city distances and an elaborate magnetic prop are unnecessary. Keep Marek's identity off the player face until recovered.
+
+:::read-aloud
+The door opens onto a room that has been kept. There is no dust where a chair moves across the floor. Supplies have been put away within easy reach of a worktable. On it lies a map crowded with corrections. Some lines have been crossed out; others have been carefully preserved beside the newer ones.
+:::
+
+Describe the actionable annotations and let the players choose which to examine. Do not read the entire faction directory. If Vara is living and present, she studies a corrected line before the grander annotations: **“They left the old one. So you can see why they changed it.”** If she is Forgotten, let the players notice the same practice without supplying a remembered speaker.
+
+Uldren first checks the practical refuge—water, bedding, doors, and who can enter. If Miriel recognizes the family mark, she compares it with her inherited Charter rather than announcing a history she has not recovered. **“This mark is in our papers. I want to see what it was pointing to.”** Establish whether she goes ahead and how the Party can find her.
+
+Silas may be encountered early if the Party finds and approaches him. Use his NPC entry: an ordinary introduction as Silas Venn and a precise question are appropriate; invisibility, forced escape, or the full end-of-act revelation are not required. He does not issue a quest to clear every circled site.
+
+**At the table:** place a lead card when its annotation is examined; attach only findings actually recovered. Keep unanswered questions visibly distinct from established facts. The Clearing House is a place to cross-reference evidence, not a sixth full route.
+
+**Record:** refuge arrangements, access terms, map custody, chosen lead, the question the Party hopes it will answer, and any companion's independent plan. An unavailable route contact needs another legitimate access method, not an automatic resurrection or transfer of their knowledge.
 
 ## Opening State
 

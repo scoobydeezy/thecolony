@@ -94,13 +94,17 @@ His deepest unresolved wound is **knowing there is someone he must remember but 
 
 ## Narrative Role
 
-Tom is both the **living legacy of the original source-burning disaster** and the dominant present Recognition focus of its Wound. He is not a convenient one-man answer to hundreds of separate original lives. In Act II *Sunny*, Darkwing helps **six actual, distinct forgotten lives** find their own Named Boundaries while Tom's personal Name-loss remains unresolved. That encounter must **not** reveal Sundara's particular grave or the object hidden there.
+Tom is both the **living legacy of the original source-burning disaster** and the dominant present Recognition focus of its Wound. He is not a convenient one-man answer to hundreds of separate original lives. In Act II :ref[Old Town]{#encounter.old-town}, Darkwing helps **six actual, distinct forgotten lives** find their own Named Boundaries while Tom's personal Name-loss remains unresolved. That encounter must **not** reveal Sundara's particular grave or the object hidden there.
 
 In Act III *Sunny*, the wider history's zombie Form returns, but through Tom's one missing Relationship: the resulting mass Chorus consists of **hundreds of false Sundaras**. The Party finds the correct grave by observing Resonance from Dispersed individual zombies; the associated **swallow whistle** freezes the mass and leads Tom to the damaged `SUNDA—` inscription. Tom speaks **Sundara**; the false mass reconstruction Stabilizes. His Fracturing and the district Wound remain. This is a **physical Name/Relationship mechanic**, not a mandatory persuasion scene or a cure for all of Old Town.
 
 ## Portrayal Notes
 
 Gentle, stubborn, and matter-of-fact. They are not confused except about names, and irritation appears whenever others mistake fracture for incompetence. “Sunny” should sound natural and specific each time, as though the distinction is perfectly obvious to them.
+
+## Voice at the Table
+
+Use the Jim Broadbent inspiration for lived-in conversational warmth, a practical digression and sharp irritation when someone treats him as muddled. His sentences may wander toward a particular person or tool, but the distinction he is making stays exact. Sunny is an ordinary form of address, not a punchline to repeat for laughs. Urgency makes him more specific, not less capable.
 
 ## Pressure Response
 

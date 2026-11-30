@@ -49,6 +49,14 @@ relationships:
       He trusts the Captain completely but gives her only the information required to perform her duties.
 
       He believes shielding subordinates from the full moral burden of command is an act of mercy. She believes his secrecy reflects trust in the chain of command—until she learns how much responsibility she was asked to carry without understanding it.
+  - to: npc.maelyn
+    type: Estranged Confidant
+    state: Estranged
+    visibility: GMOnly
+    summary: >-
+      He once trusted Maelyn with private doubts and practical work protecting vulnerable people.
+      He still values her compassion, but came to regard her willingness to receive dangerous presences as a risk he could not permit.
+      Their shared affection survived the loss of trust in one another's judgment; it does not override his present duties or disclose his secrets.
 provenance:
   - doc: Character Briefs
     heading: His Prominence - Serevan Ilvar
@@ -96,6 +104,10 @@ If the Reading succeeds, he recognizes the Party's reconstruction of the Keeper 
 
 Restrained, compassionate, faintly weary, and completely unyielding once necessity has been established. He should sound like a kind man who has already mourned the decision he is about to impose. He does not intimidate through volume; he speaks as though the terrible conclusion was settled long before anyone entered the room.
 
+## Voice at the Table
+
+Use the Bill Nighy inspiration for measured courtesy, a faint weariness and unsettling softness. He can acknowledge discomfort with a small pause, then make the refusal final. Prefer a short instruction after an ordinary offer of care. Avoid roaring, taunts and repeated speeches about necessity; once he has stated a boundary, his actions enforce it.
+
 ## Pressure Response
 
 As pressure increases, he becomes gentler, quieter, and more personal while his willingness to compromise disappears. Anger would suggest uncertainty; sorrow confirms that he has already accepted the cost.
@@ -142,6 +154,14 @@ The escalation should make him more intolerant precisely as Darkwing becomes bet
 
 He trusts the Captain completely but gives her only the information required to perform her duties.
 He believes shielding subordinates from the full moral burden of command is an act of mercy. She believes his secrecy reflects trust in the chain of command—until she learns how much responsibility she was asked to carry without understanding it.
+
+## History with Maelyn
+
+:ref[Maelyn]{#npc.maelyn} was once one of the people with whom he could speak without performing his office. Their shared history and separation are recorded in her entry. He remembers her compassion as something he relied upon, not a weakness he has always despised.
+
+As his demand for proven safety hardened, he stopped trusting her willingness to welcome what he could not control. He believes she mistook his refusal for a failure to care; she believes he began treating care as authority. Neither explanation settles their disagreement. Old affection can make him gentler with her while leaving his decision unchanged.
+
+Let a familiar gesture briefly precede the official exchange: he makes room beside him, remembers how she takes a drink, or begins with her name rather than her title. Her disagreement does not provoke a jealous contest with Tarn. He can regret losing her confidence without yielding command or revealing the Last Secret. Do not use the history to bypass a present refusal, force reconciliation or explain away the Order's policy as a private grievance.
 
 ## Institutional Memory
 

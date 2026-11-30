@@ -80,6 +80,10 @@ Her agency includes curiosity, mistakes, risk, refusal, and the possibility that
 
 Curious, fearless in conversation, and quick to challenge adults who discuss her as though she is absent. Let humor and nicknames disappear when she is truly frightened. Her bravery is real, but it is the bravery of someone who has not yet learned all the ways courage can be used against her.
 
+## Voice at the Table
+
+Use the Hailee Steinfeld inspiration for quick curiosity, teasing confidence and the abrupt loss of both when fear becomes real. She asks follow-up questions before adults have finished their first answer. Let nicknames and an occasional overconfident claim give way to short, unadorned statements under pressure. She has a teenager's immediate interests, not a prepared vocabulary for the campaign's thesis.
+
 ## Pressure Response
 
 She stops joking and using nicknames. She listens in complete silence, then states what she intends to do without softening it for anyone.

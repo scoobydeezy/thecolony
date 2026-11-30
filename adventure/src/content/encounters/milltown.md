@@ -20,6 +20,9 @@ links:
   - location.milltown
   - asset.assembly-hall
 status: draft
+inventory:
+  - id: inventory.act-three-milltown-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -34,6 +37,23 @@ provenance:
 ## At the Table
 
 **Objective:** rescue six civilians from remembered floods and changing streets. **Board:** sixteen tiles, four fixed shelters, eighteen-card deck, three debris pieces and three autonomous barriers. **Turn order:** PCs, Floodwarden, Flood. **Score:** 5–6 rescued Stable; 3–4 Damaged; 0–2 Lost. **Escalation:** each rescued or lost civilian increases cards and triggers erosion.
+
+
+## GM Preparation and Rescue Faces
+
+Assemble the exact sixteen-tile board, eighteen-card Flood Deck, nine-step Warden strip, three barriers and three debris pieces below. Test front/back orientation and the physical doorway/interior distinction on each shelter. Use the current hazard owners for PF2e values; older simulation assumptions are not a substitute.
+
+Give civilian tokens A–F one ordinary identifying detail each: an apron, a bundled coat, a tool belt, a delivery satchel, a basket handle, a bright scarf. Use established residents where available. These details give players people to refer to without changing starting positions or inventing six new campaign biographies.
+
+:::read-aloud
+“The river ward is holding,” the Floodwarden says. He has time to point before his feet leave the ground. He falls sideways across the street as if the air has become a current. A basket turns slowly beside him. There is no water.
+:::
+
+Resolve the authored opening without confirming his death. Let the Party identify secure interiors and see an endangered civilian move before presenting the full card vocabulary. State the first rescue interaction plainly: getting someone onto the shelter tile is not yet getting them inside. The reflected Warden follows the printed routine; it does not understand a shouted request as a new command.
+
+Use short human responses between mechanical instructions: a rescued person points toward another stranded neighbor; someone holds the door clear while a PC returns outside. These are atmosphere, not free additional rescues or hidden ally actions. If Miriel is present, she organizes admissions and records who remains missing; if Julian is present, he may try to make visible leadership out of the same work. Availability and actual aid follow play.
+
+**Record:** each civilian's current tile, carried state and face; shelter admission; debris re-entry; tile side and rotation; barriers and next instruction; deck/discard; immediate erosion; and next-turn card count. At closure, record people and the actual rescue score, then apply prior Asset damage to the Dawn front. The Assembly Hall need not be physically flooded to lose organized evacuation capacity.
 
 ## Mechanical References
 

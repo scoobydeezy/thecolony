@@ -17,6 +17,31 @@ readiness:
 
 Use the **contribution table in :ref[The Burden]{#encounter.the-burden}** to select full, damaged or absent capability before applying a faction’s phase procedure. The phase’s full-strength descriptions do not override a Damaged front.
 
+
+## GM Performance and the Memory Packet
+
+Pack a scrolling 60-by-40-foot strip, three Memory overlays, the Echo, up to three actual Dawn participants and up to two actual Memory Frames as determined by The Burden. Prepare ten crowded-page image slips, followed by a blank origin page whose written Name cannot yet be read. Single-Name succession pages remain covered until Phase IV.
+
+Before entry, state the relevant faction commitments. Miriel's assistance can be a practical assurance about the route; Julian's interference seeks a public say in the decision and becomes controlling when denied it. Use surviving people only. An EGRESS Frame obeys the directive it received; do not improvise a technical assistant who supplies the correct moral answer.
+
+When the first PC follows and the Book opens:
+
+:::read-aloud
+The page is crowded. Names press into the margins and between older lines. The figure ahead is still holding it when the tunnel gives way to a street under another sky. Somewhere in that street, someone is calling for help.
+:::
+
+Use one sensory cue per combat Memory before its hazard: a chain dragging over stone in the Chelish street; falling masonry against a defended opening in the Duskwood attack; cold water carrying household debris in the flood. Make rescue positions visible. Ordinary people are not scenery to describe only after the Party has lost its chance to help. Scroll the board without changing relative distance; turn the physical page only at the authored lock.
+
+For the rapid Cascade, read these short images across ten crowded pages, leaving no new combat or checks between them: **a sleeve slipping from a reaching hand; a bar dropping across a door; wet earth on a shovel; a child beneath a smoke-filled window; cloth folded around a body; feet running through rain; a soldier turning back; a mouth shaping a Name; strangers carrying one person between them; sunrise seen through a narrow opening.** Adapt graphic detail to the table's agreements. These are presentation fragments, not newly assigned historical Keeper biographies.
+
+At the origin:
+
+:::read-aloud
+The river remains. The page is blank. The woman hesitates with the pen above it, looks back at the pages already filled, and begins to write. You can follow the movement of her hand. The Name will not stay in your sight.
+:::
+
+Give the act room to register without adding a voice ordering it. When present-day Crescent Island resolves around them, retain all Restored Identity. Faction participants leave the Memory in their actual condition at the authored point; the next phase does not repair them.
+
 ## Identity
 **Memory + Choice**
 
@@ -828,7 +853,7 @@ Track:
 - terrain markers;
 - one Memory Pressure event at initiative 10;
 - all three Dawn operatives if present;
-- zero or two EGRESS Frames;
+- zero, one, or two EGRESS Frames according to the locked contribution;
 - physical Book prop / page turns.
 
 There is only one mandatory damage target.

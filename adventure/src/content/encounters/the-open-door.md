@@ -21,6 +21,9 @@ links:
   - npc.tarn
   - asset.pilgrim-s-rest
 status: draft
+inventory:
+  - id: inventory.act-three-the-open-door-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -35,6 +38,27 @@ provenance:
 ## At the Table
 
 **Objective:** make welcome compatible with a guest’s real authority to leave. **Situation:** an open, ordinary inn; a neighborhood happily unavailable. **Track:** each affected guest’s At Home / Deeply At Home state and meaningful changes of circumstance. **Recovery:** Maelyn’s offering ceremony supplies an internal opportunity even if everyone critically fails. **No combat or maze is required.**
+
+
+## GM Preparation and Welcome
+
+Prepare the open doorway on a simple room sketch, Maelyn and Tarn if available, the Offering Chest, and one private influence note per PC. Reuse people, objects, food or rooms the Party actually encountered at the Rest. Choose each affected guest's real outside obligation before play; the Wound makes that obligation feel less urgent rather than erasing it.
+
+:::read-aloud
+The door stands open. Inside, someone moves along a bench to make room. Cups are being passed from hand to hand. A shape too tall for its chair bends carefully around the table, listening to a story. Maelyn sees you and reaches for another place setting.
+:::
+
+Resolve the Welcome under its hazard entry. Tell each player the actual limit on their character's priorities, while leaving other actions and judgments available. Do not secretly negate all decisions after a failed save. The empty street outside and the absence of returning workers are observable even to someone who feels at home.
+
+Maelyn speaks while serving: **“There is room. Sit down before you tell me what has happened.”** Tarn's care appears in position and preparation; under the same influence, he may be protecting a room he cannot imagine needing to leave. Neither has become malicious. His freely relinquished sword can matter if encountered, but it is not a required key.
+
+If Tarn is present and affected, the unusual sight is how completely he has put down his guard. He makes a place for Maelyn and waits for her to use it. **“Five minutes. Sit wiv us. You've done enough runnin' about.”** The tenderness is real; the Wound makes staying feel sufficient even while people outside need him. Do not present affection itself as the supernatural trap.
+
+If play earns his recovery, let the old habit of checking the door return before a speech. **“Maelyn. There's people out there. I'm goin' to look. You comin'?”** He asks, leaves room for her answer, and can make a genuine departure if able. **“I want you wiv me”** can be an unusually plain admission, not a demand that she prove her affection. This exchange follows the existing recovery procedure; saying the line neither grants a free save nor ends the Wound.
+
+Run the Offering Chest ceremony even if everyone failed the entry save. Invite a genuine gift, refusal, change of recipient, or question about where a gift goes. **“It must be yours to give.”** Let that principle become difficult for Maelyn through what the players actually do. A qualifying new contradiction permits the specified recovery opportunity, not unlimited identical rerolls.
+
+**Record:** each influence state and distinct recovery trigger; whose departure was chosen, permitted, or forced; what Maelyn understood; offers accepted or refused; and functional Cult availability. A completed truthful act can end the Wound without the preferred speech. Record the one front result and preserve any individual guests' separate unresolved circumstances.
 
 ## Mechanical Reference
 

@@ -17,9 +17,23 @@ canon:
 
 ## Before the First Session
 
-Read [The Campaign at a Glance](/docs/running/campaign-at-a-glance/) for the premise and three acts, then [GM Truths](/docs/running/gm-truths/) for the secret beneath them. [The Reading and Its Branches](/docs/running/reading-and-branches/) explains the persistent choice at the end of Act I.
+Read [The Campaign at a Glance](/docs/running/campaign-at-a-glance/) for the premise and three acts, then [Preparing Your Table](/docs/running/preparing-your-table/) to introduce the adventure to the players. [GM Truths](/docs/running/gm-truths/) explains the secret beneath it, and [The Reading and Its Branches](/docs/running/reading-and-branches/) explains the persistent choice at the end of Act I.
 
-Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers. Prepare the first scenes from [Act I](/docs/act-1/), and choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
+Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers, and [PF2e at the Table](/docs/running/pf2e-at-the-table/) to distinguish familiar procedures from the campaign's custom systems. [Preparing Act I](/docs/act-1/preparing-act-1/) supplies the opening scenes' preparation and packing plan. Choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
+
+## Adventure Profile
+
+| Element | What to prepare for |
+|---|---|
+| Rules | Pathfinder Second Edition, with linked custom rules for the Veiled and the Colony's factions |
+| Party | Six experienced characters; the encounter drafts use level 12 as their baseline, with level 12–13 or higher expected at the table |
+| Advancement | Starting level, advancement timing, and treasure allocation must be settled for the actual Party; this book does not yet prescribe a level schedule |
+| Play | Investigation, negotiation, tactical encounters, rescue, and decisions whose consequences persist |
+| Scope | Three acts in one continuing city and its surroundings; suggested sessions describe pacing, not a fixed campaign length |
+| Preparation | Current world state, the next situation, its opposition and evidence, and the components needed to run it |
+| Companion app | Session Events and Colony Turns maintain the changing world; the book supplies the prepared adventure |
+
+These are capable adventurers. Plan with their actual travel, divination, healing, and combat abilities in view. A spell that bypasses a physical obstacle can move the investigation forward; the resulting discovery still leaves decisions about people, obligations, and consequences.
 
 ## Before a Veiled Encounter
 

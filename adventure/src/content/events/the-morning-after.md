@@ -41,12 +41,39 @@ variants:
       - npc.serevan-ilvar
       - npc.julian-arrett
 status: draft
+inventory:
+  - id: inventory.act-two-the-morning-after-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
   - doc: Campaign Outline
     heading: Session 5 — Dawn / The Morning After
 ---
+
+## GM Preparation and Performance
+
+Carry forward the Reading record before choosing an opening. Have one actual possession, unfinished task, or shared habit from Act I ready; do not manufacture a close relationship the players never formed. Give the morning room to breathe before offering the Manor lead.
+
+::::branch{when=path.the-reading-is-stopped}
+:::read-aloud
+The shutters open. Someone sweeps last night's grit from a doorstep. A cart has stopped to let a breakfast delivery through. The ordinary work of the Colony has begun again.
+:::
+
+If Uldren is present, he checks whether Vara has eaten before discussing where she should sleep. **“Breakfast first. Then a room with a door she can close. The speeches can wait.”** Ask Vara where she wants to go. Her gratitude, anger, or uncertainty follows what the Party actually did; survival does not award forgiveness. Julian can describe the morning as a public victory while reaching for a role for her in it. Let Miriel ask about practical protection before accepting that framing.
+::::
+
+::::branch{when=path.the-reading-succeeds}
+:::read-aloud
+The Colony has begun clearing away the ceremony. Chairs go back inside; a worker checks a list against the things left behind. There is work for everyone, and an orderly place for everything that remains.
+:::
+
+Present the prepared residue as an observation, then let its owner describe the reaction. Perrik compares two entries he personally checked: **“I checked this yesterday. Look—my correction. My initials. I knew why I changed it.”** He can establish a discontinuity, not supply the missing remembered person. Uldren's care may persist as a habit without conscious recognition of whom he cared for.
+::::
+
+**If the Party stays with the aftermath:** play the visit, funeral, treatment, or dispute it chooses. Offer the Manor through the available records or refuge need afterward. No messenger must interrupt a meaningful consequence on schedule.
+
+**Record:** actual custody and injuries; public claims versus private commitments; Vara's intention if living; each residue and who can perceive it if Forgotten. Record live changes as session Events using the [Colony Turn checklist](/docs/running/colony-turn/#running-the-colony-turn-in-the-app); a new act alone does not run another Turn.
 
 ## Opening State
 

@@ -22,6 +22,8 @@ part:
 
 ## The Act in Brief
 
+For the production pass, begin with [Preparing Act I](/docs/act-1/preparing-act-1/), pack from the [component inventory](/docs/act-1/components/), and keep the [campaign record](/docs/act-1/campaign-record/) beside the encounter pages. Each scene now includes GM preparation, narration, decisions and carry-forward state; the inventory distinguishes usable paper substitutes from finished fabrication.
+
 The Party follows Aspis's impossible accounting into a Colony preparing to celebrate a newly Called Keeper. Darkwing meets :ref[Vara]{#npc.vara-cairn} as a person before it understands her office, and the choices it makes around her decide whether she comes to believe these strangers respect her judgment.
 
 The supernatural mystery and the faction investigation matter: the Party meets its first Veiled manifestation, watches the Order save lives competently, and tests competing explanations for what happened. But those events are also the circumstances in which Vara learns what kind of people the Party are.

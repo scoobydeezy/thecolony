@@ -33,6 +33,8 @@ Before an important conversation, decide what the NPC protects, what they fear l
 
 Faction membership is a community, not a script. Members can share an aim while disagreeing about a method. Let someone be helpful, difficult, frightened, or wrong for a reason the Party can understand.
 
+For recurring speakers, use the NPC owner's **Performance Inspiration** and **Voice at the Table** together. The inspiration suggests rhythm, attention and physical presence; the NPC's current objective determines what they say. Celia can be warmly exact while Orlo is technically exact. Uldren's courtesy leaves room for a practical accommodation; Serevan's can close that room. Keep an actor reference at the GM's side of the table, without importing a film character's biography, catchphrases or motives.
+
 Let NPCs change. Death, defection, lost credibility, or an unexpected friendship can transform an institution. Protect narrative momentum by finding an appropriate new bearer for a necessary function, while preserving the consequences of losing the old one. Do not automatically transfer faction assignments.
 
 ## Give Conflict an Objective
@@ -66,6 +68,20 @@ Show consequences without handing down a philosophical grade. An institution may
 Check that optional routes have not become mandatory keys, major promises have earned payoff routes, and surviving factions have shown both their value and their limits. The Party must have enough evidence and freedom to construct its own answer.
 
 Hope lies in people accepting responsibility and remaining willing to revise what they build. The campaign does not need to prove that their final institution will remain wise forever.
+
+## A Narrative Check Before Each Session
+
+Read the next scene's opening and dialogue aloud once, using the current [promise record](/docs/running/promises-and-threads/#keep-a-small-promise-record). Check these questions against the NPC and scene owners:
+
+- **What can this speaker know?** Separate personal experience, institutional records, an inference and a recovered memory. Do not let a correct GM explanation become unearned NPC testimony.
+- **Why this person?** Give each speaker an immediate practical concern and a characteristic action. If several characters could deliver the same line unchanged, replace an abstract statement with what this person wants done now.
+- **What changed their position?** Point to evidence or experience. Cooperation does not automatically cure a blind spot; resisting an institution does not make every member cruel or foolish.
+- **Whose choice is this?** Leave room to interrupt, refuse, disagree or remain estranged. Narration describes perceptible events rather than prescribing what a PC feels. Use the actual Reading branch and NPC availability.
+- **What has the table earned?** A callback needs a witnessed setup. An unvisited route can supply a new discovery, but cannot be treated as a shared memory. Use a current introduction when a faction is encountered for the first time during Totality.
+- **What makes this a living place?** Include work, humor, hospitality or an ordinary disagreement alongside danger. Repeat a few familiar customs; do not make every meal a clue or every resident explain the Colony's central theme.
+- **What remains afterward?** Carry losses, promises, custody and changing relationships forward. An intentionally open question should be distinguishable from a forgotten plot point.
+
+At the end of a session, ask which people or questions the players want to return to. Record their answers without explaining future revelations. This checks whether a setup actually mattered; document review alone cannot establish its emotional effect.
 
 :::design
 From :cite[GM Design Guide]{doc=gm-design-guide}, :cite[Campaign Vision]{doc=campaign-vision}, and :cite[Campaign Outline]{doc=campaign-outline}. Guidance is adapted for running sessions; no new mechanical rewards, required scenes, or outcome protections are added.

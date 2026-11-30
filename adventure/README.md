@@ -82,4 +82,30 @@ Text…
 
 Each player handout links to `/docs/player-handouts/<slug>.md`. The export includes only explicit top-level `:::player-facing` blocks. Nested directives are rejected so private blocks and GM reference expansion cannot enter a download. Tables and record notation remain Markdown. Surrounding GM notes, frontmatter, navigation and the sealed solution stay out of the export. Share the downloaded file, not the GM handout page.
 
-Run `node --test scripts/directory.test.mjs scripts/player-handout.test.mjs` for the directory ownership and export-boundary checks. Normal GM builds also run the existing link validator and privacy scan. These checks do not establish encounter balance or replace a physical playtest.
+The exporter also verifies that a closing fence is at least as wide as its opening fence and lies outside the parsed content. A short or code-indented false closer fails the export rather than including following GM prose.
+
+Run `node --test scripts/*.test.mjs` for directory ownership and export-boundary regression checks. Normal GM builds also run the existing link validator and privacy scan. These checks do not establish encounter balance or replace a physical playtest.
+
+## Act I production pass
+
+The Act I sidebar now begins with preparation, a component inventory, and a GM campaign record. Preparation links to the campaign-wide app workflow in the Introduction. All nine scenes have narration, preparation and carry-forward guidance. Five map entries own schematic specifications; their encounters own keyed layouts. Nine linked inventory kits feed the designer fabrication view, with actual assembly still outstanding.
+
+`sources/act-one-production.yaml` records source roles, recovered chat decisions, new staging and the limit of available chat history. Readiness remains compiled pending physical preparation and playtest; the detailed UFO mission order remains a separate user-authored brief.
+
+## Opening chapters
+
+The Introduction includes the adventure profile, table preparation, PF2e procedures, progression and reward guidance, and the app's Colony Turn checklist. The setting guide covers public knowledge, ordinary services, institutional access, and travel alongside its canonical directories. The Veiled section explains which rules to prepare as they become relevant.
+
+`handouts/campaign-invitation.md` supplies the spoiler-free player pitch through its player-only export. `sources/front-matter-production.yaml` records this pass and its PF2e references. Advancement timing, the final treasure allocation, settlement statistics and market inventory, and a scaled city map remain production work; the opening guidance does not invent them.
+
+## Acts II and III production pass
+
+Both act sidebars begin with preparation, component inventories and campaign records. All 24 scenes and all four Burden phases include performance and preparation material. The inventories cover 24 linked scene kits and 12 schematic map briefs, including the finale's four separate trays. Four new player-only handouts provide Manor annotations, the Vault comparison catalog, House observations and the final agreement worksheet.
+
+The preparation guides preserve actual Reading outcomes, NPC availability and optional routes. Act III explains recording fronts through the existing Sessions workflow, resolving deferred goals without duplicate effects, and locking the support actually earned before the finale. NPC summaries govern suggested dialogue; no new app interface or encounter rebalance is assumed.
+
+`sources/acts-two-three-production.yaml` records coverage, ownership, newly authored staging and remaining physical preparation. `sources/acts-two-three-history.yaml` records sixteen recovered chats and their limits: only bounded recent turns were exposed, with no older cursor or original attachments. Readiness remains compiled pending assembly and playtest; source exports are unchanged.
+
+The follow-up `sources/narrative-continuity-review.yaml` traces all seventeen narrative threads and records fixes, seven editorial continuity cases and remaining watchpoints. Promises and Threads now includes a live payoff record; Aletheia supplies brief reunion scenes and a separate cemetery follow-up; Running Investigations, Relationships and Consequences includes a practical tone and knowledge check for each session. Written coverage does not establish that a live table has noticed or paid a promise.
+
+`sources/dialogue-tone-review.yaml` records the subsequent performance pass: eighteen NPC voice guides informed by their existing inspirations, thirty revised dialogue passages, and Perrik's named Pépé opening. The opener now closely adapts the mail monologue supplied by the user, with no scripted Party replies. Pépé's written name appears in the opening records while his office, history and relationships remain discoveries.

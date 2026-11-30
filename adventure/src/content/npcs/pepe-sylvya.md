@@ -37,3 +37,7 @@ The forgotten Lord-Mayor of the Colony and owner of the estate on which the Mano
 ## Performance Inspiration
 
 Idris Elba
+
+## Voice at the Table
+
+Use the Idris Elba inspiration for an easy physical presence and deliberate, economical questions. Let him examine the record before answering, then turn attention to the people affected. The sparse biography does not support invented civic achievements or a grand speech; recognition of his own obligations is enough.

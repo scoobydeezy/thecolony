@@ -14,6 +14,9 @@ leadsTo:
   - to: event.aletheia
     thread: thread.the-reading
 status: draft
+inventory:
+  - id: inventory.act-three-the-burden-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -37,6 +40,19 @@ provenance:
 | [II — The Borrowed First Keeper](/docs/act-3/the-burden-phase-2/) | Remove borrowed Forms | Form and Relationship |
 | [III — Through Her Eyes](/docs/act-3/the-burden-phase-3/) | Follow the Memories to the original choice | Memory and Choice |
 | [IV — The Succession](/docs/act-3/the-burden-phase-4/) | Restore individual Keeper boundaries | Name |
+
+
+## GM Production Preparation
+
+Use the [Act III component inventory](/docs/act-3/components/) and [campaign record](/docs/act-3/campaign-record/) to prepare all four phases before beginning. Pack the phase materials separately, with the Book's crowded memorial pages, concealed origin page, and single-Name succession pages in their proper sequence. No prop should expose Aletheia's Name early.
+
+Freeze the front contributions actually earned at entry. Record each faction's capacity, direction and relevant people; record Perrik and Kelda separately. Pending fronts give no retrospective aid. Apply this page's contribution table before each phase's full-strength examples. An NPC who died, departed, or refused is not restored because their miniature appears in the packing list.
+
+Tell players when the fiction permits a recovery interval. The first interphase Window runs in initiative under its rules; the pause before the Echo chase allows the recovery described in Phase III. Neither grants a free daily reset. If ending a session mid-phase, photograph or transcribe positions, current HP, conditions, Ward/Pressure, faction uses and pending triggers before dismantling the board.
+
+Keep the question behind each phase in view: what was built later, what belonged to someone else, what one woman experienced and chose, and which distinct lives an office treated as interchangeable. Describe the evidence damage exposes. Players need not recite an essay to earn the Restoration the procedure has already established.
+
+If Serevan is unavailable, prepare the existing Exceptional Continuity adaptation before the finale. State where the Last Secret's truthful evidence survives; do not resurrect him, create an unknown replacement villain, or quietly grant an unrelated NPC Book-handling permission. The scene-specific solution must preserve actual campaign outcomes.
 
 ## Entry and Persistent State
 
@@ -366,61 +382,9 @@ Prepare:
 
 ---
 
-## Narrative Placeholders
+## Performance Ownership
 
-Exact dialogue remains deliberately unfinished.
-
-The following placeholders preserve the required beats without locking performance prose too early.
-
-### Serevan Takes the Book
-
-The emotional sequence is:
-
-1. recognition of Aletheia;
-2. compassion;
-3. taking the Book gently;
-4. stepping physically between her and Darkwing;
-5. institutional certainty hardening into opposition.
-
-Placeholder thesis:
-
-> “You have mistaken survival for cruelty because you arrived late enough to see only the cost.”
-
-> “I have buried people when these protections failed.”
-
-> “You have pulled apart what you did not have to rebuild afterward.”
-
-> “You will do no more damage to my Colony.”
-
-### Serevan's Last Secret
-
-He does not need to repent.
-
-Placeholder:
-
-> “I knew her name.”
-
-> “I thought knowing why she chose was the same as knowing why everyone after her must choose.”
-
-> “Her name was Aletheia.”
-
-### Aletheia After Naming
-
-She should speak as a person, not an oracle.
-
-Placeholder:
-
-> “I chose once.”
-
-> “They chose after me.”
-
-> “The weight is still here.”
-
-> “You know what it is now.”
-
-> “What happens to it next is not mine to decide for you.”
-
----
+Playable performance cues now live with each phase. Phase III owns the Memory Cascade and origin presentation; Phase IV owns Serevan taking the Book and yielding the Last Secret. Aletheia and The Light Remains own the post-combat conversation and implementation. These are authored performance options, not mandatory dialogue or newly recovered historical quotations.
 
 ## Remaining Work
 
@@ -431,8 +395,7 @@ Remaining work is table preparation and refinement:
 - numerical balance adjustment through play;
 - exact battlemap / template dimensions;
 - physical prop production;
-- exact Memory Cascade images;
-- final dialogue / performance writing;
+- adaptation of authored narration and Memory images to the table;
 - exact choice of any additional named Dawn loyalists if play supplies them;
 - backfill any historical Keeper details that later story development makes useful.
 

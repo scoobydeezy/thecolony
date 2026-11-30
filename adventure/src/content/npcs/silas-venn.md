@@ -105,6 +105,10 @@ For the first time in years, the observer of institutional certainty must decide
 
 Still, attentive, and precise. He asks questions because he genuinely wants the answer, not because he is performing mystery. Let long pauses feel like active listening rather than detachment. His hope should be visible only in the care with which he tests it.
 
+## Voice at the Table
+
+Use the Billy Crudup / G-Man reference for exact placement of emphasis and attentive pauses, without importing cryptic diction or a supernatural identity. Answer the direct question before asking one in return. He can say that he does not know. When implicated, stop the note-taking and let the silence be personal rather than an invitation to another lecture.
+
 ## Pressure Response
 
 He becomes quieter and reduces every question to the one assumption that actually matters. When personally implicated, he stops taking notes.

@@ -30,7 +30,15 @@ export function playerHandout(body, title) {
     for (const child of node.children ?? []) safe(child);
   };
   for (const block of blocks) {
-    if (!/(^|\n):{3,}\s*$/.test(body.slice(block.position.start.offset, block.position.end.offset)))
+    const start = block.position.start.offset;
+    const source = body.slice(start, block.position.end.offset);
+    const opening = source.match(/^(:{3,})player-facing\b/);
+    const closing = source.match(/(?:^|\n) {0,3}(:{3,})[\t ]*\r?\n?$/);
+    const closingStart = closing ? start + closing.index + (closing[0].startsWith('\n') ? 1 : 0) : -1;
+    // A shorter fence does not close a wider directive. A closing line must
+    // also be outside the parsed content, rather than text inside a child.
+    if (!opening || !closing || closing[1].length < opening[1].length ||
+        block.children.some((node) => node.position.end.offset > closingStart))
       throw new Error(`Line ${line(block)}: the :::player-facing block is not closed`);
   }
   const chunks = blocks.flatMap((block) => block.children

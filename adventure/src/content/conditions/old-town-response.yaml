@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schemas/condition.schema.json
+id: condition.old-town-response
+slug: old-town-response
+name: Old Town Response
+variesBy:
+  subject:
+    kind: goalStage
+    id: goal.answer-the-reckoning
+  rows:
+    - state: Planning
+      text: ""
+      stress: 0
+    - state: Progressing
+      text: Shattered cells pass word through the Dead Drop Network and gather at the edges of Old Town.
+      stress: 0
+    - state: Ready
+      text: An organized Shattered response moves into the Old Town cemetery as the Broken Bell rings unstruck.
+      stress: 0
+    - state: Accomplished
+      text: The Shattered keep an organized response at Old Town, able to expose and act on its reclaimed history (the Dead Drop Network's status records how much survived).
+      stress: 0
+    - state: Failed
+      text: The Shattered response at Old Town collapsed; its cells are scattered.
+      stress: 0
+    - state: Retired
+      text: ""
+      stress: 0
+status: draft

@@ -1,0 +1,59 @@
+date: '2026-11-29'
+scope: Introduction, Colony setting guidance, and Veiled orientation before Act I.
+authority: >-
+  Current canonical entries and accepted user decisions govern. The source exports remain untouched.
+  This pass adds GM preparation and presentation guidance; it does not rebalance encounters, choose
+  an advancement schedule, allocate treasure, change character biographies, or alter app state.
+method: >-
+  Reviewed the existing opening chapters against the campaign premise, GM planning principles,
+  Act I preparation, and owning Veiled and faction rules. Used current canonical documentation as
+  the reconciled source of campaign facts. New guidance and invitation prose are authored material,
+  not quotations claimed to have been recovered from earlier chats.
+changes:
+  - Gave the book home its Results Pending title, a premise, and a player invitation link.
+  - Added an adventure profile and an ordered preparation route through the Introduction.
+  - Added Preparing Your Table with materials, character hooks, content discussion, knowledge handling, and launch checklist.
+  - Added a player-only campaign invitation with no hidden history or required secret character connection.
+  - Added PF2e at the Table to distinguish ordinary modes and actions from custom systems and narrative records.
+  - Expanded encounter preflight, advancement choices, equipment preparation, and reward accounting.
+  - Moved the existing app workflow to the Introduction and retained the Act I heading and forwarding link.
+  - Expanded setting use through public knowledge, witness knowledge, practical services, access, and travel.
+  - Added preparation sequencing for Veiled rules and included Containment as an early Pattern lesson.
+  - Clarified the stopped Reading branch preserves whether Vara chose to stop or was prevented.
+ownership:
+  - Rules and Source entries retain formulas, action procedures, derived values, and interaction definitions.
+  - Encounter pages retain their opposition, evidence, clocks, layouts, Trust, Agency Stance, and outcome procedures.
+  - Character, faction, institution, and location entries retain individual canonical facts.
+  - Introduction owns the campaign-wide app checklist; Act I links to it without duplicating the steps.
+  - Handout owns the player invitation; sharing instructions direct readers to its player-only export.
+  - Live app history retains played outcomes; no canonical starting state was changed to represent play.
+pf2eReferences:
+  - title: Paizo — Modes of Play, Encounter
+    url: https://paizo.com/blog/modes-of-play-encounter
+    use: Basic initiative, round, action, and reaction orientation.
+  - title: Paizo — Experience the World in Exploration Mode
+    url: https://paizo.com/blog/experience-the-world-in-exploration-mode
+    use: Exploration and transitions into precise sequencing.
+  - title: Paizo — Pass Time Between Adventures with Downtime Mode
+    url: https://paizo.com/blog/pass-time-between-adventures-with-downtime-mode
+    use: Longer activities and available fictional time.
+  - title: GM Core — Combat Threats and Different Party Sizes, via Archives of Nethys
+    url: https://2e.aonprd.com/Rules.aspx?ID=2716
+    use: Six-character moderate and severe budget calculations and distinction from awarded XP.
+  - title: GM Core — Treasure for New Characters, via Archives of Nethys
+    url: https://2e.aonprd.com/Rules.aspx?ID=2662
+    use: Starting allocation alternatives without choosing the Party's actual level or equipment.
+  - title: GM Core — Treasure by Level, via Archives of Nethys
+    url: https://2e.aonprd.com/Rules.aspx?ID=2656
+    use: Continuing treasure over a level and adjustment to actual party size.
+remainingProduction:
+  - Confirm actual starting level, advancement timing, and full treasure allocation during encounter preparation.
+  - Supply the table's detailed mission briefing; no invented UFO mission order.
+  - Complete the settlement profile, market availability, and scaled city map if needed for the table.
+  - Assemble physical components and test encounters with the actual Party; compiled does not mean playtested.
+validation:
+  sourceAwareCheck: 'Pass: 382 entities, 239 Markdown files, 17 migration concepts.'
+  documentationTests: '15/15 pass, including player export boundary checks.'
+  gmBuild: 'Pass: 428 pages, 190668 internal links; privacy scan clean across 885 files and 260 private snippets.'
+  designerBuild: 'Pass: 447 pages, 203548 internal links.'
+  invitationExport: 'Pass: inspected generated 256-word download; player prose present, with no metadata, directives, GM notes, hidden identities, or book links.'

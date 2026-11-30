@@ -1,0 +1,164 @@
+date: '2026-11-29'
+scope: Narrative, characterization, setup/payoff, branch knowledge and tone review after the Acts II and III production pass.
+status: reviewed-with-open-watchpoints
+method:
+  - Read all seventeen thread summaries and enumerate their references across all thirty-three scene owners.
+  - Compare new Act II and III narration and dialogue with NPC personalities, blind spots, portrayal and pressure responses.
+  - Trace key Act I setups through optional investigations, the Reading branches and the finale.
+  - Compare closing scenes with Promises and Threads, Everyday Life, GM Truths, branch guidance and current rule owners.
+  - Review adversarial continuity cases as editorial walkthroughs; these are not simulated sessions or playtests.
+  - Use existing reconciliation and history records; no additional inaccessible chat history is claimed as recovered.
+findingsFixed:
+  - id: narrative.morning-after-scope
+    issue: Branch labels enclosed the read-aloud but left living-Vara and Forgotten-residue performance paragraphs in shared prose.
+    resolution: Keep each corresponding paragraph inside its branch container.
+    owner: src/content/events/the-morning-after.md
+  - id: narrative.eclipse-sequence
+    issue: Successful-path synopsis placed the eclipse during the Observer conversation while the accepted sequence places it after reveal and relationship acknowledgment.
+    resolution: Align the synopsis with the branch owner; correct the malformed reference to the Party.
+    owner: src/content/events/eclipse.md
+  - id: character.kivren-pronouns
+    issue: New Broken Bell performance prose used His despite the NPC owner's explicit They/Them.
+    resolution: Use Their and make this return conditional on actual presence.
+    owner: src/content/events/the-broken-bell.md
+  - id: character.tom-encounter-label
+    issue: Tom's Narrative Role called the Act II six-life encounter Sunny, confusing it with the Act III Name reveal.
+    resolution: Link the current Old Town encounter; preserve the delayed Sundara reveal.
+    owner: src/content/npcs/tomlin-cobb.md
+  - id: payoff.reunion-instructions
+    issue: The finale listed people it could recognize without supplying enough practical exchanges for an unplayed route.
+    resolution: Add brief evidence-based cues for Evin/Gressa, Marek/Vara, Pepe/Registry, Willow/Miriel and Portia/House, including absence, prior resolution and loss.
+    owner: src/content/events/aletheia.md
+  - id: payoff.sundara-fallback
+    issue: A nearby recovered presence and a now-legible Old Town record could imply automatic revelation or transport when Aletheia is Named.
+    resolution: Keep the fallback in the actual cemetery with surviving keyed evidence, access and hazards; preserve incomplete answers and the existing front result.
+    owner: src/content/events/aletheia.md
+  - id: tone.vara-voice
+    issue: Eclipse's suggested carry question sounded more like a statement of the campaign theme than Vara's immediate objection to being discussed.
+    resolution: Use her direct demand to be asked, then let her respond to the actual proposal.
+    owner: src/content/events/eclipse.md
+  - id: payoff.review-guidance
+    issue: Promises and Threads still described finale fallbacks as future authoring obligations and had no explicit live status distinctions.
+    resolution: Link the written scenes, expand the personal promise list, add evidence/knowledge/payoff statuses and a session-level narrative check.
+    owners: [src/content/docs/running/promises-and-threads.md, src/content/docs/running/running-the-game.md]
+threadReview:
+  - id: thread.bad-maps
+    setup: Vara's interests and street corrections.
+    return: Preserved corrections on the Manor map; Marek's hand; the difference between an account and a life.
+    safeguard: No required route or final map puzzle; do not supply a remembered speaker on the Forgotten branch.
+  - id: thread.crescent-island
+    setup: Two distinct Manor leads on the same island.
+    return: Dawn rescue history and the House; riverbank origin in the finale.
+    safeguard: Shared location does not make either optional investigation a prerequisite.
+  - id: thread.egress
+    setup: Prisoners/Containment and damaged OCC reference.
+    return: Deliberate Vault experiment, Memory comparison and the Breach's containment assumptions.
+    safeguard: Candidate identity is not the hidden subject; validation is not consent or reintegration.
+  - id: thread.faction-conflict
+    setup: Useful institutions pursuing partial answers.
+    return: Implemented operations collide at Confluence; fronts and the final agreement preserve capability and refusal.
+    safeguard: No universal redemption or reconciliation; actual state determines participation.
+  - id: thread.old-town
+    setup: Tom's precise relationships and repeated Sunny; six other lives.
+    return: Sundara's grave and whistle in Sunny; evidence-dependent cemetery follow-up if missed.
+    safeguard: Sundara is not a Keeper; Tom and the district are not automatically cured.
+  - id: thread.pepe-sylvya
+    setup: Anonymous signatures and obligations; apparently ownerless Manor.
+    return: Optional Vault evidence; Company II; testimony beside the investigated account.
+    safeguard: Do not reveal Lord-Mayor identity at the opening; later recognition does not settle every claim.
+  - id: thread.the-cloth-toy
+    setup: Gressa, the returned toy and the enormous infant reconstruction.
+    return: A Life's adult Keeper; Evin asking after his mother at the Host if unpaid.
+    safeguard: He grew up; the infant is not his whole life. Preserve Gressa's actual condition and custody.
+  - id: thread.the-dusk-of-the-dawn
+    setup: Family sign, Charter and prepared extraction route.
+    return: Rescue team's voluntary stop; Willow's choice; optional family conversation afterward.
+    safeguard: Respecting refusal is success; hearing the history at the end does not award a Keystone or front score.
+  - id: thread.the-face-of-the-unknown
+    setup: Hospitality, devotional Forms and the blank Face.
+    return: Projection exposed at the Shape; reception becomes control at the Open Door.
+    safeguard: Learning one limit does not automatically cure Maelyn's other blind spot; a gift is not a compulsory price.
+  - id: thread.the-first-witnesses
+    setup: Custody and domestic arrangement in the House.
+    return: Context restoration challenges the former institutionalist; Tangled Web tests preserved relationships against persuasive appearances.
+    safeguard: Celia is not omniscient; Portia's surname does not establish unrecorded kinship.
+  - id: thread.the-keeper
+    setup: Vara's curiosity, usefulness, risk, trust and stated intentions.
+    return: Living agency or reconstructed relationship, first Company branch, actual reunion and final commitments.
+    safeguard: Survival is not forgiveness; remembrance is not ownership; neither branch is the moral answer key.
+  - id: thread.the-manor
+    setup: Refuge or property anomaly according to the Reading.
+    return: Maintained workspace and map; Silas's eventual account; Pepe's identity.
+    safeguard: Occupation is evidence rather than an abandoned treasure cache; early contact with Silas is allowed.
+  - id: thread.the-missing-father
+    setup: Compass, household absence and inherited cartographic habits.
+    return: Optional Engram, Observer's map correction and Marek's own testimony.
+    safeguard: No mandatory Vault subject; a father can explain his choice without judging his daughter's.
+  - id: thread.the-observer
+    setup: Map questions, maintained Manor and possible early introduction.
+    return: Full reveal ends Act II; final notebook remains open-ended observation.
+    safeguard: No engineered crisis, deity hint, omniscient verdict or sequel threat invalidating the ending.
+  - id: thread.the-official-duskwood-story
+    setup: External-threat account and the forest investigation.
+    return: Old Town's internal catastrophe and the Book's historical reconstructions.
+    safeguard: Real forest dangers and a historical attack do not prove that the Veiled originate there.
+  - id: thread.the-reading
+    setup: Effective ritual, human care and concentrated cost.
+    return: Distinct branch consequences; crowded memorial before single-Name succession; Aletheia and agreed Final Reading.
+    safeguard: Willingness is not a magical compulsion; final implementation has no new test or hidden price.
+  - id: thread.the-reckoning-is-coming
+    setup: Map annotation and Broken Bell password.
+    return: Shattered evidence, Old Town and the physical Totality alarm.
+    safeguard: Password does not expose the whole history; unresolved bell geography does not establish a second named bell.
+editorialWalkthroughs:
+  - case: Reading completes; EGRESS and Old Town both skipped.
+    result: Residues, Manor and Observer support the central relationship; finale offers Marek and Evin testimony, while Sundara remains a separate evidence-dependent follow-up.
+  - case: Vara voluntarily stops versus the Party forcibly stopping her.
+    result: Same structural branch, different intent and trust; Morning After and reunion preserve disagreement rather than awarding forgiveness.
+  - case: Act II route omitted; corresponding faction first encountered at Totality.
+    result: Current practical introductions and local scene evidence remain usable. Do not narrate prior shared experience or award absent contributions.
+  - case: A Life already resolved and Gressa later injured, absent or dead.
+    result: Evin's new exchange begins with what happened since; no repeated reveal or automatic maternal recovery.
+  - case: Kivren detained; Tom absent; optional witnesses unavailable.
+    result: Do not restage them. Separate documentary leads from personal testimony; surviving evidence may support a partial answer, not replacement memories.
+  - case: One to five fronts pending, lost or otherwise unavailable at finale entry.
+    result: Existing local finale evidence remains necessary; no retrofit of full-strength assistance, retroactive front result or intact destroyed Asset.
+  - case: Party rejects a friendly reunion or declines personal living Anchorship.
+    result: Acknowledgment can coexist with estrangement; final commitments stay voluntary within a viable agreement.
+toneReview:
+  strengths:
+    - Ordinary work and hospitality make the Colony recognizable before their absence becomes meaningful.
+    - Factions retain genuine competence and different failures rather than becoming seven villain speeches.
+    - Serevan's gentleness and absolute authority remain consistent; the Last Secret is knowledge, not sudden personal acquaintance with Aletheia.
+    - The Observer asks precise questions and stops short of grading the ending.
+    - Combat discoveries make later explanations earned; the conclusion can include grief without negating success.
+  watchDuringPlay:
+    - Many leaders are restrained speakers; distinguish their actions, immediate goals and sentence rhythm rather than adding more philosophical dialogue.
+    - Keep human warmth and comic competence beside the eerie material; do not make every mundane object a portent.
+    - Limit consecutive reunions and speeches. Let player interest select the next person.
+    - Customs have evolving meaning, not one newly decoded origin or an obligatory complete set of callbacks.
+    - A player knowing a Name is different from their character recovering the relationship or satisfying the owning procedure.
+openWatchpoints:
+  - id: exceptional.vara-before-confluence
+    observation: The accepted stopped-path sequence specifically requires Vara's completed and rejected second Reading while Darkwing is at the Assembly.
+    action: If play makes her unavailable before that point, the book needs a campaign-specific adaptation; do not secretly undo the outcome or treat the sequence as permission to force custody.
+  - id: exceptional.last-secret
+    observation: Phase IV has a conditional Kelda succession and the overview allows an adaptation from established testimony or records. Neither supplies a fully staged version for every loss of both bearers.
+    action: Prepare the actual bearer, evidence and handling eligibility before the finale using the owning rule; do not invent automatic Book permission or an unknown replacement villain.
+  - id: deliberate.open-questions
+    observation: Observer origin, Serevan's recognition by the Book, founding purpose, Calling selection and the Spider object's independent future remain open.
+    action: Preserve them as intentional limits, not missing solutions that a narrator must improvise.
+  - id: live.emotional-payoff
+    observation: Written scenes can offer a payoff but cannot establish that the players noticed the setup or found the response meaningful.
+    action: Use the live promise record and brief post-session feedback; readiness remains compiled, not playtested.
+ownership:
+  - NPC owner corrected only for the stale encounter label; no new identity, biography or mechanical profile.
+  - Scenes own their new performance and fallback material; existing source and faction mechanics remain authoritative.
+  - No edits to source exports, live app state or application code; no commits.
+validation:
+  sourceAwareCheck: 'Passed: 422 entities, 285 Markdown files, 17 migration concepts.'
+  documentationTests: 'Passed: 15 of 15.'
+  gmBuild: 'Passed: 450 pages, 210301 internal links; privacy scan clean across 934 files and 259 private snippets.'
+  designerBuild: 'Passed: 469 pages, 223769 internal links.'
+  renderedInspection: Reunion headings and the narrative checklist appear in built GM pages; parsed Morning After containers include only their corresponding branch-specific performance paragraphs.
+  diffWhitespace: Passed.

@@ -20,6 +20,9 @@ links:
 variesBy:
   - branch.the-reading
 status: draft
+inventory:
+  - id: inventory.act-two-the-observer-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -28,6 +31,22 @@ provenance:
   - doc: Character Briefs
     heading: The Observer - Silas Venn > Relationship to the Party
 ---
+
+## GM Preparation and Reveal in Conversation
+
+Lay out the map as the Party last left it. Mark only routes it actually pursued. Have one correction in Marek's hand, the selected OCC record if tested, and an actual Party decision ready. Read :ref[Silas's portrayal]{#npc.silas-venn}: he is precise, attentive, and personally implicated; he is not a cryptic judge.
+
+:::read-aloud
+The room is familiar. The man beside the map has moved his chair to leave space for you. A notebook lies open under his hand. He looks at the marks you added, then closes it.
+:::
+
+**“Yes. My map. The corrections are several people's work.”** Let the Party question him. Answer the concrete accusation first: who made the map, whether he engineered the crisis, what he withheld, or why he watched. He can acknowledge withholding his larger question without claiming to have predicted the Party's choices.
+
+If they activated an OCC record, use genuine surprise: **“You put it into the Core?”** Pause, then ask what happened. He does not congratulate them for following a plan he never made. When Marek's contribution becomes personal, let Silas stop taking notes. **“I kept his corrections.”** Do not grant him a restored shared biography merely because he recognizes the loss.
+
+On the successful Reading path, ask the scene's relationship question and wait for the players' own answers. Bring back a particular action, promise, or disagreement if they need a concrete starting point. No required affectionate speech and no declaration that Vara wanted to be reconstructed. On the stopped path, let the living Vara answer for herself if present.
+
+End when the revelation has made the next responsibility clear. Do not prolong the interview until the Party accepts Silas's philosophy. **Record:** recovered relationships, revelations actually stated, unanswered questions, and the correct eclipse timing. His final origin remains unknown.
 
 ## Opening State
 

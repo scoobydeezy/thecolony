@@ -33,6 +33,9 @@ variants:
     synopsis: >-
       Miriel discovers her grandparents' letters and an operational copy of the Dawn Charter; the evidence proves that the historical rescue succeeded at everything except bringing the Keeper out. When the Party reopens the sealed breach into the Ritual Chamber, the tunnel's Wound recognizes living Vara as the Keeper to be extracted. Six remembered rescuers manifest in the historical team's roles, each unmistakably resembling a member of Darkwing but with subtly wrong anatomy, and begin hauling Vara toward the river. Pulling her back toward the Chamber is the same mistake with a different answer: neither end of the tug is victory. When Vara demands that the contest stop, Darkwing wins only by voluntarily abandoning it; the remembered Captain orders the stand-down and Choice is Restored. The truth surfaces in full: the Keeper chose to stay, and Miriel's grandfather respected her choice. The encounter forces the Party to confront whether stopping Vara's Reading preserved her agency or substituted the Party's choice for hers.
 status: draft
+inventory:
+  - id: inventory.act-two-revolutionaries-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -47,6 +50,23 @@ provenance:
 ## At the Table
 
 **Objective:** recognize that the target owns the decision, then voluntarily stop the tug. **Board:** two-wide Faceoff formations and a nine-space Progress Track (−4 to +4). **Track:** Front occupants, Line readiness, target Strain, and the six rescuers. **Important:** neither endpoint resolves the Wound.
+
+
+## GM Preparation and the Person in the Middle
+
+Prepare two 2-by-4 formation boards, the nine-space Progress track, target marker, six fixed-role mirror tokens, and the damaged maneuver evidence. Assign each mirror a current PC's outward resemblance with one wrong anatomical detail. Use the existing squad statistics, never copies of PC abilities. Read Miriel and, if applicable, Vara before choosing their responses.
+
+:::read-aloud
+Six figures approach through the route you have reopened. One holds its shoulders the way one of you does. Another carries a familiar outline of equipment. Then it moves, and the resemblance fails: an elbow bends where no elbow should be. They make room for one another with practiced precision.
+:::
+
+Give the Party the promised preparation time and let it choose its formation. Put the target on the dividing Line. The first objection must be audible: **“Stop. You're hurting me.”** Do not wait for several damaging tugs before allowing the person to speak. Vara's words follow her established stance; Miriel names the actual violation with characteristic firmness: **“I've told you to stop. Let go. Let me move.”**
+
+Describe Strain as the cost to that person, without turning suffering into an extended spectacle. At an endpoint, show that the target is still being held and the contest still harms them. The damaged fourth maneuver and the historical evidence offer routes to understanding; do not require a particular ethical speech or hide the possibility of voluntarily leaving the Front.
+
+When the Party meets Restore Choice's requirements, the remembered Captain's command can be a single **“Stand down.”** Let the mirrors step back before explaining the recovered history. Miriel examines the revised Charter with a different understanding of its words, rather than delivering a lecture on the entire faction.
+
+**Record:** target, their stated choice, Progress, Front readiness, shared reaction, Strain and current HP, mirror positions, whether a voluntary stop or Dispersal occurred, and what evidence revealed the historical refusal. Keep injury and damaged relationships afterward. Access to the Dawn Charter follows the actual agreement; it is not automatic ownership of a family inheritance.
 
 ## Opposition and Source
 

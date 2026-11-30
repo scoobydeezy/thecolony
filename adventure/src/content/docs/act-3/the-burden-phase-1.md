@@ -17,6 +17,21 @@ readiness:
 
 Use the **contribution table in :ref[The Burden]{#encounter.the-burden}** to select full, damaged or absent capability before applying a faction’s phase procedure. The phase’s full-strength descriptions do not override a Damaged front.
 
+
+## GM Performance and Setup
+
+Use the 12-by-12-square arena below. Orient the Pattern cards to the processional axis before placing figures; keep sector numbers on the GM key and use the visible glyphs on the player board. Prepare eight emitter tracks, the lane and exclusion marker, both burst sizes, and only the Graspers warranted by the locked Shattered contribution.
+
+:::read-aloud
+From this end of the mall, the stone figure seems to hold the eclipse. Then the alignment ceases to be an illusion. Light runs along the rays around the pedestal. The stone does not take a step. The space around it begins to move instead.
+:::
+
+Show the charged sectors and their vertical layers before resolving the discharge. Explain the visible glyphs as the characters see the charge; uncertainty lies in positioning under pressure, not in an unreadable prop. If Perrik's Forecast is available, he follows the Pattern through his records: **“Same sequence. There. That's next.”** His contribution is prediction, not control of the Source.
+
+At the authored damage thresholds, use one brief observation: the facing breaks into layers of different work; later ray geometry crosses older stone; the raised arm fails while the eclipse remains suspended. These are discoveries earned by damage. No additional history check or required phrase stands between 0 HP and Restoration.
+
+At collapse, move figures to the next board with their actual wounds and resources. Keep the Book's distinct marker visible as it becomes exposed; clear the Graspers and mark Context and Pattern Restored. Announce the start of the interphase Window before anyone spends recovery actions.
+
 ## Identity
 **Context + Pattern**
 

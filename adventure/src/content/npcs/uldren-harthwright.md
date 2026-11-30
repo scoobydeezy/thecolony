@@ -83,6 +83,10 @@ He must eventually decide whether caring for her means preparing her for sacrifi
 
 Impeccably courteous, prepared for everything, and gently resistant to any rule that reduces the Keeper’s dignity. His affection appears through logistics: food already packed, permissions already secured, and one more contingency than anyone expected.
 
+## Voice at the Table
+
+Use the Jeremy Irons / Alfred inspiration for unhurried courtesy and dry practical understatement. He answers a sweeping proposal with the coat, permission, meal or exit it will require. An objection can arrive as a perfectly polite correction. Avoid speeches explaining his care: he has already packed what someone needs.
+
 ## Pressure Response
 
 His warmth contracts into perfect formality. Every sentence becomes procedure, and every procedure is quietly bent toward keeping the Keeper safe.

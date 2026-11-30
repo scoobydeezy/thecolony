@@ -21,6 +21,9 @@ links:
   - asset.pilgrim-s-rest
   - asset.face-of-the-unknown
 status: draft
+inventory:
+  - id: inventory.act-two-the-shape-of-someone-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -35,6 +38,25 @@ provenance:
 ## At the Table
 
 **Objective:** relinquish projections, then receive the Weight they actually created. **Board:** six selected art stations and Totems, central Face, PC Capture Strength, and active Form Claims. **Threshold:** three Releases flip all projections; the second phase is guided return, not another kill phase.
+
+
+## GM Preparation and Production Layout
+
+Prepare twelve distinct Form prompts with matching tokens; use the owning creature's package names and abilities. Select the six used in the rite without changing what the participants said. The proposed physical kit uses six single-square outer plinths, a seventh central Face plinth, and a creature display with three visible Form slots. A reflective blank Face is optional; a plain mask card works. Do not add powers because a miniature has an extra horn or limb.
+
+For a first tabletop layout, use an 80-foot square with the Face at its center. Place the six outer station centers roughly 30 feet from it, distributed evenly around the room. Mark each station's control zone as a 15-foot square and preserve open routes between them. The central interaction zone is a 15-foot square around the Face. These are authored staging dimensions, not a universal Source radius; check bases, movement and sightlines before play. The :ref[ritual-floor map brief]{#map.pilgrims-ritual-floor} records the drawing specification.
+
+:::read-aloud
+The first feature is recognizable because one of you just described it. Another joins it at the wrong angle. The blank face at the center has not changed, but the thing gathering around it has begun to look like the words spoken in this room.
+:::
+
+Name each visible correspondence when it appears. Maelyn initially treats disagreement as partial revelation: **“Wait. Let us see what it is showing us.”** If that fails under observation, let her watch rather than instantly supply the answer. Tarn, if present, moves guests out of dangerous approaches: **“Mind your feet. Wiv me. That's it.”** To Maelyn he uses her name quietly, then asks **“Want a hand?”** while indicating the clear route. He can offer protection without ordering her away from her own decision. He is not an extra Capture Strength source unless the encounter expressly provides one.
+
+At each Release, use the player's actual interpretation: the wings, reach, or protection they supplied falls away. After the third, turn all six cards to their blank backs. Pause long enough to make the absence readable, then show the remaining Weight following concentration under the existing procedure. Do not announce another enemy health bar or call it the Forgotten person beneath the mask.
+
+**Record:** interpretations, Released Forms, individual Capture Strength, current station control, and the actual destination of the remaining Weight. After resolution, Maelyn can hold a blank card for a moment: **“I thought I was listening.”** That admission does not resolve her later difficulty letting guests leave. Record the Face's custody and terms separately from gratitude.
+
+If Tarn is there for that admission, let him stay beside her without finding a lesson to teach. **“Don't have to say anyfin' yet.”** He can gather the abandoned cups while she collects herself. His tenderness does not erase what happened or require her to accept his comfort.
 
 ## Reference at the Table
 

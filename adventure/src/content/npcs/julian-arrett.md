@@ -85,6 +85,10 @@ He helps make resistance possible, gives reform public force, and may be essenti
 
 Warm, fluent, and instinctively aware of the room. He remembers names and returns other people’s ideas in language that makes them sound like part of his vision. Private impatience should appear only when someone refuses the role his narrative assigned them.
 
+## Voice at the Table
+
+Use the Rob Lowe inspiration for easy fluency, reassuring certainty and instinctive awareness of an audience. He names an achievement and draws the listener into it before addressing the awkward detail. In private, let the charm briefly fall away when someone refuses the assigned role. Avoid making every sentence transparently dishonest: he is effective because he can make a real opportunity sound inevitable.
+
 ## Pressure Response
 
 He becomes more theatrical in public and more controlling in private, compressing uncertainty into a narrative the crowd can act upon.

@@ -20,6 +20,9 @@ links:
   - npc.sundara-cobb
   - asset.broken-bell
 status: draft
+inventory:
+  - id: inventory.act-three-sunny-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -34,6 +37,23 @@ provenance:
 ## At the Table
 
 **Objective:** locate Sundara’s actual grave and sound its whistle. **Board:** the cemetery prototype below; four individual Sundara slots plus the Troop. **Information:** individual Dispersals flare the nearest grave; Troop damage gives no probe. **Finish:** a truthful Name boundary ends the mass false Sundaras, while Old Town’s larger Weight remains.
+
+
+## GM Preparation and the Returning District
+
+Use the exact 24-by-30 cemetery prototype below, with the private grave-number key and chosen true grave fixed before play. Prepare four individual Sundara markers, one Troop representation, Tom, the whistle, and a separate grave-test ledger. Only add the six calibration Anchors if earned in Act II; preserve their actual Names and positions.
+
+:::read-aloud
+The missing part of the wall is back. Its broken stone ends against an unbroken black surface, with no mortar joints and no reflected light. Beyond it, the bell keeps ringing. Figures move between the graves. Tom calls out, “Sunny,” and more than one head turns.
+:::
+
+Let that shared response be the first unmistakable clue. An individual Dispersal visibly affects the nearest stone; if the first observation is missed, present the next available tell. The Troop does not generate grave probes. Keep a transparent player record of tested stones and received bands or directions, while the full coordinate key stays private. Never move the answer to match a player's guess.
+
+Tom gives precise practical directions under pressure. **“The gap by the path, Sunny. Not over the marker.”** His Fracturing is not general incompetence. If Shattered responders are present, show what they are doing to protect people or preserve the network; their presence alone does not earn a Stable result.
+
+At the correct grave, reveal the swallow, the recess and the damaged inscription together. When the whistle sounds, let the mass become still before Tom walks to it. His **“Sundara”** needs no extra persuasion or performance check. Do not give the zombies the whistle's sound in earlier scenes or imply that this has cured Tom.
+
+**Record:** previous distinct grave tested, temporary flares, individual return slots, Troop state, whistle custody, genuine Name recovery, survivors, and the single capped Shattered front result. Carry any unresolved Wound and network losses forward independently.
 
 ## Mechanical Reference
 

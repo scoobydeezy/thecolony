@@ -25,6 +25,9 @@ links:
 status: draft
 readiness:
   status: compiled
+inventory:
+  - id: inventory.act-one-containment-kit
+    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 3 — Dusk > EGRESS Route — Containment
@@ -37,6 +40,42 @@ provenance:
 ## At the Table
 
 **Objective:** free Gressa from the Weight and distinguish classification from truthful Restoration. **Trigger:** Bad Maps transfers the toy’s Weight into living Gressa. **Track:** the Nurse’s four lower hands, the Bed’s one patient and separate reaction, and whether Pattern is classified or Restored. **Finish:** route the same Weight into a compatible cell; determine whether it is unresolved or Stabilized, Unanchored.
+
+## GM Preparation and Arrival
+
+**Pack:** [M3 ward and P6 evidence](/docs/act-1/components/), Nurse and Bed profiles, four hand slots and a separate Bed slot, two reaction markers, and the routing reference. Put a captured character's marker into the relevant slot; never imply a fifth hand patient or a second Bed patient through loose description.
+
+Confirm that living Gressa actually carries the Weight. If the toy survived, do not destroy it between scenes to activate this route. Resolve Vara's investigation invitation only if it remains unplayed. Veyra Kess is the Director; Orlombuthalde Nix is the laboratory technician. Their scientific confidence does not make Gressa's permission irrelevant.
+
+Veyra wants a repeatable way to free a living person from a burden and make EGRESS responsible for what becomes possible afterward. She fears losing an opportunity that could end the Keeper system. Gressa wants relief and an account of what is happening to her. Give her turns in the conversation even when the scientists address one another over her head.
+
+Before the discrepancy, Veyra demonstrates the working suppression by letting the Party watch a stable reading. She then turns the instrument so Gressa can see it too. When Gressa asks when she can go home, Veyra answers with the next measurement they need. Relief is the promised destination; another observation is the immediate priority.
+
+Use Nix as the technician and the other staff marker as the orderly. Nix adjusts Gressa's chair, supplies an exact answer about the known profile, and corrects a colleague who calls that proof that the whole phenomenon is understood. The correction is useful. When asked to open the boundary before the profile is safe, Nix refuses without embarrassment. Comfort and technical honesty do not imply that the technician regards consent as a veto.
+
+If Vara is present, Veyra asks for an opportunity to observe her Calling symptoms, already considering how to arrange it with Uldren. Let Vara answer. A proposed observation is not permission to conduct it. Do not force an additional experiment into this encounter; the request establishes an interest that matters when the Party returns to the Institute.
+
+:::read-aloud
+Inside the observation boundary, Gressa sits with a blanket over her knees. The instruments beside her keep a steady rhythm. A staff member checks a chart, then the bottle in their hand.
+
+“Director. This says the dose has been given.”
+
+“Has it?”
+
+The staff member holds up the unopened bottle.
+:::
+
+Then reveal the new manifestation:
+
+:::read-aloud
+A black hand straightens the blanket. Another returns a bottle to the shelf. Above them, a towering nurse's silhouette bends beneath an exaggerated cap. Her upper hands hold a folding bed upright; four more attend to the room with terrible care.
+
+One finger rises to where her lips should be.
+
+“Shhh.”
+:::
+
+The Nurse is initially calm. Let observation and conversation occur before someone interrupts the routine. Do not manufacture an attack merely because its miniature is on the table. When Gressa tries to leave or staff attempt to move or examine her, show the hand barring the way before it becomes a grab.
 
 ## Reference at the Table
 
@@ -81,6 +120,42 @@ The tableau should be immediately legible: a giant nurse holding a patient-fille
 13. **The wing of successful failures.** The receiving cell reveals other Veiled still acting out their mistaken imperatives behind functioning boundaries. These can later be recognizable residents of **The Breach**, but do not automatically generate extra fight encounters now.
 14. **Transfer completed.** A merely classified but unresolved Nurse and Bed resume their routine behind the containment boundary. A Pattern-Restored Source may remain **Stabilized, Unanchored**. EGRESS has freed Gressa of the Weight without necessarily letting it find Rest.
 
+## Running Care, Evidence and Consent
+
+Use the Nurse's literal caretaking as evidence throughout the scene: an appointment remembered, provisions checked, medicine prepared, an objection to a missed routine. These are real responsibilities distorted into coercion. Her medical appearance is not proof that the missing person worked as a nurse.
+
+If a character is put into the Bed, identify the occupant, its independent HP and reaction, and the risk of damage to the patient before an attack decision. Distinguish the Bed intercepting an attack on the Nurse from the Nurse protecting Gressa. Reset each reaction on its owner's turn under its profile. Ordinary Escape remains available; the patient is not required to endure attacks while allies solve the mystery.
+
+### Getting the Records Without Abandoning a Fight
+
+The medication chart supplies the first inconsistency immediately. The broader Pattern comes from the Claims Registry, not from an instant unexplained knowledge roll. If the Party arranged records before visiting, have Perrik's copies arrive with it. Otherwise Veyra can send an actual staff messenger while the Party establishes safety. Do not deliver a researched dossier within a six-second combat round.
+
+After the new profile is classified and safely suppressed or otherwise controlled, use that breathing space to obtain the records and compare the four recurring obligations. If safety has not been established, keep the immediate objective on freeing patients and securing the ward. Classification can make containment possible before the group understands the life behind it.
+
+When the records arrive, lay out the four slips and show that the obligations stop together at a Reading. Perrik can say, “Different bills. The same hole.” Ask the players who was repeatedly doing these things for Gressa. Her ordinary memories and the already established mother–child relationship can corroborate their conclusion; no exact phrase or recovered Name is required.
+
+### Choosing the Destination
+
+Once the routing requirements are met, Veyra turns toward the prepared apparatus:
+
+:::read-aloud
+“The receiving cell is ready. Keep recording through the transfer.”
+
+Gressa looks toward the exit. “And then I can go home?”
+
+Veyra pauses with a hand above the instrument. “Once we confirm you are clear.”
+:::
+
+Only read this exchange once a compatible receiver is actually ready. Veyra has stated the next procedure without first asking whether Gressa agrees. Leave room for Gressa or the Party to interrupt, request an explanation or insist that her permission be sought. She may want the transfer; record what she actually agrees to. Do not perform it as part of the read-aloud or resolve consent with a technical-success roll. If the Party accepts an imposed procedure, record that choice rather than rewriting it as informed agreement.
+
+When told that the body has stopped resisting, Nix distinguishes a measured change from an explanation of whose life it represents. Nix will reject a convenient false identification even if it would let EGRESS claim success. That methodological objection does not make the technician the automatic advocate for Gressa's freedom; someone still has to ask what she wants.
+
+If the true Pattern is Restored, show the same enormous hands opening rather than gripping. The body need not become a likeness of Evin. If the Party accepts classification alone, the procedure can still free Gressa while leaving the unresolved Nurse and Bed inside the receiving cell. Read the resulting wing through one concrete task repeated behind a working boundary, then stop; it is an introduction to The Breach, not a demand to clear every cell now.
+
+### Record and Handoff
+
+Record Gressa's condition, consent and destination; the actual receiver and its custodian; whether Pattern was merely classified or truthfully Restored; any patient injuries; and what the Party saw elsewhere in the wing. Use the app for supported live consequences and the campaign record for the evidence and Source state. Gressa leaving without Weight does not itself mean that Weight reached Rest.
+
 ### Player Leverage
 - Observe the nurse's real caregiving knowledge to identify recurring responsibilities rather than seek a facial resemblance.
 - Escape hand-held Grapples normally; a successful Escape ends that particular hold despite the Nurse's free maintenance of other holds.
@@ -98,8 +173,8 @@ Gressa leaves the Institute without the Class II Weight. Depending on Darkwing's
 ### Systems Established / Extended
 **Tuned signature-specific suppression, living Source, alternate Source resonance profiles, Pattern, Echo, independent non-Source satellite body, multiple Grapples, free maintenance, independent reactions, conditional transferred damage, Claims Registry, classification vs Restoration, consent, Class/Capacity-compatible routing, Containment vs Anchoring.**
 
-### Tuning and Open Design
-The Nurse/Bed paired combat values, sedative, repulsion, interception, and patient damage fractions are specified in the mechanical reference entries linked on this page and are intentionally aggressive. Playtest the linked pair as one encounter instead of assuming the Nurse's old solo XP is unchanged. The exact round-by-round controlled-routing checks and breach consequences remain open; the established **Class + Resonance + compatible destination** gate is unchanged.
+### Playtest Watch
+The Nurse/Bed paired combat values, sedative, repulsion, interception, and patient damage fractions are specified in the mechanical reference entries linked on this page and are intentionally aggressive. Playtest the linked pair as one encounter instead of assuming the Nurse's old solo XP is unchanged. Use the supervised routing procedure below after securing safe working conditions; this encounter adds no round-by-round transfer minigame.
 
 ## Routing at the Table
 
@@ -112,3 +187,12 @@ EGRESS prioritizes protecting its patient and classifying the new signature. It 
 :::design
 Routing outside initiative simplifies a procedure whose source leaves action/check counts open. The unattended outcome is conditional on EGRESS actually having the required destination and resources. No automatic offscreen Restoration is awarded.
 :::
+
+
+## Production Layout
+
+Map specification: :ref[EGRESS Observation Ward]{#map.egress-observation-ward}. These are the encounter's default keyed positions; actual play takes precedence.
+
+Use a **70 × 60 foot** ward. Mark Gressa's observation area at one end, the staff exit at the other, a side observation bay, the tuned lattice boundary, and a receiving cell beyond an internal partition. Leave a broad working aisle and room for the Nurse's base and independently represented Bed. Place charts and the orderly's bottle where they can be seen without entering a control cabinet.
+
+The existing lattice is labelled with the **known Baby profile**; it does not suppress the new Pattern by proximity. The receiver begins unready for this profile. The GM marks it ready only after classification and the routing requirements are met. The map does not create an extra suppression radius or an instant-transfer button.

@@ -99,6 +99,10 @@ Their presence also ensures that EGRESS’s most dangerous choices cannot be dis
 
 Usually brief, literal, and unconcerned with social discomfort. Technical interest unlocks sudden torrents of detail. Never play them as timid or innocently oblivious: they understand the confinement and simply regard it as correct procedure.
 
+## Voice at the Table
+
+Use Richard Ayoade's Moss as a cue for precise wording and literal distinctions, played straight rather than as a stream of jokes. He answers the exact question, even when it was not the question the speaker meant. A technical invitation produces a much longer answer; an emergency reduces speech to narrated procedure. He is not apologetic about confinement he considers justified.
+
 ## Pressure Response
 
 They begin narrating every procedure aloud, including risks, measurements, and corrections, while continuing the containment whether anyone consents or not.

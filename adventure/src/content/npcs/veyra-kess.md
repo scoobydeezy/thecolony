@@ -96,6 +96,10 @@ They also embody the danger of believing that the person who crosses a boundary 
 
 Immaculate, controlled, and institutionally enormous despite their size. Every statement implies that the future has already been demonstrated and is waiting for authorization. Ambition should sound like moral urgency rather than vanity.
 
+## Voice at the Table
+
+Use the Cate Blanchett inspiration for controlled emphasis and the expectation that the room will listen. She frames a proposal as the next practical step and lets a pause expose someone else's hesitation. Avoid Orlo's nested definitions: she wants a decision. Under pressure, courtesy shortens into assignment and delay becomes the fault she will not tolerate.
+
 ## Pressure Response
 
 Patience becomes visible impatience. They shorten explanations, override deliberation, and treat the uniqueness of the opportunity as sufficient authorization.

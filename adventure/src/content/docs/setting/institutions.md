@@ -45,6 +45,10 @@ The :ref[EGRESS Institute]{#location.egress-institute} brings laboratories, arch
 
 Give a request a human recipient and a concrete object: permission to inspect a record, transport for a dangerous Source, space for a meeting, or help protecting a person. Establish what the institution can actually provide and what its representative needs in return. Record agreements and transfers in the continuing campaign state; the starting directory does not grant permanent access.
 
+Distinguish a public service, a personal favor, and a faction commitment. Asking for directions to an office need not incur political debt. Inspecting restricted evidence may require permission, an escort, or an agreement. Committing a major Asset requires someone who can actually authorize its use. Follow the scene's specific terms where they exist, including An Opportunity's faction choice; a friendly introduction does not bypass them.
+
+Give each institutional scene a visible piece of current work and a person affected by it. When a request is refused, make the actual constraint understandable: missing authority, another obligation, danger, or a genuine conflict of purpose. Where another route exists, make it discoverable through play rather than requiring the players to guess an unwritten password.
+
 :::design
 Authored synthesis of linked faction, Asset, location, and NPC entries, supported by :cite[Character Briefs]{doc=character-briefs} and :cite[Campaign Outline]{doc=campaign-outline}. No new fees, legal jurisdiction, service guarantees, or institutional rules are implied. The Ledger's starting location differs from its ordinary storage description; that baseline question remains recorded for review rather than silently moved.
 :::

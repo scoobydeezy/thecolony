@@ -61,6 +61,10 @@ Aletheia embodies the original moral insight buried beneath the Reading: memory 
 
 Grounded, intelligent, and emotionally immediate. Avoid saintly serenity or mystical detachment. She should feel like an ordinary, capable woman who has looked closely enough at an unbearable truth that she can no longer pretend it belongs to someone else. Her compassion is active and exacting rather than soft. When she speaks of the dead, use the specificity and familiarity of someone describing people she has genuinely met.
 
+## Voice at the Table
+
+Use the Elizabeth Olsen inspiration for emotional immediacy beneath a practical attempt to keep doing the work. She looks closely at a person or page and speaks about that particular life. A loss may interrupt the sentence; she does not recover by becoming an oracle. When she offers to carry more, let it sound like a person offering help before she has solved what that help will cost.
+
 ## Pressure Response
 
 She slows down, becomes more precise, and refuses every attempt to retreat into categories, totals, or procedure. As the weight becomes unbearable, she turns responsibility inward and asks what she herself can carry rather than demanding that others finally share it.

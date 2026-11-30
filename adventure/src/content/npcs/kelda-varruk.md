@@ -85,6 +85,10 @@ Her eventual conflict is not simply whether the Order was wrong. It is whether d
 
 Dry, economical, and always aware of doors, weapons, civilians, and escape routes. Teasing is a controlled test of competence. Respect is shown by giving someone a real job and expecting them to do it.
 
+## Voice at the Table
+
+Use the Camina Drummer inspiration for contained force and clipped operational judgments, without the patois. Lead with a verb or a concrete question. A dry remark can test an outsider after the danger has passed; under pressure, she drops the joke. Her restraint differs from Serevan's courtesy: she is making a room work, not announcing that its moral argument is settled.
+
 ## Pressure Response
 
 The teasing stops. She gives short orders, names the objective, and expects everyone present to become useful immediately.

@@ -22,6 +22,9 @@ links:
   - asset.engram-vault
   - asset.occlusion-containment
 status: draft
+inventory:
+  - id: inventory.act-three-the-breach-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -36,6 +39,23 @@ provenance:
 ## At the Table
 
 **Objective:** respond to the containment emergency while preserving EGRESS’s capacity. **Run:** three campus spotlights, then Mother/brood plumbing and Sheep observation as the situation permits. **Track:** two return controls, circulation settling, barriers, suppression, observers, and actual escaped Sources. **No twelve-prisoner combat queue.**
+
+
+## GM Preparation and Operational Brief
+
+Prepare the selected campus profiles, separate Source markers, the facility diagram, and a visible two-stage return-to-service strip. Check whether Evin's unresolved Weight actually occupies Cell 11. Put the Sheep observation rule and beam hazard beside the diagram before play; this danger must be legible before anyone becomes the sole watcher.
+
+:::read-aloud
+The roof tears open. A vast black shape rises through it and leaves, carrying its darkness against the fixed eclipse. Below, a Frame backs toward an exit with a wounded researcher behind it. The alarms continue. Whatever held the building together is still trying to operate.
+:::
+
+Use three campus spotlights as the existing scene permits, interleaved with rescue and other capable responders. The Dragon's departure is not a compulsory combat. A labelled zone diagram can handle the whole facility; draw tactical crops when movement matters. Keep cell numbers, the Scar Boundary, the lethal Horizon, access galleries, reservoir, return controls and observation lines unmistakable. Never use the earlier ward map as if it were this entire complex.
+
+Orlo calls the fry conductors while explaining the measured system. If contradicted by their behavior, his first response is to inspect the claim: **“That is not the recorded behavior. Keep watching. I need to know whether it repeats.”** Veyra prioritizes getting a viable system running and can override deliberation; neither spontaneously supplies the Mother–brood truth. Give players the visible evidence of searching fry and the Mother's response.
+
+Announce impending opaque closure in time for a real Sheep watch handoff. Put the current observer's marker beside the cell and physically trace the sightline. State what will block it. Do not narrate an unavoidable death when the Party protects the Frame, delays the seal, or maintains observation lawfully.
+
+**Record:** separate campus outcomes; two controls; settling, barrier and calibration rounds; Sheep observer and hazard state; retained, moved or escaped Sources; staff and Frames; and the Engram Vault's capped front result. In the app, record damage to Containment separately from the Vault. Do not make saving the reservoir automatically repair the Vault or Restore every prisoner.
 
 ## Mechanical Reference
 

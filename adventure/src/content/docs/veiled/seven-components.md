@@ -17,7 +17,7 @@ The Party learns to replace a false reconstruction with enough truth that realit
 |---|---|---|
 | **Name** | Which individual life does this evidence belong to? | :ref[Old Town]{#encounter.old-town} distinguishes six lives instead of treating a crowd as interchangeable. |
 | **Relationship** | Who and what mattered to this person? | :ref[A Life]{#encounter.a-life} follows the cloth toy beyond the mother-and-infant fragment. |
-| **Pattern** | What obligations and material consequences did this life leave? | :ref[The Clearing House]{#location.clearing-house} and :ref[Claims Registry]{#asset.claims-registry} trace dependencies, debts, and ownership. |
+| **Pattern** | What obligations and material consequences did this life leave? | :ref[The Clearing House]{#location.clearing-house} and :ref[Claims Registry]{#asset.claims-registry} trace dependencies, debts, and ownership. :ref[Containment]{#encounter.containment} makes those continuing obligations part of recovering a life. |
 | **Memory** | What did the person experience? | :ref[Playing for Keeps]{#encounter.playing-for-keeps} distinguishes authentic experienced Memory from a complete identity. |
 | **Form** | Which outward features and boundaries truly belong? | :ref[The Shape of Someone]{#encounter.the-shape-of-someone} separates truthful Form from what observers supply. |
 | **Context** | When and where was this true? | :ref[Witness Me]{#encounter.witness-me} restores the circumstances that make preserved facts meaningful. |

@@ -18,6 +18,9 @@ links:
   - npc.sundara-cobb
   - npc.tomlin-cobb
 status: draft
+inventory:
+  - id: inventory.act-two-old-town-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -32,6 +35,21 @@ provenance:
 ## At the Table
 
 **Objective:** recognize and Name all six distinct lives. **Board:** one permanent Shell per PC (normally six), each with Head, Arms and Back fragments; Recognition Locks belong to configurations. **Track:** which lives are Named, current fragments, and Dispersal returns. **Limit:** this resolves the acute Chorus; Sundara’s grave, whistle and Name remain for Sunny.
+
+
+## GM Preparation and Arrival
+
+Use the cemetery drawing and grave key in Sunny as the shared physical board, keeping its later solution hidden. Before play assign the six life kernels to six ordinary graves; use the later calibration positions if no positions have already been established. They must not include Sundara's grave. The player board shows many ordinary markers, with no six highlighted answers. Prepare six fixed Shell mats, eighteen movable fragments, six Recognition Locks, and six blank Name slips.
+
+:::read-aloud
+The newer wall leaves the ruins on its far side. Among them, someone has cleared a path barely wide enough for a barrow. An old groundskeeper works a stone back into its bed, tests it with one hand, and looks up. “Mind that corner, Sunny. It's loose.”
+:::
+
+Tom distinguishes visitors by what they do. If they return a tool, he remembers which hand received it. If they step on a grave, he knows exactly whose place they crossed, even when the Name will not come. **“Not that one. The one beside the path. She liked to see who was coming.”** Use such relational details only for the fixed life evidence being examined; do not point toward Sundara yet. If Kivren is present, Tom's irritation concerns exposure without care, not secrecy for its own sake.
+
+On manifestation, describe mismatched parts and demonstrate one fixed bodily tell before explaining the investigation action. Show fragments moving when they actually swap. Keep true owner labels on the GM side of each piece; do not print the six working historical Names on player tokens. A blank Name slip is filled only after successful Recognition, with the players' chosen Name.
+
+**Run and record:** use a configuration row per Shell, including current fragments, lock, HP and return state. Keep the mechanical tell and skill matrix open. After Naming, put the new Name on its grave and leave it there. Preserve partial progress on retreat. At closure, Tom resumes a particular task rather than announcing that the whole district is healed. Record the six Names, actual grave positions, any unfinished lives, and what the Party learned about the source-burning disaster.
 
 ## Mechanical Reference
 

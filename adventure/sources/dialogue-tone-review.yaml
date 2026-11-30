@@ -1,0 +1,94 @@
+date: '2026-11-29'
+scope: Dialogue and performance pass using existing NPC inspiration fields, with a named Pepe Sylvya opening hook.
+status: compiled
+authority:
+  - Current user direction authorizes distinct voices informed by the NPC inspiration fields.
+  - The request for Perrik's missing-Pepe hook supersedes the earlier anonymous-counterparty opening restriction.
+  - Pepe's former office, Keeper history and personal relationships remain discoveries; a legible name does not restore a remembered biography.
+  - Existing NPC motives, knowledge limits, actual availability and mechanical procedures remain authoritative.
+inspirationMethod: >-
+  Use the recorded performers as cues for cadence, attention, humor, restraint and physical presence.
+  The wider dialogue pass uses original campaign lines. Perrik's opener was subsequently replaced with
+  a close adaptation of the monologue supplied directly by the user. No performer character's biography
+  or motive is imported into an NPC.
+perrik:
+  scene: src/content/events/the-calling.md
+  opening: Perrik and the Mail
+  referenceLocated:
+    title: It's Always Sunny in Philadelphia - Pepe Silvia - Full Scene
+    url: https://www.youtube.com/watch?v=ghrdSTC66MA
+    note: Reference clip located during the earlier pass; not an official FX upload. The current adaptation uses the text subsequently supplied directly by the user, not a retrieved transcript.
+  delivered: >-
+    Close adaptation of the user-supplied mail monologue, keeping its repeated name, escalating
+    exasperation, boxes of correspondence and empty-office discovery. Perrik addresses the Party as
+    welcome outsiders. Mac and Carol are replaced by the listeners and an unnamed historical claims
+    contact; no Party replies are scripted. The previous roof-repair exchange has been removed.
+  suppliedTextDirection: >-
+    User supplied the monologue in full and specified that this is the opener only. Keep mail because
+    Perrik is the Colony's primary trade administrator and Aspis receives the associated debts and records.
+  continuity:
+    - Use the canonical spelling Pépé Sylvya on the addressed correspondence.
+    - Do not label him Lord-Mayor or Keeper in the opening props.
+    - His record name is legible; nobody supplies an intact remembered identity merely by reading it.
+    - Perrik remains competent, helpful and commercially embedded; no hallucinated staff or invented fraud solution.
+    - Let players interrupt; do not follow the exchange with every accounting example as another monologue.
+    - The later Host can put a person beside the signature without automatically settling his property claims.
+    - The old directory and empty claims room are local staging; no additional named character or required investigation is introduced.
+    - People being made up is Perrik's exasperation, not a revelation that the records were fabricated.
+  alignedOwners:
+    - src/content/events/the-calling.md
+    - src/content/docs/act-1/components.md
+    - src/content/threads/pepe-sylvya.yaml
+    - src/content/docs/running/promises-and-threads.md
+    - src/content/events/aletheia.md
+voiceGuides:
+  - { npc: celia-harthwright, inspiration: Olivia Colman, emphasis: 'Warm attention, domestic asides, gently firm exact questions' }
+  - { npc: uldren-harthwright, inspiration: Jeremy Irons as Alfred, emphasis: Courteous understatement and practical preparation }
+  - { npc: vara-cairn, inspiration: Hailee Steinfeld, emphasis: Quick curiosity and teasing confidence that falls quiet under fear }
+  - { npc: perrik-tallow, inspiration: Charlie Day, emphasis: Accelerating paper-driven digressions and sudden operational clarity }
+  - { npc: kelda-varruk, inspiration: Cara Gee as Camina Drummer without the patois, emphasis: Clipped objectives and contained force }
+  - { npc: serevan-ilvar, inspiration: Bill Nighy, emphasis: Measured courtesy and softly final refusal }
+  - { npc: marek-cairn, inspiration: Joel Edgerton, emphasis: Grounded economy and ordinary paternal attention }
+  - { npc: miriel-stoutfoot, inspiration: Amy Poehler, emphasis: Brisk civic energy and insistence on follow-through }
+  - { npc: julian-arrett, inspiration: Rob Lowe, emphasis: Audience-aware fluency and reassuring political certainty }
+  - { npc: orlombuthalde-nix, inspiration: Richard Ayoade as Moss played straight, emphasis: Literal distinctions and technical expansion }
+  - { npc: veyra-kess, inspiration: Cate Blanchett, emphasis: Controlled emphasis and expectation of a decision }
+  - { npc: maelyn, inspiration: Michelle Yeoh in Crouching Tiger Hidden Dragon, emphasis: Deliberate hospitality and authority without display }
+  - { npc: tarn, inspiration: Dave Bautista in Blade Runner with later user-directed light Cockney voice, emphasis: Physical stillness and guarded tenderness with selective th-fronting }
+  - { npc: tomlin-cobb, inspiration: Jim Broadbent as Slughorn, emphasis: Lived-in warmth and exact practical distinctions }
+  - { npc: kivren-quozot, inspiration: David Dastmalchian, emphasis: Watchful hesitancy interrupted by eager justification }
+  - { npc: silas-venn, inspiration: Billy Crudup / G-Man, emphasis: Exact emphasis and attentive pauses without cryptic performance }
+  - { npc: aletheia, inspiration: Elizabeth Olsen in WandaVision, emphasis: Emotional immediacy within practical attention to specific people }
+  - { npc: pepe-sylvya, inspiration: Idris Elba, emphasis: Deliberate presence and economical questions without invented biography }
+scenePass:
+  revisedPassages: 30
+  revisedSceneAndPhaseFiles: 20
+  note: Counts describe the batch of existing dialogue revisions; the additional Perrik opening, Pepe reunion line and prevented-Incursion fallback are separate.
+  examples:
+    - Celia's Hall welcome and toy intake use care, ordinary questions and a brief domestic exchange with Uldren.
+    - Uldren answers Vara's outing with lunch preparation instead of a spoken ethical argument.
+    - Kelda requests an ordered eyewitness account instead of explaining an interview philosophy.
+    - Miriel asks for an accurate account; Julian offers access as a persuasive opportunity; Serevan gives restrained terms.
+    - Orlo distinguishes selection from confirmation and narrates observable anomalies without supplying hidden answers.
+    - Veyra directs attention toward a working capability and what she intends to do next.
+    - Maelyn's hospitality and later admission stay brief; Tarn's warning names an immediate action.
+    - Silas answers map ownership directly and lets a correction become a personal silence.
+    - Aletheia asks about particular people and offers to help before supplying a complete civic answer.
+    - Finale assistance and confrontation use short practical lines; required Name and Choice procedures remain unchanged.
+safeguards:
+  - Kivren retains They/Them and gets a separate response if the first Incursion was prevented.
+  - Celia remains competent and empathetic; warmth does not make her forget preservation's limits.
+  - Orlo's dialogue does not invent a reversed flow or disclose the Mother-brood solution.
+  - No new rolls, DCs, rewards, authority, forced outcomes or mechanical permissions.
+  - Last Secret wording, the branch-correct Company names and the ending without a new test remain intact.
+  - Source exports, live app state and earlier history records remain unchanged; this ledger records the superseding opening decision.
+unresolved:
+  - Asha Weaver's existing Performance Inspiration value is aasda, which is not an identifiable reference. No performer or new portrayal was invented for that placeholder.
+  - Timing, humor and emotional effect still require delivery at the table; compiled prose is not performance validation.
+validation:
+  sourceAwareCheck: 'Passed: 422 entities, 285 Markdown files, 17 migration concepts.'
+  documentationTests: 'Earlier broader pass passed: 15 of 15. Not repeated for the subsequent prose-only revision.'
+  gmBuild: 'Supplied-text revision passed: 450 pages, 210339 internal links; privacy scan clean across 934 files and 262 private snippets.'
+  designerBuild: 'Earlier broader pass passed: 469 pages, 223807 internal links. Not repeated for the subsequent opener and prop prose revision.'
+  renderedInspection: Mail adaptation is present in the built GM scene; earlier roof-repair speech is absent.
+  diffWhitespace: Passed.

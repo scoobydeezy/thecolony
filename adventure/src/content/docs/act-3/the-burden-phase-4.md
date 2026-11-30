@@ -17,6 +17,25 @@ readiness:
 
 Use the **contribution table in :ref[The Burden]{#encounter.the-burden}** to select full, damaged or absent capability before applying a faction’s phase procedure. The phase’s full-strength descriptions do not override a Damaged front.
 
+
+## GM Performance and Succession Kit
+
+Prepare four Captain markers and four quarter-moon Host pieces, not two hundred figures. Keep the branch-correct first page ready: Vara if the Reading completed, Marek if it stopped. Pépé, Willow and Portia follow; the final page remains unreadable until the Last Secret. Track the Institutional Ward separately from the Book's own Source Ward.
+
+For a first tabletop staging, use an 80-foot-square riverbank crop. Put the central confrontation near its center, with four Captains roughly 25 feet away in the cardinal directions and the Company arcs behind them. Bring Darkwing in from the actual tunnel approach, allowing room for every base. These markers show the raid state; they are not new impassable terrain or two hundred independently acting combatants.
+
+:::read-aloud
+The next page holds one Name. A figure stands where there was empty ground. Another page turns, then another. The people gathering around you differ in height, bearing and the shape of their clothes. Serevan walks between them. He approaches the woman first.
+:::
+
+If Serevan is the actual bearer, he takes the Book gently and speaks to her before turning: **“You have carried enough.”** Then, to the Party: **“Stay where you are, please. I have buried people after failures like this. I will not let it happen again.”** Keep him quiet, personal and absolute. Let the Party interrupt; use the existing combat and contact procedures immediately rather than finishing a protected speech.
+
+Make each loop's change visible: the Book drops, a Captain responds to the read Name, and an arc becomes distinct people. Do not require a biography quiz. Kelda's choice appears through where she places herself and whom she protects, using her actual availability and allegiance. A remembered practical order from Act I can make that decision recognizable without another exposition scene.
+
+At the Last Secret, Serevan can say **“I read her page. I knew what she chose.”** Then the required recognition: **“Her name was Aletheia.”** He need not repent or agree that the Party will do better. Resolve the secret before a defeating blow prevents speech, as the owner instructs. Use the same final Naming procedure as for the Companies.
+
+When the black surface resolves, stop the hostile raid mechanics. Keep the people, the Book, the Weight, and the consequences. Move into Aletheia's scene without a fifth phase or a final ceremonial roll.
+
 ## Identity
 **Name**
 

@@ -1,6 +1,6 @@
 ---
 title: "Geography and Districts"
-description: "The districts and their character, a map, and links to every location."
+description: "The districts and their character, guidance for travel and tactical maps, and links to every location."
 sidebar:
   order: 2
 readiness:
@@ -24,6 +24,12 @@ The :ref[Pilgrim Quarter]{#location.pilgrim-quarter} and :ref[Pilgrim's Rest]{#l
 :::gm-note
 District membership is not a travel-time rule. Establish routes, distances, sightlines, and access from the scene's map before they become tactical stakes. A building's institutional connection does not make it physically adjacent to another institution's headquarters.
 :::
+
+## Travel and Maps
+
+For ordinary travel, establish where the Party is going, its route or means of travel, and whether anything makes the journey consequential. When pursuit, a deadline, or an encounter makes distance matter, establish the relevant scale and access before asking players to commit. Account for the actual Party's mobility rather than treating district boundaries as barriers.
+
+Act I's [map and component inventory](/docs/act-1/components/) supplies encounter schematics and preparation instructions. These are local tactical layouts, not a complete scaled city map. Use them for their scenes without inferring exact city-wide travel times from their dimensions.
 
 ## Location Directory
 

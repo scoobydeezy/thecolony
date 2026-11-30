@@ -2,7 +2,7 @@
 title: "The Reading and Its Branches"
 description: "How the Act I climax splits the campaign (stopped / succeeds), what each path changes, and how paths are marked in this book."
 sidebar:
-  order: 4
+  order: 6
 readiness:
   status: compiled
 canon:
@@ -19,6 +19,8 @@ The Reading works. Vara may sincerely choose to continue after encountering the 
 Vara survives. The eclipse recoils, and no immediate supernatural catastrophe follows. Political certainty collapses first. The factions begin acting on possibilities previously kept theoretical, unresolved Weight persists, and the living Keeper becomes someone institutions want to protect, study, recruit, or control.
 
 Keep her intentions present. Saving Vara grants neither the Party nor a faction authority over her future.
+
+Record whether she voluntarily stopped or was prevented against her wishes. These share the stopped branch but create different relationships and obligations; the branch label must not erase that difference.
 :::
 
 :::branch{when=path.the-reading-succeeds}

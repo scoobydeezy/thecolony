@@ -41,6 +41,9 @@ variants:
       - npc.vara-cairn
       - npc.orlombuthalde-nix
 status: draft
+inventory:
+  - id: inventory.act-two-playing-for-keeps-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -56,6 +59,25 @@ provenance:
 
 **Objective:** identify the subject by exact comparison results, Disperse the stalker, and reintegrate authentic Memory through the Core. **Board:** six sectors and one Core; eighteen candidate Engrams; one of five OCC records selected by the Party. **Track:** open routes, Closure Capacity, loaded/validated candidate, hidden stalker position, and Source Pressure during Dispersal.
 
+
+## GM Preparation and Experiment Brief
+
+Prepare a public Vault board and an identical GM board. The public board shows the Core, sectors, terminals and known corridor states; the GM copy tracks the unseen Occlusion. Print the :ref[comparison catalog]{#handout.vault-comparison-catalog}. Select the hidden subject solely from the chosen OCC record's fixed GM key. Do not choose a different answer to reward or defeat a deduction.
+
+Use :ref[the Vault map brief]{#map.engram-vault-board} to construct its topology. For a first grid drawing, make each outer sector a 20-foot square and each corridor section 30 feet long, with bends where needed to preserve the connections. Mark length along every connection; crossings without a junction do not connect. PCs use those actual lengths and ordinary movement, while Stalk uses the authored route sections. Confirm these staging distances against the Party before play.
+
+Give the players an idle demonstration of the terminal controls before activating the experiment. They can choose positions; no narration assigns six PCs to six sectors. Explain that loading a candidate projects it, that only one channel can run, and where the ordinary exit is. Keep the hidden subject and the coming failure secret, not the controls their characters can inspect.
+
+:::read-aloud
+The comparison begins. Something in the Core takes the outline of a person, then loses it. A hand forms against the housing. Orlo stops mid-explanation. “Clear the Core.”
+:::
+
+Resolve Emergency Egress before Lockdown. Orlo's next statements are functional: **“Both ends must authorize the closure. One authorization is insufficient.”** **“You loaded that candidate. The display is repeating your selection.”** Use observations the technician can actually make; his presence never reveals unseen movement or the answer key. Veyra's response is controlled urgency about preserving capability, not delighted indifference to injured staff.
+
+At a Smash, give the exact count and show the capacity loss. At validation, describe the candidate-imposed Form holding, then leave reintegration as the remaining objective. Familiar Names may provoke reactions but cannot replace the comparison.
+
+**Record:** chosen OCC, each candidate tested and Smash count, sector capacities, closure requests, failed reseal route, active/validated terminal, sighted locations, hidden location, participant conditions, and Core reintegration. Afterward retain damage, record Engram/Frame access terms, and distinguish authentic Memory from a restored person. Use the app for actual Asset or personnel changes; the deduction grid remains a scene worksheet.
+
 ## Reference at the Table
 
 Use :ref[the corrupted Engram]{#source.corrupted-engram} and :ref[the stalking Occlusion]{#creature.corrupted-engram-occlusion}. The boards, candidate table and comparison procedure belong here.
@@ -69,13 +91,7 @@ EGRESS can read enough of the notation to identify the filing grammar but not en
 
 The archive search returns exactly five quarantined corrupted Engrams matching the surviving reference:
 
-| Record | Sector Domain | Safe Catalog Description |
-|---|---|---|
-| **A-9.13/b-OCC/R122-3** | Autobiographical | Persistent first-person identity assertion; domestic recollection |
-| **B-9.43/d-OCC/R122-3** | Procedural | Repeated task sequence; strong completion imperative |
-| **C-9.63/a-OCC/R022-3** | Spatial | Persistent route-seeking behavior; recurring inaccessible destination |
-| **E-9.73/c-OCC/R122-3** | Interpersonal | Repeated recognition of an unidentified second party |
-| **F-9.93/e-OCC/R022-3** | Affective | Severe attachment/grief response; identity assertion under distress |
+:ref[The five safe catalog entries]{#handout.vault-comparison-catalog} are printed in the player catalog. The hidden subject mapping remains below.
 
 The damaged notation genuinely does not distinguish them. Darkwing chooses which record to investigate.
 
@@ -178,26 +194,7 @@ That produces the complete `2 × 3 × 3 = 18` comparison space. The sector Memor
 
 Only three candidates are previously important campaign names. The other fifteen are ordinary recorded Colony lives.
 
-| Sector | Authentic Engram | Subject | Age | Role | Provenance |
-|---|---|---|---|---|---|
-| **A — Autobiographical** | **A-2.11/a/R124-1** | **Varenya “Vara” Cairn** | Child | Keeper | Short-Term |
-|  | **A-7.03/c/R124-2** | **Hessa Wren** | Child | Civilian | Archive |
-|  | **A-4.31/b/R123-8** | **Cordan Rell** | Adult | Order | Short-Term |
-| **B — Procedural** | **B-5.24/b/R123-4** | **Pépé Sylvya** | Adult | Keeper | Archive |
-|  | **B-6.12/a/R121-7** | **Calder Rook** | Child | Keeper | Long-Term |
-|  | **B-8.05/c/R124-2** | **Olan Pryce** | Child | Order | Archive |
-| **C — Spatial** | **C-3.18/b/R123-2** | **Marek Cairn** | Adult | Keeper | Short-Term |
-|  | **C-5.33/a/R120-5** | **Brisa Kett** | Adult | Civilian | Long-Term |
-|  | **C-8.57/b/R119-4** | **Garrin Thale** | Adult | Order | Archive |
-| **D — Somatic** | **D-2.16/a/R124-6** | **Nessa Dall** | Child | Civilian | Short-Term |
-|  | **D-6.21/a/R124-3** | **Dessa Mire** | Child | Keeper | Archive |
-|  | **D-4.29/b/R120-3** | **Fara Noll** | Child | Order | Long-Term |
-| **E — Interpersonal** | **E-5.11/b/R122-10** | **Liora Senn** | Child | Civilian | Long-Term |
-|  | **E-1.52/a/R121-2** | **Alwen Marr** | Adult | Keeper | Long-Term |
-|  | **E-8.67/c/R118-8** | **Rhea Dorn** | Adult | Order | Long-Term |
-| **F — Affective** | **F-2.38/b/R124-5** | **Jessa Mor** | Adult | Civilian | Short-Term |
-|  | **F-7.44/c/R123-1** | **Iven Quill** | Adult | Civilian | Archive |
-|  | **F-9.14/c/R124-1** | **Tovin Arl** | Child | Order | Short-Term |
+:ref[The eighteen authentic candidate rows]{#handout.vault-comparison-catalog} are printed in the player catalog, which owns their IDs and comparison traits. Keep that catalog available beside the GM key.
 
 The batch suffix dates transcription/archive handling rather than the remembered experience itself and therefore does not provide a fourth deduction trait.
 

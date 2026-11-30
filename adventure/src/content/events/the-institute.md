@@ -39,6 +39,9 @@ variants:
       - to: encounter.playing-for-keeps
         thread: thread.egress
 status: draft
+inventory:
+  - id: inventory.act-two-the-institute-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -47,6 +50,22 @@ provenance:
   - doc: Campaign Outline
     heading: Manor Route 3 — EGRESS Institute > The Institute → Playing for Keeps > Branch Texture
 ---
+
+## GM Preparation and Demonstration
+
+Check prior EGRESS visits and Gressa's actual state. Prepare the :ref[Vault comparison catalog]{#handout.vault-comparison-catalog}, the damaged notation, and the five-record GM key in Playing for Keeps. Keep that key behind the screen. The catalog's Names are recorded labels, not restored relationships.
+
+:::read-aloud
+A figure at the entrance turns with exact, economical movements. Beyond it, a technician checks a label against a second label before opening a case. The interruption is dealt with by authorization, entered and acknowledged, before anyone calls it a welcome.
+:::
+
+If the Party already has access, begin inside that procedure instead of replaying a confrontation with the Frames. Orlo corrects terminology without apology: **“Frame. Unloaded. Load an Engram and it is a Proxy. It is not the person. That distinction is rather important.”** Let him become animated over the comparison apparatus, then brief again when asking someone to stand clear.
+
+Veyra shows the personal Proxy with controlled precision. It can express remembered familiarity while she answers as a researcher. Do not invent the lost person's identity or a new family relationship. **“It can still answer. We simply no longer recognize the answers. That is what I intend to change.”** Her discomfort appears in a pause or a repeated adjustment to the demonstration, not a confession delivered for the Party's benefit.
+
+Before activation, explain the novel full-power experiment and let the Party choose a matching OCC record or decline. Orlo recognizes the quarantine suffix. **“Lower-strength observation was stable. No, we have not run this comparison at full power. That is the experiment.”** Neither he nor Veyra knows the hidden subject in advance. Offer voluntary PC baselines without quietly recording a refuser.
+
+**Record:** permissions, selected record, accepted or refused baseline recordings, named personnel present, and what the characters actually learned from any familiar candidate. Preserve that selection into the encounter and the Observer's later response.
 
 ## Opening State
 
@@ -80,13 +99,7 @@ The notation is a question, not an instruction. A nearby Observer annotation can
 
 When EGRESS searches its archive against the surviving characters, exactly five quarantined corrupted Engrams match:
 
-| Full Record | Sector Memory Domain | Safe Catalog Description |
-|---|---|---|
-| **A-9.13/b-OCC/R122-3** | Autobiographical | Persistent first-person identity assertion; domestic recollection |
-| **B-9.43/d-OCC/R122-3** | Procedural | Repeated task sequence; strong completion imperative |
-| **C-9.63/a-OCC/R022-3** | Spatial | Persistent route-seeking behavior; recurring inaccessible destination |
-| **E-9.73/c-OCC/R122-3** | Interpersonal | Repeated recognition of an unidentified second party |
-| **F-9.93/e-OCC/R022-3** | Affective | Severe attachment/grief response; identity assertion under distress |
+:ref[The five matching records and safe descriptions]{#handout.vault-comparison-catalog} are printed in the player catalog. Reveal that section now; the full comparison roster is for experiment preparation.
 
 The damaged reference genuinely does not determine which of the five the Observer meant. Darkwing must decide which thread to pull.
 

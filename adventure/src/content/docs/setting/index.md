@@ -45,6 +45,20 @@ Begin with work, relationships, and things people use. Let a familiar face intro
 
 The directories show the campaign's starting state. Injuries, changed loyalties, damaged holdings, and new obligations established in play belong to the continuing Colony. Use those changes when revisiting a place.
 
+## What an Arrival Can Learn
+
+A visitor can ask where to find a public building, who handles a practical problem, or what people ordinarily do during a ceremony. Give those answers through signs, directions, and ordinary conversation. Residents can describe familiar customs without understanding their origins or the hidden mechanism beneath them.
+
+Keep three kinds of information separate: what people publicly do, what a particular witness has experienced, and what the GM knows to be true. An institution's representative knows their work and whatever their own entry establishes; they do not automatically know every secret in their faction's chapter. Let uncertainty sound like uncertainty, and a sincere explanation remain sincere even when incomplete.
+
+For an opening walk through the city, choose one place with work under way, one person who needs something ordinary, and one custom being used. At the next visit, show what continued and what changed. A repaired shutter, a delayed shipment, or a person taking over another's task can make a consequence legible without a public speech.
+
+## The Colony Between Adventures
+
+The Party will need food, lodging, supplies, treatment, and somewhere to plan. Use established locations and people as the first points of contact, then settle any unlisted practical detail consistently for the table. Record a recurring host or arrangement once it matters; an incidental purchase need not become a faction negotiation.
+
+The setting does not yet provide a complete PF2e settlement stat block or a level-based market inventory. Prosperity alone does not promise every magic item or spellcasting service. Establish ordinary availability and exceptional requests before players depend on them, using the group's equipment plan and the actual institution's capabilities. [Civic Institutions](/docs/setting/institutions/) identifies useful contacts, and [Geography and Districts](/docs/setting/geography/) establishes the broad geography.
+
 For the underlying secret, read [GM Truths](/docs/running/gm-truths/). For how to keep the city moving between sessions, read [The Colony Turn](/docs/running/colony-turn/).
 
 ::part-contents

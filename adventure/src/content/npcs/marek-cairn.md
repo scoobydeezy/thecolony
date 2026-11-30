@@ -82,6 +82,10 @@ His choice humanizes the Ritual without vindicating the institution. When he is 
 
 Patient and observant, with the quiet concentration of someone correcting a map rather than winning an argument. He notices the human cost hidden by clean abstractions. With his daughter, warmth should feel ordinary and unfinished rather than elegiac.
 
+## Voice at the Table
+
+Use the Joel Edgerton inspiration for grounded, economical speech and affection carried by attention. He studies the thing in front of him before answering. His corrections are specific; with Vara he asks an ordinary question instead of delivering a father's lesson. Regret can stop a sentence. Do not give him a polished defence of his sacrifice.
+
 ## Pressure Response
 
 He becomes still and exact, abandoning explanation for a single practical correction or protective action.

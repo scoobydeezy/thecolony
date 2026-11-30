@@ -20,8 +20,13 @@ A promise is something play has made meaningful enough that the campaign owes it
 | :ref[The cloth toy]{#thread.the-cloth-toy} | A mother's bond produces an infant-shaped false reconstruction. | A Life can reveal Evin's adult life. If missed, the culminating Keeper material must still make clear that he grew up and later became a Keeper. |
 | :ref[Old Town and Sunny]{#thread.old-town} | Tom's nickname and the damaged history of Old Town. | Old Town teaches six other lives. Sunny later reveals Sundara's grave and whistle. If skipped, provide an earned relationship-based payoff elsewhere; Sundara was not a Keeper. |
 | Uldren and Celia | Care for the living Keeper and preservation of the belongings that remain. | Once Identity becomes coherent, let them acknowledge the person their separate institutions preserved in pieces. |
+| :ref[Pépé and the impossible accounts]{#thread.pepe-sylvya} | Pépé's legible signature without a remembered person, continuing obligations and a maintained Manor without a remembered owner. | Put Pépé's testimony beside a record actually investigated; recognition restores a person to the account without automatically settling its claims. |
+| :ref[Willow and Dawn]{#thread.the-dusk-of-the-dawn} | Miriel's family sign and a rescue remembered without its target's choice. | Revolutionaries supplies the historical reversal; a later conversation with Willow can finish the personal question without requiring that route or awarding its reward. |
+| :ref[Portia and the House]{#thread.the-first-witnesses} | Domestic traces and custodial procedures that preserve objects while losing their Context. | The House can become comprehensible before its owner's life becomes a personal relationship. Portia can acknowledge recovered details or ask what remains; her surname does not establish new ancestry. |
 
 The later scene must actually supply the payoff; a note that it could do so is not enough. Track which promises play has already paid and which it still owes.
+
+:ref[Aletheia's reunion cues]{#event.aletheia} provide short exchanges and fallbacks for Evin, Marek, Pépé, Willow and Portia, with a separate Old Town follow-up for Sundara. Select only promises established at this table. They preserve actual loss, distance and uncertain recognition; they do not require every family to reconcile.
 
 ## Institutions That Preserve an Incomplete Answer
 
@@ -49,8 +54,18 @@ Revisit the Open Place, Second Portion, circulating possessions, unfinished port
 
 After a session, note what the players noticed, whom it matters to, what evidence is established, and where it can next become relevant. Distinguish an unresolved person from a missing mechanic: local evidence must make the finale playable even if a personal thread remains unpaid.
 
+| Promise record | Note before the next relevant scene |
+|---|---|
+| Setup actually encountered | The specific person, action, object or question the players noticed |
+| Knowledge | What the players know; what their characters can currently recognize; what the speaking NPC can know |
+| Next opportunity | A scene, available witness or surviving piece of evidence; include a fallback for an unvisited route |
+| Payoff | An answer, consequential choice, changed relationship or explicitly acknowledged loss |
+| Status | Not introduced / open / paid / deliberately continuing; never mark paid merely because its page exists |
+
+Before the finale, inspect this record beside the [Act III entry snapshot](/docs/act-3/campaign-record/#finale-entry-snapshot). Check the Reading branch, actual participants, intact evidence and optional-route knowledge before selecting a reunion. A surviving obligation may become part of the Party's closing commitment; it should not vanish because combat ended.
+
 The Colony's former name, founding purpose, the Calling's selection mechanism, and the long-term wisdom of the final institution can remain unanswered. Do not add mandatory scenes merely to close every question.
 
 :::design
-From :cite[Campaign Outline]{doc=campaign-outline}, especially Campaign-Wide Promises and Narrative Threads and the Continuity Watchlist. Evin's finale fallback and Sundara's non-Keeper fallback remain authoring obligations, not claims that the corresponding scenes are complete. The Spider's independent future remains deliberately open.
+From :cite[Campaign Outline]{doc=campaign-outline}, especially Campaign-Wide Promises and Narrative Threads and the Continuity Watchlist. The Aletheia scene now supplies authored reunion cues and a separate, evidence-dependent Sundara follow-up. These are opportunities to play, not claims that a live campaign has paid the promises. The Spider's independent future remains deliberately open.
 :::

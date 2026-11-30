@@ -5,6 +5,22 @@ import { playerHandout, hasPlayerBlocks } from '../src/lib/player-handout.mjs';
 
 const refuses = (body, msg) => assert.throws(() => playerHandout(body, 'T'), msg);
 test('an unclosed block is refused, not exported to the end of the file', () => refuses(':::player-facing\nVisible\n\nHIDDEN GM TEXT\n', /not closed/));
+
+test('a short closing fence cannot expose following GM prose', () => {
+  refuses('::::player-facing\nVisible\n:::\n\nHIDDEN GM TEXT\n\n:::\n', /not closed/);
+  refuses(':::::player-facing\nVisible\n::::\n', /not closed/);
+});
+
+test('indented code text cannot stand in for a closing fence', () => {
+  refuses(':::player-facing\nVisible\n\n    :::\n', /not closed/);
+});
+
+test('matching and longer fences export only their own content', () => {
+  for (const end of ['::::', ':::::']) {
+    assert.equal(playerHandout(`::::player-facing\nVisible\n${end}\n\nGM ONLY\n`, 'T'), '# T\n\nVisible\n');
+  }
+  assert.equal(playerHandout(':::player-facing\r\nVisible\r\n:::\r\n\r\nGM ONLY\r\n', 'T'), '# T\n\nVisible\n');
+});
 test('raw HTML is refused', () => {
   refuses(':::player-facing\nA\n\n<!-- GM comment -->\n:::\n', /raw HTML/);
   refuses(':::player-facing\nA <span hidden>key</span>\n:::\n', /raw HTML/);

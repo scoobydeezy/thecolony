@@ -32,5 +32,5 @@ Four independent reviews (narrative chapters; Parts I–II, rules and entries; c
 
 ## 3. Open
 
-- **Answer the Reckoning (the Shattered front goal) was recreated** as `goals/answer-the-reckoning.yaml`, from the 2026-11-16 reconciliation migration. The migration inserts that goal and its "Old Town Response" World Condition, but no database backup since then contains either row, so it was removed, or never applied, before 2026-11-17. If you deleted it on purpose, delete the file. If it belongs, its "Old Town Response" condition also needs a file.
+- **Resolved 2026-11-29:** user confirmed adding the missing condition. `conditions/old-town-response.yaml` now follows `goal.answer-the-reckoning` through Planning, Progressing, Ready, Accomplished, Failed and Retired, with the migration's zero-Stress narrative rows. No campaign database state was edited.
 - `counterfeit-weaver.md` repeats its trait and ability-modifier lines in the body.

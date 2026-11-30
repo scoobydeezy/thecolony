@@ -20,6 +20,8 @@ part:
 
 ## The Act in Brief
 
+Use [Preparing Act III](/docs/act-3/preparing-act-3/) for concurrent responses and app handoff, the [component inventory](/docs/act-3/components/) for the fronts and finale, and the [campaign record](/docs/act-3/campaign-record/) to preserve one outcome per front and state across the four phases.
+
 The eclipse becomes Totality. Five simultaneous fronts force the Colony’s prepared people and institutions to act without Darkwing everywhere at once. Surviving capabilities and relationships enter The Burden; none reset between the emergency and the finale.
 
 ## The Act Question

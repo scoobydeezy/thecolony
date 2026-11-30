@@ -1,0 +1,56 @@
+date: '2026-11-29'
+scope: Tarn's voice and guarded tenderness; Maelyn and Serevan's shared past and conditional Assembly interaction.
+status: compiled
+userDirection:
+  - Tarn has a light Cockney archetype and th-fronting, with a tough exterior and a soft side revealed through trust.
+  - His soft spot for Maelyn should appear in dialogue and interaction.
+  - Maelyn and Serevan have history; opposing ideologies drove them apart. It may surface in the Assembly.
+implementation:
+  tarnOwner: src/content/npcs/tarn.md
+  voice: >-
+    Retain physical stillness, competence and plain speech. Add selective f/v spellings such as fink,
+    nuffin', anyfin' and wiv. Keep most spelling ordinary. Tenderness changes pace and volume rather than
+    erasing the accent. Do not make the accent evidence of stupidity, automatic aggression or comic jealousy.
+  characterization: >-
+    Blunt and guarded at first; patient and gentle once trusted. Practical care is not limited to Maelyn.
+    With her, allow shared food, accepting help with a strap, a cup left ready, a quiet offer of help and
+    an admission that he wants her company. Preserve his blind spot about freely accepted risk.
+  pronouns: Tarn's owner prose and relationship summaries now use he/him consistently with the user's direction.
+  scenes:
+    - src/content/encounters/duskwood.md
+    - src/content/events/the-thin-place.md
+    - src/content/encounters/the-shape-of-someone.md
+    - src/content/encounters/the-open-door.md
+    - src/content/events/the-confluence.md
+history:
+  primaryOwner: src/content/npcs/maelyn.md
+  otherPerspective: src/content/npcs/serevan-ilvar.md
+  structuredRelationships: Reciprocal GMOnly Estranged Confidant records on Maelyn and Serevan.
+  established: >-
+    They were once deeply close through shared care for vulnerable people, private trust and affection.
+    Serevan increasingly required protective control and proven safety; Maelyn defended willing reception
+    and the possibility of relationship. They lost trust in one another's judgment without deciding the
+    other's care had always been false. Old familiarity and affection remain.
+  leftUndefined:
+    - Exact dates and whether the former closeness was romantic
+    - Marriage, betrayal or a single defining quarrel
+    - Any new faction founding event or secret biographical connection
+  knowledgeBoundary: Their closeness does not grant Maelyn the Reading's concealed cost, Book-handling eligibility or the Last Secret.
+assembly:
+  trigger: Both Maelyn and Serevan actually present; the additional custody exchange requires an actual dispute over protection or confinement.
+  staging: Prepared chair, first names, brief recognition and a practical disagreement. Tarn asks Maelyn whether she wants him beside her.
+  limits: No mandatory attendance, new custody order, exposition speech, compelled reconciliation or jealous rivalry.
+continuity:
+  - Maelyn remains free to refuse Tarn's help or disagree with him; devotion grants no claim upon her.
+  - The Open Door exaggerates the appeal of staying; affection itself is not its cause or a new solution key.
+  - Tarn's recovery dialogue follows the owning hazard procedure and grants no automatic save, recovery or front outcome.
+  - All appearances depend on actual availability; missing NPCs are not replaced to force the relationship beat.
+  - No Source, creature, app-state or mechanical changes; source exports remain unchanged; no commits.
+validation:
+  sourceAwareCheck: 'Passed: 422 entities, 285 Markdown files, 17 migration concepts.'
+  documentationTests: 'Passed: 15 of 15.'
+  gmBuild: 'Passed: 450 pages, 210353 internal links; privacy scan clean across 934 files and 262 private snippets.'
+  designerBuild: 'Passed: 469 pages, 223821 internal links.'
+  renderedInspection: Revised Tarn profile, both history sections and the Assembly exchange are present in the built GM pages.
+  relationshipInspection: Reciprocal Maelyn/Serevan entries parse as GMOnly and Estranged; no duplicate NPC section headings.
+  diffWhitespace: Passed.

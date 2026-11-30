@@ -75,6 +75,10 @@ He has documented its shape.
 
 Speak quickly, interrupt yourself, and jump between papers as though everyone else already knows the intermediate conclusions. The comedy comes from presentation, never incompetence. When the crisis becomes practical, the noise suddenly resolves into extraordinary clarity.
 
+## Voice at the Table
+
+Use the Charlie Day inspiration for accelerating explanations, misplaced starting points and physical arguments conducted with papers. He corrects his own digression because the distinction matters to him, not because he is pretending to be eccentric. Give listeners something to interrupt. When food, shelter or safety needs an immediate decision, the tangled sentences stop: he names the job, the person and the next step.
+
 ## Pressure Response
 
 The frantic digressions vanish. He becomes startlingly concise, assigns responsibilities, and reveals that every chaotic pile has already been prioritized.

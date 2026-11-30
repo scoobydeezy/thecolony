@@ -87,6 +87,10 @@ She demonstrates that remembrance requires patience and care, while also reveali
 
 Precise, composed, and patient enough to let an emotion become evidence without rushing to explain it. Her empathy is analytical but never cold. She treats objects with the care another person would give a frightened witness.
 
+## Voice at the Table
+
+Use the Olivia Colman inspiration for warm attention, a small domestic aside, and a correction that becomes firm without getting louder. She makes room for a person's distress, then asks the exact question everyone else has skipped. Prefer contractions and ordinary words; save clinical vocabulary for actual work. When alarmed, the aside disappears and she gives one instruction at a time.
+
 ## Pressure Response
 
 She becomes more clinical and directive, separating people and objects before emotion can contaminate the pattern she is trying to preserve.

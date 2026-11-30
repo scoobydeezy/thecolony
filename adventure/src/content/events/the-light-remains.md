@@ -11,6 +11,9 @@ part: part.act-3
 chapter: finale
 order: 3
 status: draft
+inventory:
+  - id: inventory.act-three-the-light-remains-kit
+    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -19,6 +22,29 @@ provenance:
   - doc: Campaign Outline
     heading: What Will You Carry? > The Return of Light
 ---
+
+
+## GM Preparation and Closing Images
+
+Read the agreed proposal back in plain language before beginning. Correct any misunderstanding of destinations, consent or losses now. Prepare one image for its implementation, one personal callback, and one ordinary change in the Colony. Use the table's actual answer, not every possible ending listed below.
+
+:::read-aloud
+There is work to do. People take the places they agreed to take. Someone checks a name; someone asks a question before accepting what is offered. The Book is here among them. This time, the arrangements around it are the ones you have made.
+:::
+
+Adapt that passage if the Book is no longer physically central. Invite each player to answer **“What will your character carry?”** A promise, memory, relationship or continuing question is a valid answer; do not force voluntary living Anchorship as the cost of a satisfying ending.
+
+Once the agreed transfer is enacted:
+
+:::read-aloud
+A line of sunlight reaches the place where the work is happening. It widens. Across the Colony, people look up from what they are holding. The shadow has begun to move.
+:::
+
+Name what the light actually reaches in this ending. Afterward return to a familiar ordinary action: a place made at a table, a repaired tool passed on, a second portion delivered, a corrected mark preserved beside an old one. Ask the relevant player what has changed. Do not declare a definitive origin for every custom or make the whole city agree.
+
+Silas can close his notebook without offering a verdict. If the entry is shown, use the existing **Settlement 58. Results pending.** It is unfinished observation, not a disguised threat. Let a person who has earned the moment say **“The light remains.”** Explanation can wait.
+
+**Close the record:** final Book and Source custody; each Keeper's chosen relationship or Rest; survivors and losses; institution and Asset changes; the Spider's object if it exists; promises the Party will fulfill after departure. Save the final session summary and actual effects. Do not run another Colony Turn as a surprise test of the agreed ending.
 
 ## Opening State
 

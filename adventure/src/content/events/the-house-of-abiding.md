@@ -21,6 +21,9 @@ links:
 status: draft
 readiness:
   status: compiled
+inventory:
+  - id: inventory.act-one-the-house-of-abiding-kit
+    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 1 — The Calling
@@ -45,6 +48,8 @@ This scene introduces Vara as a person before she is a symbol. The Party should 
 The bells are still ringing when the Party reaches the :ref[House of Abiding]{#location.house-of-abiding}. A crowd fills the street, cheerful and loud; neighbours have brought flowers, bread and ribbons. Inside, the new Keeper is being moved into the rooms that will be hers until the Reading.
 
 She is fifteen, and she is not where she is supposed to be.
+
+At the door, a neighbour calls “The light remains” while passing bread to an attendant; the attendant returns the farewell without interrupting the work. Someone else is arguing cheerfully about where the flowers will fit. Let the phrase pass without a pause for interpretation. The neighbours have lives to get back to after bringing their gifts.
 
 :::read-aloud
 The House of Abiding is quieter than the street, all polished wood and patient light. Somewhere above, furniture is being moved with great care. A tall, grey-haired man in an immaculate coat is directing it, a satchel over one shoulder and a list in his hand, and he is very obviously looking for someone.
@@ -72,11 +77,17 @@ Let the Party meet her before the title of Keeper consumes her. She is drawn to 
 Play Uldren as a courteous obstacle who controls access to Vara and notices everything around her. He is not hostile; he is responsible.
 :::
 
+A functionary asks Uldren whether the Keeper has eaten. He turns toward the stairs: “Vara?” She answers for herself. A moment later he quietly moves a formal visit until after the meal. He can change the schedule around her needs; the schedule still ends at the Reading. Neither fact needs a speech.
+
+If the Party lingers, use one domestic detail: an attendant hangs a group portrait with a generous space at one side, then straightens it because the frame is crooked. The gap is ordinary composition. It does not secretly identify Marek, and nobody points it out as evidence. If asked, the attendant explains that the painting leaves room for people who could not be there.
+
 ## The Bad Map
 
 Vara collects inaccurate, outdated and contradictory maps; she believes a bad map still shows what its maker noticed, assumed or needed. Among her papers is the **official map of the slums of Abiding Way**, the streets just beyond the House's doors, and it is badly wrong: streets that aren't there, buildings missing, a well marked where she is sure there is a bakery.
 
 She wants to check it against the people and places actually there. Today.
+
+When someone offers to replace the bad map, Vara puts a hand over it. “No, keep that one. Look how carefully they drew the well.” She adds the correction beside the old mark instead of erasing it. Ask the street's residents what used to be there; her interest is in why somebody drew this place that way. Let that habit precede any comparison between maps and the Veiled. She does not arrive with the campaign's metaphor already worked out.
 
 ## Player Choices: Come With You
 
@@ -89,10 +100,48 @@ Vara asks the new adventurers, directly, whether she can go with them.
 Uldren has reasonable objections: Vara has just been Called, the Order is reorganising her life around an unknown danger, and the Party are strangers.
 
 :::gm-note
-**Uldren does not argue for long.** If the Party is willing and Vara is set on it, he asks for ten minutes, and comes back with food, medicine, authorisations and several contingency plans. *"I cannot prevent her from going without treating her as a prisoner. Therefore, I am going with her."*
+**Uldren does not argue for long.** If the Party is willing and Vara is set on it, he asks for ten minutes, and comes back with food, medicine, authorisations and several contingency plans. *"Ten minutes, please. If we're investigating the entire city, I should at least like to bring lunch."*
 
 The decision belongs to the Party, and it should feel like one. Don't steer it.
 :::
+
+## GM Preparation and Conversation
+
+**Pack:** [P2 map and correction overlay](/docs/act-1/components/#p1p4--arrival-map-toy-and-compass), Vara and Uldren's character entries, and the [Trust record](/docs/act-1/campaign-record/#vara-and-the-party). This is a conversation in a functioning home. Place a meal being carried upstairs or a mended sleeve on a chair beside the ceremonial attention now gathering around Vara.
+
+Give Vara something to do with each answer. She draws a mountain badly, asks whether a road really crosses water, or puts two incompatible routes side by side after a PC describes a journey. Ask one actual traveller at the table: “What did you think a place would be like before you got there?” Let her remember the answer for the Reading. Do not make her a bundle of ominous symptoms. The map and her curiosity are real interests.
+
+When Uldren brings food, she first offers to carry the visitors' things or finish a task. He puts her plate within reach anyway. This small exchange shows how readily she tries to earn her place by being useful. Do not explain that motive aloud or treat her later willingness to sacrifice herself as either pure wisdom or proof she cannot choose.
+
+Uldren wants her included safely, with someone taking responsibility for practical needs. He asks where they are going, how long they expect to be, and what will happen if they become separated. He need not endorse every plan, but he does not secretly engineer a refusal. His steadiness helps explain why Vara will later believe him.
+
+If asked what being Called feels like, Vara describes what she has experienced: dreams, other lives, and familiar stairs she does not remember visiting. She does not suddenly know the campaign's metaphysics. If asked whether she wants the office, let her speak about the people trusting her and the chance to do something that matters. Leave room for further questions rather than manufacturing an immediate decision about a ritual she has not begun.
+
+### Leaving Together
+
+After an accepted invitation and Uldren's practical arrangements, read:
+
+:::read-aloud
+Vara folds the map, unfolds it, and decides to carry it open. “If the bakery used to be a well, somebody will remember. Don't rub it out yet.”
+
+“We can ask on the way,” Uldren says, putting another pencil into his satchel.
+
+She is already at the door, holding it for you.
+:::
+
+If the Party refuses, let her answer plainly instead:
+
+:::read-aloud
+Vara runs a thumb along the fold in the map. “All right. Bring it back, then. Write beside it. I want to see both.”
+
+She puts it into your hand rather than putting it away.
+:::
+
+Use the response that fits her established mood; do not read both. Refusal should land as a choice about a person, not a warning from the GM about a hidden score. If the Party gives an ambiguous answer, clarify whether she is coming before recording it. A later invitation cannot retroactively turn a clear first refusal into acceptance.
+
+### What Carries Forward
+
+Record the first invitation and any Trust lock immediately. Keep one specific question, joke, or map correction for a later callback. Note whether Uldren accompanies the trip. If this closes Session 1, record it in the app and run the Colony Turn before the next session, following [Preparing Act I](/docs/act-1/preparing-act-1/#running-the-colony-turn-in-the-app). Do not advance offscreen factions merely because the Party walks to another district.
 
 ## Outcomes
 

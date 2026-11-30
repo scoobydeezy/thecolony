@@ -17,6 +17,23 @@ readiness:
 
 Use the **contribution table in :ref[The Burden]{#encounter.the-burden}** to select full, damaged or absent capability before applying a faction’s phase procedure. The phase’s full-strength descriptions do not override a Damaged front.
 
+
+## GM Performance and Relic Presentation
+
+Prepare six family slots, twelve separate relic cards, material labels, Dormant markers and any Preserved Once markers. Put the visible reserve beside its family rather than hiding it in the GM hand. Use a ruined-chamber crop large enough for the Composite and movement around the exposed dais; the [map brief](/docs/maps/burden-ruined-chamber/) provides the drawing size. Place the fallen Book and participants consistently with the preceding collapse, not in an automatically advantageous formation.
+
+For the 80-by-60-foot staging crop, put the ruined dais near the center, preserve the real tunnel opening at the rear, and mark surviving exits before placing fallen masonry. Keep the relic reserves visible near their actual debris and leave navigable approaches for the Party's bases. Rubble is terrain only where you mark it; the collapse does not secretly close every route except the preferred one.
+
+:::read-aloud
+The first piece to rise is something you have already seen fall. Stone turns in the air. A painted face tears free of the plaster; a shield strikes against it and stays. Through the gaps you can still see the closed Book. There is no body waiting inside the pieces.
+:::
+
+When a Form leaves, describe a relationship belonging elsewhere. The shield briefly frames the later person it commemorated. A banner hangs over a later ceremony. The cherub's arm overlaps a Keeper comforting someone beside them. Use these as anonymous illustrative flashes, not new named biographies or a demand to identify all twelve owners. If the campaign already established a relevant owner, use that actual relationship.
+
+Maelyn's available contribution concerns refusing a supplied Form; Celia's concerns true provenance. If they interfere, their failures remain understandable: an apparent revelation received, or a meaningful relic protected. Neither should announce that the relics are worthless. Apply the locked full or damaged contribution, not the strongest example merely because its representative speaks.
+
+At either valid phase end, set all unused relics inert, mark Form and Relationship Restored, and leave the human-scale Echo with the closed Book. Explicitly offer the authored recovery pause before pursuit. Preserve injuries and the status of living allies; do not use the falling scenery as an extra unannounced damage event.
+
 ## Identity
 **Form + Relationship**
 
