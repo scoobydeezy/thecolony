@@ -85,4 +85,4 @@ The first time during this Incursion that its :ref[Source's Reconstruction Condi
 - Melee Strikes deal an additional 1d12 damage.
 - Scream becomes available.
 
-Use :ref[Dispersal]{#rule.dispersal} at 0 HP and the Source's current profile to determine whether reconstruction is possible. A new reconstruction uses the base statistics until Tantrum is triggered again.
+Use :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"} at 0 HP and the Source's current profile to determine whether reconstruction is possible. A new reconstruction uses the base statistics until Tantrum is triggered again.

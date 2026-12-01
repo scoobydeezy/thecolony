@@ -6,7 +6,7 @@
 //   node scripts/validate.mjs --sources  + original-document provenance checks
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadRegistry, listFiles, parseEntityFile, ENTITY_TYPES, CONTENT_DIR, ROOT, rel, staleReferences, PART, partDir, loadParts } from '../src/lib/registry.mjs';
+import { loadRegistry, listFiles, parseEntityFile, ENTITY_TYPES, CONTENT_DIR, ROOT, rel, staleReferences, PART, partDir, loadParts, sectionOf } from '../src/lib/registry.mjs';
 import { visit } from 'unist-util-visit';
 import { BLOCKS, TEXT_DIRECTIVES, LEAF_DIRECTIVES, directiveId, parseMarkdownBody } from '../src/lib/remark-colony.mjs';
 import { directoryError } from '../src/lib/directory.mjs';
@@ -151,6 +151,7 @@ for (const file of markdownFiles) {
     const id = directiveId(node);
     if (!id) return err(`${at}: :${name} without an #id`);
     if (!reg.byId.has(id)) return staleRef(`${at}: :${name} → ${id} (no such entry)`);
+    if (attrs.section && !sectionOf(reg.byId.get(id).body, attrs.section)) err(`${at}: :${name} section "${attrs.section}" is not a heading of ${id}`);
     if (name === 'stat') {
       if (reg.byId.get(id).type !== 'source') err(`${at}: :stat must point at a Veiled Source (got ${id})`);
       if (!STAT_KEYS.includes(attrs.key)) err(`${at}: :stat key "${attrs.key}" must be one of ${STAT_KEYS.join(', ')}`);
@@ -194,6 +195,7 @@ const parts = loadParts();
 for (const p of parts) for (const c of p.chapters) {
   if (c.entriesOf && !ENTITY_TYPES[c.entriesOf]?.area) err(`${p.id}: chapter "${c.key}" entriesOf "${c.entriesOf}" is not a type with pages`);
   for (const id of c.entries ?? []) if (!reg.byId.has(id)) staleRef(`${p.id}: chapter "${c.key}" entries → ${id}`);
+  if (c.after && !p.pages.some((pg) => pg.slug === c.after)) err(`${p.id}: chapter "${c.key}" after "${c.after}" is not one of the part's own pages`);
 }
 for (const e of reg.entities.filter((x) => x.type === 'event' || x.type === 'encounter')) {
   const where = rel(e.file);

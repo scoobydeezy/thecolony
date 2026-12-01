@@ -13,13 +13,9 @@ canon:
   concepts: [book.parts-one-two]
 ---
 
-*Results Pending* begins with an investigation and ends with the Party taking responsibility for an answer it must build. The Colony is a working society, its protections have real value, and its inherited solution has a real human cost. Your task is to make those truths playable without deciding what the players should conclude.
+*The Colony* begins as an investigation, but the city's buried history does not stay in the past. As the Party uncovers its secrets, the people and institutions around them begin acting on what those discoveries mean. Everyone has something worth protecting, and each institution has its own vision for the city's future. What begins as a mystery grows into a living civic conflict, where the Party must decide what it believes, what it values, and how deeply it is willing to become involved.
 
-## Before the First Session
-
-Read [The Campaign at a Glance](/docs/running/campaign-at-a-glance/) for the premise and three acts, then [Preparing Your Table](/docs/running/preparing-your-table/) to introduce the adventure to the players. [GM Truths](/docs/running/gm-truths/) explains the secret beneath it, and [The Reading and Its Branches](/docs/running/reading-and-branches/) explains the persistent choice at the end of Act I.
-
-Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers, and [PF2e at the Table](/docs/running/pf2e-at-the-table/) to distinguish familiar procedures from the campaign's custom systems. [Preparing Act I](/docs/act-1/preparing-act-1/) supplies the opening scenes' preparation and packing plan. Choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
+As GM, your role is not to guide the players toward the right answer, but to bring that conflict to life. Let factions pursue their goals, let sincere intentions have complicated consequences, and let the Colony change in response to the Party's actions—or inaction. Create the conditions for meaningful choices, and leave the answers to the players.
 
 ## Adventure Profile
 
@@ -35,16 +31,14 @@ Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers
 
 These are capable adventurers. Plan with their actual travel, divination, healing, and combat abilities in view. A spell that bypasses a physical obstacle can move the investigation forward; the resulting discovery still leaves decisions about people, obligations, and consequences.
 
-## Before a Veiled Encounter
+## Before the First Session
 
-Read [The Veiled: A Practical Primer](/docs/veiled/primer/) to understand the sequence of danger, evidence, and resolution. [The Seven Components of Identity](/docs/veiled/seven-components/) explains what each investigation teaches. The encounter itself supplies its required evidence, openings, and consequences; linked rule entries own the reusable procedures.
+Read [The Campaign at a Glance](/docs/running/campaign-at-a-glance/) for the premise and three acts. [History of the Colony](/docs/setting/history/) explains the secret beneath it, and [The Reading and Its Branches](/docs/running/reading-and-branches/) explains the persistent choice at the end of Act I.
+
+Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers. [Preparing Act I](/docs/act-1/preparing-act-1/) supplies the opening scenes' preparation and packing plan. Choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
 
 ## Between Sessions
 
-[The Colony Turn](/docs/running/colony-turn/) turns recorded consequences into the next session's starting world. [Faction Operations and the Act III Fronts](/docs/running/faction-operations/) connects those changes to playable objectives and the finale.
+[The Colony Turn](/docs/running/colony-turn/) turns recorded consequences into the next session's starting world. [Preparing and Running Sessions](/docs/running/preparing-and-running-sessions/) turns those changes into situations the Party can understand, enter, and influence. In Act III, :ref[Act III Front Outcomes]{#rule.act-three-fronts} connects the five fronts to the finale.
 
-Use [Running Investigations, Relationships and Consequences](/docs/running/running-the-game/) to prepare the next meaningful decisions, [Promises and Threads](/docs/running/promises-and-threads/) to keep long-term relationships alive, and [Character Progression and Rewards](/docs/running/progression-and-rewards/) to distinguish practical rewards from permissions the campaign must never require.
-
-## The GM's Responsibility
-
-Create conditions. Let the players create meaning. Give each important person something to protect, let consequences persist, and preserve the possibility that a sincere answer is incomplete. Neither the Observer nor a successful encounter speaks the campaign's final verdict.
+Use [Character Progression and Rewards](/docs/running/progression-and-rewards/) to distinguish practical rewards from permissions the campaign must never require.

@@ -73,7 +73,7 @@ Present the prepared residue as an observation, then let its owner describe the 
 
 **If the Party stays with the aftermath:** play the visit, funeral, treatment, or dispute it chooses. Offer the Manor through the available records or refuge need afterward. No messenger must interrupt a meaningful consequence on schedule.
 
-**Record:** actual custody and injuries; public claims versus private commitments; Vara's intention if living; each residue and who can perceive it if Forgotten. Record live changes as session Events using the [Colony Turn checklist](/docs/running/colony-turn/#running-the-colony-turn-in-the-app); a new act alone does not run another Turn.
+**Record:** actual custody and injuries; public claims versus private commitments; Vara's intention if living; each residue and who can perceive it if Forgotten. Record live changes as session Events using the [Colony Turn checklist](/docs/running/colony-turn/#running-the-turn-in-the-application); a new act alone does not run another Turn.
 
 ## Opening State
 

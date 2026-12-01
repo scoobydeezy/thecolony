@@ -1,14 +1,14 @@
 ---
-title: Results Pending
+title: The Colony
 description: A Pathfinder Second Edition campaign of investigation, civic conflict, and the weight of memory.
 tableOfContents: false
 canon:
   concepts: []
 ---
 
-An investigation into missing accounts brings an experienced adventuring party to a prosperous city. Its people are welcoming, its institutions work, and its records describe obligations no one remembers making. Before the Party can decide what to change, it must understand what those institutions protect—and who pays for that protection.
+The Aspis Consortium is pouring a staggering amount of resources into **The Colony**, a small but prosperous independent city-state in Avistan. The investment seems wildly disproportionate to the city's size and importance, and the United Free Opposition has dispatched a team of experienced agents to investigate. What is Aspis doing in the Colony? What could possibly justify such an investment? And what secrets does this seemingly ordinary city hold?
 
-*Results Pending* is a Pathfinder Second Edition campaign set in the Colony. Across three acts, investigation becomes responsibility: the Party learns how the city survives, encounters the people its survival has cost, and helps determine what comes next.
+*The Colony* is a Pathfinder Second Edition campaign of mystery, investigation, and discovery. Across three acts, the Party will uncover the Colony's hidden history, come to know the people and institutions that sustain it, and discover the extraordinary cost of the city's remarkable prosperity.
 
 This is the **GM's book**, including the campaign's secrets. Begin with the [Introduction](/docs/running/). Share the player-only export of the :ref[Campaign Invitation]{#handout.campaign-invitation} when introducing the adventure to players.
 

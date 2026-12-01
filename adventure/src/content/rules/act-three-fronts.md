@@ -47,7 +47,7 @@ Aspis and the Order are **not fronts** and contribute no Finale Pressure (see In
 
 Front goals are Achieve, Critical, Earliest Act III, **Auto-Resolve Off**. Their target has no automatic target state. A Progressing goal means a response has been staged, which the encounter inherits; it does not mean the emergency is already resolved. Defer a front goal that reaches Ready to Resolve.
 
-Each front Asset has a Maintain guard, which defends it against threatening goals under :ref[The Colony Turn]{#rule.colony-turn}. Act II goals aimed at front Assets, such as :ref[Break the Shattered]{#goal.break-the-shattered} (Dead Drop Network), :ref[Steal the Ledger]{#goal.steal-the-ledger} and :ref[Understand]{#goal.understand} (the Ledger), can damage a front before it opens.
+Each front Asset has a Maintain guard, which defends it against threatening goals under :ref[The Colony Turn]{#rule.colony-turn}. Act II goals aimed at front Assets, such as :ref[Break the Shattered]{#goal.break-the-shattered} (Dead Drop Network), :ref[Steal the Ledger]{#goal.steal-the-ledger} and :ref[Understand]{#goal.understand} (the Ledger), can damage a front before it opens. A threatening goal's Progressing Effect leaves the Asset Contested, which does not lower the front; only Damaged or Destroyed caps it. A change of owner, through an operation or direct play, updates the one Asset record and does not by itself change its condition: losing control is not destruction, though it can end the defending faction's Maintain guard.
 
 ### Resolving a Front
 

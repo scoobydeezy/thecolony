@@ -14,7 +14,7 @@ Keep the [component inventory](/docs/act-1/components/) and [campaign record](/d
 ## Before the First Session
 
 - Confirm the actual PCs, their levels, and what the players already know. The current encounter work anticipates six PCs around level 12–13, possibly higher; it does not establish an advancement schedule. Review the combined opposition at that actual level before play, especially Duskwood and the Reading.
-- Read the Act I overview, the nine scene pages, the relevant NPC entries, and the Veiled primer. Open the Source, Dispersal, Window, and containment references before Bad Maps. Prepare the selected Session 3 route before running it.
+- Read the Act I overview, the nine scene pages, the relevant NPC entries, and Veiled Encounters. Open the Source, Dispersal, Window, and containment references before Bad Maps. Prepare the selected Session 3 route before running it.
 - Establish the Party's actual mission briefing. The detailed UFO mission order is not supplied by this book; do not substitute an invented secret objective. The opening only requires the appointment with Perrik and the investigation premise already agreed with the players.
 - Pick one real PC interest that the Colony can answer: recordkeeping, caregiving, institutional duty, travel, or another established interest. Invite that character to engage; do not invent a forgotten relative or mandatory backstory connection.
 - Prepare Vara's map and three ordinary things she wants to ask about the world. Her interest in the Party comes before her usefulness to the plot. Read Uldren as a capable caretaker and Perrik as a capable administrator.
@@ -78,7 +78,7 @@ Before a revelation, check that the Party has experienced its smaller form, can 
 
 ## Running the Colony Turn in the App
 
-Use the [Introduction’s app checklist](/docs/running/colony-turn/#running-the-colony-turn-in-the-app) before each actual session from Session 2 onward. It covers recording direct outcomes, creating the next session, reviewing and confirming the Turn, and resolving deferred tasks. Keep Vara’s Trust, confidence, and Agency Stance in the [Campaign Record](/docs/act-1/campaign-record/); these are encounter notes rather than faction statistics.
+Use the [Introduction’s app checklist](/docs/running/colony-turn/#running-the-turn-in-the-application) before each actual session from Session 2 onward. It covers recording direct outcomes, creating the next session, reviewing and confirming the Turn, and resolving deferred tasks. Keep Vara’s Trust, confidence, and Agency Stance in the [Campaign Record](/docs/act-1/campaign-record/); these are encounter notes rather than faction statistics.
 
 ## Pack by Session
 

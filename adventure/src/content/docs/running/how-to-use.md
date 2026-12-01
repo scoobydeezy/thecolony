@@ -2,85 +2,111 @@
 title: How to Use This Book
 description: How the book is organised, and what its markers mean.
 sidebar:
-  order: 3
+  order: 1
 readiness:
   status: compiled
 canon:
   concepts: [book.parts-one-two]
 ---
 
-This book is written for the GM. Everything in it may be read by the GM. Some passages are marked because of **who else** may hear or see them, or **when**.
+*The Colony* is written for the Game Master. It contains the Colony's history, its inhabitants, the events that shape the campaign, and everything needed to run its encounters.
 
-## Finding the Right Page
+The adventure uses the standard rules of Pathfinder Second Edition alongside several campaign-specific systems. Unless a particular encounter or rule establishes otherwise, characters use their ordinary abilities and PF2e procedures without modification.
 
-The Introduction is the GM's handbook. The Colony is the setting guide. The Veiled introduces the supernatural danger and gathers its rules. The three act sections contain scenes and encounters, and Reference holds the people, places, rules, and statistics those scenes use.
+The book describes the conditions in which the story unfolds. **What happens within those conditions belongs to the players.**
 
-Read the current act overview before preparing its next situation. Sidebar order helps you find material; it does not force the Party to visit every page. Chapters marked as alternatives, independent investigations, or concurrent fronts follow their stated arrangement. Suggested session numbers are pacing guidance.
+## Finding Your Way
 
-Use an encounter's At the Table panel for its objective, moving parts, and possible outcomes. Follow linked entries for reusable rules and individual facts. A consequence established in play takes precedence over the starting situation described in a later scene.
+The book is organized into several major parts:
 
-## Markers
+- **Running Results Pending** introduces the campaign, its structure, and the procedures used to run it.
+- **The Colony** describes the setting, its history, institutions, factions, and inhabitants.
+- **The Veiled** explains the campaign's supernatural phenomena and the rules governing them.
+- **The Three Acts** contain the adventure itself, organized into narrative scenes and encounters.
+- **Reference** collects the characters, creatures, locations, items, rules, and other material used throughout the adventure.
 
-Read-aloud is a starting description, not a script for the players' reactions. Adjust it for who is present and what has already changed. A secret marker identifies information to reveal through play; it does not make a clue inaccessible when the characters have a valid way to discover it.
+Begin with the overview of the current act, then follow the scenes and encounters relevant to the Party's decisions.
+
+**The order of pages is not necessarily the order of play.** Some investigations are alternatives, others can be undertaken in any order, and some events occur simultaneously. Suggested session numbers are pacing guidance, not requirements.
+
+## Running an Encounter
+
+Every major encounter includes the information needed to establish its opening situation, understand what the participants want, and respond to what the Party does.
+
+Complex encounters also include an **At the Table** panel: a quick reference to the encounter's objectives, important moving parts, rules, and possible outcomes.
+
+Use the encounter's procedures to establish what is happening, then let the players approach the situation using their own abilities, plans, and discoveries. The listed outcomes describe possibilities, not a predetermined sequence.
+
+An *Event* describes a narrative situation, while an *Encounter* provides the procedures for a more involved scenario. Neither designation automatically determines whether Pathfinder encounter mode or exploration mode is appropriate.
+
+## Reading the Book
+
+Several visual conventions distinguish information intended for different uses.
+
+### Read-Aloud
 
 :::read-aloud
-Text in this style is meant to be read or paraphrased aloud to the players.
+Text in this style may be read or paraphrased aloud to the players. Adapt it to the people present, the circumstances, and anything that has already changed.
 :::
+
+### Player-Facing Material
 
 :::player-facing
-Text in this style may be shown to the players as written, for example on a handout.
+Text in this style can be shown to the players directly, including as part of a handout.
 :::
+
+### GM Secrets
 
 :::secret
-Text in this style is a secret: something the players must not learn yet, or must discover for themselves.
+Information in this style is intended for the GM. Players may discover it through investigation, observation, or other appropriate means, but should not receive it merely by reading the book.
 :::
+
+### GM Notes
 
 :::gm-note
-Text in this style explains why something matters, so you can improvise when the players do something the book doesn't expect.
+These notes explain why something matters, clarify an important distinction, or offer guidance for responding to unexpected player decisions.
 :::
+
+### Branches
 
 :::branch[An example outcome]
-A branch describes one way a scene can end, and what the campaign records when it does.
+Branches describe conditional developments, alternative outcomes, or changes caused by earlier decisions. Follow the version that reflects what actually happened in your campaign.
 :::
 
-## Clocks
+### Clocks
 
-Some scenes run on a visible countdown. A clock lists its segments so you can track them on paper or with a prop.
-
-The scene specifies what advances it and what happens when it fills. A segment is not automatically a round, minute, or session. Use the stated trigger, announce observable changes, and keep separate clocks distinct.
+Some encounters use visible clocks to represent approaching events, advancing dangers, or limited opportunities.
 
 ::clock[Example clock]{segments=6 note="Fill one segment each time the clock advances."}
 
-## References
+Each encounter specifies what advances its clocks and what happens when they fill. A segment does not automatically represent a round, minute, or session.
 
-| Page or feature | Use it for |
-|---|---|
-| Act overview | Situation, available scenes, ordering constraints, and transition to the next act |
-| At the Table panel | The scene's objective, moving parts, stakes, and outcomes |
-| Preparation and component list | Maps, profiles, evidence, counters, handouts, and substitutes to have ready |
-| Scene flow and leverage | What people want, what changes their response, and what the Party can attempt |
-| Resolution and handoff | What becomes true, what the characters learn, and what to record |
-| NPC entry and creature profile | Characterization and relationships in the former; combat statistics in the latter |
-| Source entry and Veiled rules | The vessel and its derived values, plus procedures that persist beyond one manifestation |
+## References and Shared Rules
 
-“Event” and “Encounter” are book categories. They do not automatically select a PF2e mode of play. An event can become a timed confrontation; an encounter can contain investigation or negotiation outside initiative.
+Important characters, locations, creatures, Sources, and rules have individual reference entries. These are linked throughout the book so that their information can be used in multiple places without maintaining separate copies.
 
-Names of creatures, NPCs, locations and rules link to their entries in the appendices, for example :ref[Kelda Varruk]{#npc.kelda-varruk} or the :ref[Book of Names]{#source.book-of-names}. Chapters refer to these entries instead of repeating them, so a rule or stat block only ever exists in one place.
+For example, :ref[Kelda Varruk]{#npc.kelda-varruk} links to her character entry, while the :ref[Book of Names]{#source.book-of-names} links to its Source definition.
 
-Values that come from the Veiled Source rules are calculated from the Source's Class and Source Level, for example the Book of Names' Mnemonic Backlash (:stat{#source.book-of-names key=backlash}).
+Some mechanical values are derived automatically from their canonical entries, such as the Book's Mnemonic Backlash (:stat{#source.book-of-names key=backlash}).
 
-## Book and Campaign App
+The encounter tells you **how a rule applies to the current situation**. Its reference entry defines **how that rule works wherever it appears**.
 
-The book describes the prepared campaign and its starting facts. The app records what has happened: current faction assignments, goals, people, Assets, conditions, and session Events. A directory labelled “At the start of the campaign” is a baseline, not a report of the current world.
+## The Book and the Colony Application
 
-Follow reference links to open the owning page. Keep the scene and its most-used rule entries open together when preparing a complex encounter.
+The book describes the campaign as prepared: its established history, characters, locations, encounters, and starting conditions.
 
-## Sharing and Preparing Material
+The Colony application records what actually happens during play, including changing faction goals, relationships, Assets, character conditions, and session events.
 
-Use a handout's **player-only export** to share its marked player-facing text. Its ordinary reference page remains part of the GM book and can contain surrounding notes or revealing navigation. A read-aloud block is permission to read that passage, not to share the entire page. Check the current scene's reveal timing before handing over evidence.
+A character described as loyal to a faction at the campaign's beginning may have defected by the time the Party meets them. An institution described as powerful may have lost its resources. **The world established through play takes precedence over its original starting state.**
 
-Act I's [component inventory](/docs/act-1/components/) distinguishes the needed components and their substitutes. A schematic map record or prop specification tells you what to prepare; it is not finished artwork or a physical object. Use the keyed layout and check the assembled kit before play.
+The application helps track those changes, while the book provides the material needed to interpret and portray them.
 
-:::design
-Front-matter pass, 2026-11-29. Navigation describes the existing book and player-only handout exports. Component specifications remain distinct from finished artwork and fabricated props. Canonical entities own their facts and mechanics; the app owns played state.
-:::
+## Preparing and Sharing Materials
+
+Encounter pages identify the maps, figures, cards, counters, handouts, and other components needed at the table.
+
+An inventory entry describes what must be prepared; it does not necessarily mean that finished artwork or a physical object already exists. Check the encounter's component list before running it, and use the listed substitutes where appropriate.
+
+Player handouts have dedicated **player-only exports**. Use these when sharing written evidence or illustrations. Ordinary GM reference pages may contain secrets, even when some passages are marked as player-facing.
+
+Above all, remember that the adventure is designed to respond to the Party's choices. Use its preparation to make those choices meaningful, not to constrain them to an expected outcome.

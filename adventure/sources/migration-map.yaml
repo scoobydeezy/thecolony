@@ -46,19 +46,19 @@ concepts:
 
   rule.keystones:
     status: in-progress
-    targets: [rule.keystones]
+    targets: [rule.recovering-identity]
     provenance:
       - { doc: Campaign Outline, heading: The Seven Components of Identity, role: states, reconciled: true }
       - { doc: Campaign Outline, heading: Faction Relationships as Act III Mechanics > Keystones Create Independence, role: states, reconciled: true }
-      - { doc: The Veiled, heading: Keystones, role: states, reconciled: false, note: five-tool taxonomy superseded by user ruling; detailed Engram and Proxy material now compiled in rule.corrupted-engrams }
+      - { doc: The Veiled, heading: Keystones, role: states, reconciled: false, note: five-tool taxonomy superseded by user ruling; detailed Engram and Proxy material now compiled in rule.engrams-frames-and-proxies }
     reconciliation:
       - "2026-11-18 user: Six Keystones; Dawn Charter supports Choice. Context has no Keystone. Evidence and local-recovery requirements remain."
 
   rule.identity-and-stabilization:
     status: in-progress
-    targets: [rule.identity-and-stabilization]
+    targets: [rule.recovering-identity]
     provenance:
-      - { doc: The Veiled, heading: Identity as Meaning, role: states, reconciled: true, note: definitions transferred; five-tool taxonomy superseded by user-confirmed six in rule.keystones }
+      - { doc: The Veiled, heading: Identity as Meaning, role: states, reconciled: true, note: definitions transferred; five-tool taxonomy superseded by user-confirmed six in rule.recovering-identity }
       - { doc: The Veiled, heading: Recovering Identity, role: states, reconciled: true }
       - { doc: The Veiled, heading: Recover and Restore, role: states, reconciled: true }
       - { doc: The Veiled, heading: Acceptance and Stabilization, role: states, reconciled: true }
@@ -128,7 +128,7 @@ concepts:
 
   rule.book.keeper-bound-handling:
     status: in-progress
-    targets: [rule.book.keeper-bound-handling]
+    targets: [source.book-of-names]
     provenance:
       - { doc: The Veiled, heading: The Book of Names — Keeper-Bound Handling, role: states, reconciled: true }
       - { doc: The Burden — Final Veiled Encounter, heading: The Book of Names — Keeper-Bound Handling, role: states, reconciled: true }

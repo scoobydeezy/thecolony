@@ -106,7 +106,7 @@ These principles govern all four phases.
 18. **The finale ends on Name.**
 19. **The final Aletheia resolution uses the same Named Boundary procedure as every other Keeper. Aletheia does not receive a mechanically privileged final ritual.**
 
-Use :ref[the Book’s Source profile]{#source.book-of-names}, :ref[Keeper-bound Handling]{#rule.book.keeper-bound-handling}, :ref[active Source and Backlash rules]{#rule.active-sources}, and :ref[Identity Restoration]{#rule.identity-and-stabilization}. A meaningful truth already earned does not require another roll.
+Use :ref[the Book’s Source profile]{#source.book-of-names}, :ref[Keeper-bound Handling]{#source.book-of-names section="Keeper-Bound Handling"}, :ref[active Source and Backlash rules]{#rule.sources section="Active Sources"}, and :ref[Identity Restoration]{#rule.recovering-identity section="Recover, Restore, Accept"}. A meaningful truth already earned does not require another roll.
 
 ## Contribution Strength
 

@@ -4,11 +4,12 @@
 //
 //   Blocks   :::read-aloud  :::player-facing  :::secret  :::gm-note  :::design  :::branch[Label]
 //   Leaf     ::clock[Label]{segments=12 note="..."}    ::embed{#entity.id}    ::part-contents (on a part page)
-//   Inline   :ref[Text]{#entity.id}   :stat{#source.id key=backlash}   :cite[Label]{doc=encounters anchor=...}
+//            ::embed{#entity.id section="Heading"} inlines one heading's section of the entry
+//   Inline   :ref[Text]{#entity.id}   :ref[Text]{#entity.id section="Heading"} links to that heading   :stat{#source.id key=backlash}   :cite[Label]{doc=encounters anchor=...}
 import { visit, SKIP } from 'unist-util-visit';
 import { BLOCKS, TEXT_DIRECTIVES, LEAF_DIRECTIVES, directiveId, parseMarkdownBody } from './markup.mjs';
 export { BLOCKS, TEXT_DIRECTIVES, LEAF_DIRECTIVES, directiveId, parseMarkdownBody };
-import { loadRegistry, entityUrl, ENTITY_TYPES, loadParts, partChapters } from './registry.mjs';
+import { loadRegistry, entityUrl, ENTITY_TYPES, loadParts, partChapters, sectionOf } from './registry.mjs';
 import { statText } from './veiled.mjs';
 import { statblockHast } from './statblock.mjs';
 import { h } from './hast.mjs';
@@ -131,15 +132,20 @@ export default function remarkColony({ target = 'gm' } = {}) {
           node.data = { hName: 'p', hProperties: { className: ['rp-ref-missing'] } };
           return;
         }
-        const body = parseMarkdownBody(entity.body || '');
+        const section = node.attributes?.section;
+        const part = section ? sectionOf(entity.body, section) : null;
+        if (section && !part) warn(`::embed section "${section}" is not a heading of ${id}`, node);
+        const body = parseMarkdownBody(part ? part.body : entity.body || '');
         visit(body, 'leafDirective', (n) => {
           if (n.name === 'embed') n.data = { ...(n.data ?? {}), rpEmbedDepth: depth + 1 };
         });
-        const url = entityUrl(entity);
+        const page = entityUrl(entity);
+        const url = page && part ? `${page}#${part.anchor}` : page;
         const kind = ENTITY_TYPES[entity.type].label;
+        const title = part ? `${entity.view.name} › ${section}` : entity.view.name;
         const head = labelPara([
           { type: 'text', value: `${kind}: ` },
-          url ? { type: 'link', url, children: [{ type: 'text', value: entity.view.name }] } : { type: 'text', value: entity.view.name },
+          url ? { type: 'link', url, children: [{ type: 'text', value: title }] } : { type: 'text', value: title },
           ...(entity.data.version ? [{ type: 'text', value: ` (v${entity.data.version})` }] : []),
         ]);
         node.children = [head, ...(entity.type === 'creature' ? [hastNode(statblockHast(entity.view))] : []), ...body.children];
@@ -188,12 +194,16 @@ export default function remarkColony({ target = 'gm' } = {}) {
         if (!node.children.length) node.children = [{ type: 'text', value: id ?? '?' }];
         return;
       }
-      const url = entityUrl(entity);
+      const section = node.attributes?.section;
+      const part = section ? sectionOf(entity.body, section) : null;
+      if (section && !part) warn(`:ref section "${section}" is not a heading of ${id}`, node);
+      const page = entityUrl(entity);
+      const url = page && part ? `${page}#${part.anchor}` : page;
       node.data = {
         hName: url ? 'a' : 'span',
         hProperties: { className: ['rp-ref', `rp-ref-${entity.type}`], 'data-ref': id, ...(url ? { href: url } : {}) },
       };
-      if (!node.children.length) node.children = [{ type: 'text', value: entity.view.name }];
+      if (!node.children.length) node.children = [{ type: 'text', value: section ?? entity.view.name }];
     });
   };
 }

@@ -86,6 +86,17 @@ If the Party visited **Containment** earlier, allow it to recognize some of the 
 
 During an earlier Containment tour, show a handful of these in passing without presenting each as a quest: the Waiting Woman on a bench, the soundproof Bellringer cell with warning lamps, two bickering guards, a normal sheep watched by a motionless Frame, the Embrace's harmless-looking folded arms, or the shifting Unfixed behind protective observation shutters. The Stitcher and Glassblower may be seen from safe galleries. A routed, unresolved Nightmare Nurse may occupy Cell 11 **only if that route actually occurred**. Keep the Mother's reproductive purpose, the fry's role as the Institute's circulation network, the central Scar's full hazard, and Cell 12's Dragon **hidden from visitors**. An earlier tour should seed recognition, not spoil the reveal.
 
+### Stored Engrams Under Totality
+Under Totality, separated Engrams may recognize related objects, people, Sources, places, and other stored memories across boundaries that previously kept them isolated. Corrupted (`-OCC`) Engrams are especially unstable, because their recorded Recognition may seek to recreate the false circumstances under which the original Incursion understood itself. Several stored records may:
+
+- compete to describe one life;
+- recognize the same object or person;
+- cause one apparent subject to split into several identities;
+- reveal that several specimens were fragments of one coherent life or household;
+- become Sources when new Recognition closes a circuit around their recorded experience.
+
+Use :ref[Engrams, Frames, and Proxies]{#rule.engrams-frames-and-proxies} for what each record can and cannot establish. **EGRESS can measure the Weight. That does not mean EGRESS knows the person.**
+
 ### The Twelve Containment Cases
 The following are **twelve cell designations**, not twelve mandatory fights. Every case has a genuine retained truth and a false conclusion made dangerous by missing Identity. The identifying names are GM-facing EGRESS nicknames, not necessarily historical names. Class, Source, trigger, reconstruction, and mechanics are in the mechanical reference entries linked on this page; the table below owns their recognizable presentation and encounter role.
 

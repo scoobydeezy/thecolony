@@ -13,6 +13,7 @@ const provenance = z
   .array(z.object({ doc: z.string(), heading: z.string(), note: z.string().optional() }))
   .default([]);
 
+
 const base = (prefix) =>
   z.object({
     id: idOf(prefix),
@@ -448,6 +449,9 @@ export const partMeta = z.object({
               entries: z.array(anyId).optional(),
               // Every entry of one type, by name, after any listed entries (the Veiled Sources).
               entriesOf: z.string().optional(),
+              // The part page (its file name, without .md) this chapter's sidebar group follows directly.
+              // Without it, the group comes after all of the part's own pages.
+              after: slug.optional(),
             })
             .strict(),
         )

@@ -2,6 +2,88 @@
 
 Provenance log for the adventure book work. See `ADVENTURE-BOOK-PLAN.md` for the plan and decisions. Nothing is committed.
 
+## 2026-11-30 — PF2e at the Table removed
+
+- Deleted `docs/running/pf2e-at-the-table.md` by the user's direction; its content is moving elsewhere. Removed its link from `docs/running/index.md` (Before the First Session). Earlier provenance entries that mention adding it are left as history.
+- The Colony Turn page's app heading was renamed to "Running the Turn in the Application". Updated the four links to the old `#running-the-colony-turn-in-the-app` anchor (`preparing-act-1`, `preparing-act-2`, `preparing-act-3`, `events/the-morning-after`). The House of Abiding's link to Preparing Act I's own heading of that name is unchanged.
+- Checks: validator clean; GM build 448 pages, 208,539 links, privacy scan 930 files.
+- Introduction sidebar reordered by the user's direction: Overview, How to Use This Book, Campaign at a Glance, The Reading and Its Branches, The Colony Turn, then the rest in their previous relative order (GM Truths, Faction Operations, Running Investigations, Character Progression, Promises and Threads). `sidebar.order` renumbered 0–9 with no gaps. Checks as above (the first build wrote an empty `dist/`; a rebuild was clean).
+
+### Preparing and Running Sessions; GM Truths removed
+
+- New `docs/running/preparing-and-running-sessions.md` (user-authored text, sidebar order 5, after The Colony Turn) replaces `faction-operations.md` and `running-the-game.md`, both deleted. `gm-truths.md` also deleted. Introduction renumbered 0–7.
+- Material without another home was moved, following a review of the old pages against their owning rules:
+  - `rules/act-three-fronts.md` (Before the Front): a threatening goal's Progressing Effect leaves the Asset Contested and doesn't lower the front; a change of owner updates the one Asset record without changing its condition, though it can end the defender's Maintain guard. These were stated only in the Jorren and Damaris/Marra worked examples. The Milltown example was already covered by Resolving a Front.
+  - `docs/act-3/preparing-act-3.md`: new **Before the Finale** section (finale readiness checks from Running Investigations).
+  - `npcs/silas-venn.md` (Narrative Role): `:::gm-note` with GM Truths' "not the villain / creates conditions" framing and Running Investigations' Ask Without Steering guidance.
+  - `npcs/vara-cairn.md` (Overview): `:::secret` stating that Marek, the previous Keeper eighteen months ago, was her father. Marek's own entry already held all of GM Truths' Vara/Marek note.
+- Links updated: `running/index.md` (Before the First Session; Between Sessions), `running/campaign-at-a-glance.md` (design note; Where to Go Next → History of the Colony), `setting/factions.md` (Act III → Act III Front Outcomes), `scripts/player-handout-safety.test.mjs` (example link).
+- Coverage: `scripts/coverage-inventory.mjs` rules and the confirmed rows in `sources/coverage.yaml` remapped. Foundational Truths and Foundational Narrative Truths go to `page:setting/history`; GM Design Guide, Design Principles and Session Preparation go to the new page; Faction Goals sections go to `rule.faction-goals` / `rule.act-three-fronts`. Regenerated. The historical source records (`parts-1-2-reconciliation.yaml`, `narrative-continuity-review.yaml`) are left as they were.
+- Backups of the three deleted pages are in the session scratchpad.
+- Checks: validator clean (422 entities, 281 markdown files); all 15 documentation tests pass; GM build 446 pages / 206,720 links, privacy scan 926 files clean; designer build 466 pages / 220,533 links.
+- At 19:29 the four deleted pages (GM Truths, PF2e at the Table, Faction Operations, Running Investigations) reappeared as older Nov 19/29 versions, mode 600, with no other files changed. This was probably iCloud Drive; no app or script writes them. Deleted again along with their stale `dist/` output and rebuilt clean. Copies of the restored versions are in the session scratchpad (`icloud-restored/`).
+
+### Promises and Threads removed
+
+- Deleted `docs/running/promises-and-threads.md` following the planning agent's review. The Introduction now ends with Character Progression and Rewards.
+- `docs/act-3/campaign-record.md`: new **Narrative Payoffs and Continuity** section after the Finale Entry Snapshot. It holds the "a promise exists only once its setup was experienced" principle, the eight-thread payoff table (split into established / payoff / if missed, keeping the original details), the Aletheia reunion-cue link, the pre-finale review, and the list of questions allowed to remain open.
+- `docs/running/preparing-and-running-sessions.md`: new **Preserve Narrative Promises** subsection under Carry the Results Forward (the planning agent's text plus one sentence condensed from the promise record's status column). Its closing link now points to the campaign record section.
+- Not moved, because the owners already hold it: Monument and Order's name (History of the Colony), Duskwood not the Veiled's origin (Duskwood encounter), the Observer not creating the crisis (Silas), incomplete maps (Bad Maps thread), the Cult's hospitality lessons and Maelyn's release (The Open Door), the fourth object's separate future (The Tangled Web, Counterfeit Weaver), the ordinary traditions (Everyday Life and Traditions, The Light Remains).
+- Links: `running/index.md` (Between Sessions), `running/colony-turn.md` (now → Preserve Narrative Promises). Coverage: Campaign-Wide Promises and Campaign Foreshadowing → `page:act-3/campaign-record` (added to the planned homes); regenerated.
+- Checks: validator clean (280 markdown files); 15/15 documentation tests pass; GM build 445 pages / 205,811 links, privacy scan 924 files clean; designer build 465 pages / 219,593 links.
+
+### The Colony: Everyday Life before Geography
+
+- Swapped `sidebar.order` so Everyday Life and Traditions (2) precedes Geography and Districts (3), by the user's direction; swapped the matching rows in `setting/index.md`'s Finding Your Way table. GM build 445 pages / 205,811 links, privacy scan clean. The first build wrote a partial `dist/` (1 page); a rebuild was clean.
+
+### Civic Institutions removed
+
+- Deleted `docs/setting/institutions.md` (its body was already emptied; its material was earlier consolidated into The Factions, as that page's design note records). Removed its row from `setting/index.md`'s Finding Your Way table and its planned-home label from `scripts/coverage-inventory.mjs`; coverage regenerated with no remaining references. Who's Who renumbered to order 5.
+- Checks: validator clean (279 markdown files); GM build 444 pages / 204,905 links, privacy scan 922 files clean. The first build wrote an empty `dist/` and the second reported 155 transient problems; the third, unchanged, was clean.
+
+### Factions under The Factions
+
+- Part chapters take a new optional `after: <page slug>` (`src/schemas.mjs`). `astro.config.mjs` places that chapter's sidebar group directly after the named page; chapters without it still follow all the part's pages. `scripts/validate.mjs` reports an `after` that isn't one of the part's own pages.
+- `setting/index.md`: the Factions chapter has `after: factions`, so the faction entries sit under The Colony › The Factions. Faction Goals stays after Who's Who.
+- Reference › Factions removed from the sidebar (`REFERENCE` in `astro.config.mjs`). The `/factions/` index page is still generated, since it hosts the editor's New button, but nothing in the sidebar links to it. BOOK-STRUCTURE.md §1 updated.
+- Checks: validator clean; GM build 444 pages / 204,464 links, privacy scan 922 files clean. Two builds failed on missing `dist/` files (iCloud); the third, unchanged, was clean.
+- Faction Goals chapter removed from `setting/index.md` (user: each faction entry already lists its goals). The goals are no longer placed in a part, so Reference › Faction Goals becomes a collapsed group of its index and all 54 entries, and the part page's contents no longer list them. BOOK-STRUCTURE.md §1 updated. GM build 444 pages / 204,407 links, privacy scan clean.
+
+## 2026-12-01 — "The Veiled: A Practical Primer" renamed "Veiled Encounters"
+
+- `docs/veiled/primer.md`: title and sidebar label are now "Veiled Encounters". The URL stays `/docs/veiled/primer/`.
+- References updated: link text in `running/campaign-at-a-glance.md`, `setting/index.md` and `veiled/index.md`; prose in `veiled/index.md` (design note) and `act-1/preparing-act-1.md` ("the Veiled primer"); the coverage label (`scripts/coverage-inventory.mjs`, regenerated); BOOK-STRUCTURE.md §1. The page's own design note ("the previous practical primer") is left as history.
+- Checks: validator clean; GM build 444 pages / 204,154 links, privacy scan 922 files clean.
+
+## 2026-12-01 — Veiled rules: sixteen entries become eight
+
+Planning-agent consolidation, applied conservatively: presentation regrouped, procedures and numbers unchanged.
+
+- **New entries** (`src/content/rules/`): `sources-and-active-sources` (from Sources and Resonance, Class, Active Sources); `dispersal-and-the-stabilization-window` (Dispersal, The Stabilization Window); `recovering-and-restoring-identity` (Identity and Stabilization, Identity Keystones); `containment-routing-and-suppression` (Containment, Controlled Routing, Tuned Suppression, with a comparison table); `transfer-rupture-and-scars` (Source Transfer, Source Destruction; "Source Destruction" retired as a title, the section is Rupture, and Scars has its own section); `engrams-frames-and-proxies` (formerly `corrupted-engrams`, reorganized around what an Engram preserves, Frames and Proxies, corrupted Engrams). Each new entry's `design` keeps the merged entries' notes and open questions.
+- **Rewritten in place:** `reconstruction-and-resonance` (v2, title drops "Paths"; about 35% shorter, both tables, Chorus/Composite, Corpora and migration, Coherence, Choice and Form rulings kept; the Cult's representations stated as truthful evidence about observers, not of a person); `anchoring-and-resolution` (v2; requirements, distributed Capacity, Stabilized but Unanchored and Resolution unchanged; the four Anchors-by-Resonance sections are one table; Moral Range and Inherited Responsibility is a `:::gm-note` with the "responsibility is not ancestral guilt" principle).
+- **Removed:** the fourteen merged rule files (backups in the session scratchpad, `veiled-rules-backup/`; the backups of `reconstruction-and-resonance` and `anchoring-and-resolution` there are the new versions).
+- **Old ids kept:** a rule or Source entry can now list `sections: [{ id, heading, name?, summary?, previousSlug? }]` (`src/schemas.mjs`). The registry indexes each as an entry of its own (in `byId`, not `entities`, like branch paths): `:ref` links to the heading's anchor (github-slugger, as Astro assigns it), `::embed` inlines just that heading's section, the Glossary lists it with its old summary, the editor's index has it, and `previousSlug` makes the old page URL redirect to the heading (`[slug].astro`). The validator reports a section whose heading is missing and counts section slugs in URL uniqueness. All sixteen old ids resolve; `rule.scars` is new.
+- **Book of Names:** Keeper-bound handling is now a section of `veiled-sources/book-of-names.md` (`rule.book.keeper-bound-handling` names it), including the Serevan `:::secret`; its provenance and design note moved with it. The entry now says it is the Book's Veiled Source profile and links `asset.book-of-names` as the app-tracked Asset; the two ids are distinct records on purpose. (Its old URL `/rules/book-keeper-bound-handling/` no longer exists: a section redirect stays within its entry's area.)
+- **Wording fix:** the retained/supplied Weight paragraph now says attention and ritual shape, concentrate or add Resonance to existing Weight and cannot invent it; Cult manifestations require genuine underlying Weight.
+- **Protected, now stated explicitly:** reconstruction is a new manifestation at full HP, with restored Identity persisting and previous HP not carrying over; Spill follows Recognition, not safety or Consent; Contained, Stabilized and Anchored are different outcomes and neither is automatically a failure; Keystone limits as a list (meaningful lead, never manufactures truth, no automatic Restoration, cannot replace local evidence).
+- **Moved:** Engrams "Under Totality" is now "Stored Engrams Under Totality" in `encounters/the-breach.md` (the EGRESS front).
+- **Sidebar:** `docs/veiled/index.md` replaces the Rules chapter with Understanding the Phenomenon, Restoring Truth and Managing Unresolved Weight; Using This Part describes the groups.
+- **Link text:** "Source Destruction" → "Rupture" (`bad-maps`, `evin-cloth-toy`, `primer`); "Reconstruction and Resonance Paths" → "Reconstruction and Resonance"; "Identity and Stabilization" → "Recovering and Restoring Identity"; the cloth toy's Scar links `rule.scars`; `corrupted-engram` links the new Engrams entry.
+- Tooling: `scripts/directory.test.mjs` expects section terms in the rule directory; JSON Schemas regenerated (`npm run schema`); coverage regenerated (homes follow the merged provenance; 0 unclassified). BOOK-STRUCTURE.md §1 Part III describes the three chapters and sections.
+- Checks: validator clean (414 entities); book tests pass (15); GM build 449 pages / 197,049 links, privacy scan 940 files clean; designer build 469 pages / 210,553 links. Redirects, anchors, Quick Reference and The Reading embeds checked in the output.
+
+## 2026-12-01 — Veiled rules: section aliases removed, references rewritten
+
+Supersedes the "Old ids kept" approach in the entry above (user: get rid of the aliases and rewrite the references).
+
+- **Removed:** `sections:` from the rule and Source schemas, the registry's alias entries and their URLs, the per-section redirects in `[slug].astro`, the validator's section-slug check, and the directory test's expectation of section terms. The Glossary now lists the eight entries only.
+- **Added:** `section="Heading"` on `:ref` and `::embed` (`remark-colony.mjs`, using `sectionOf` in `registry.mjs`): a link goes to that heading's anchor; an embed inlines only that heading's section, labelled "Page › Heading". The validator reports a `section` that is not a heading of the target entry.
+- **References rewritten** (content, `sources/coverage.yaml`, `sources/migration-map.yaml` targets, `scripts/coverage-inventory.mjs` RULES): every `:ref`/`::embed` to an old id now names the new entry plus its heading (for example `{#rule.dispersal-and-the-stabilization-window section="Dispersal"}`); Keeper-bound handling is `{#source.book-of-names section="Keeper-Bound Handling"}`; bare ids in `links:`/`appliesTo:` lists became the new entry ids, with duplicates the merge produced collapsed (`bad-maps`). No old id remains in `src/`, `scripts/`, coverage or the migration map's targets.
+- **Kept as names, not references:** the migration map's concept keys (`rule.keystones`, `rule.identity-and-stabilization`, `rule.book.keeper-bound-handling`) and the dated reconciliation records in `sources/*-reconciliation.yaml`; ADVENTURE-BOOK-PLAN.md and the BOOK-STRUCTURE.md status lines are history.
+- **Redirects:** each new page lists its predecessors' slugs in `previousSlugs`, so `/rules/dispersal/` etc. redirect to the merged page (its top, not the heading). `/rules/book-keeper-bound-handling/` no longer exists.
+- **Coverage:** the inventory script's thirteen "planned" Veiled rule placeholders are gone (those entries exist); coverage regenerated, 0 unclassified. Design notes on the merged entries describe the retirement instead of sections.
+- Checks: validator clean (414 entities); book tests pass (15); JSON Schemas regenerated; GM build 449 pages / 197,032 links, privacy scan 919 files clean; designer build 469 pages / 210,530 links. Spot-checked the redirect, Quick Reference and The Reading embeds, and Bad Maps' section links in the output.
+
 ## 2026-11-29 — Act I production pass and review fixes
 
 ### Tarn's voice and Maelyn's history
@@ -1357,3 +1439,35 @@ Checks: validator and server tests (96) pass. A copy of the content before these
 - Uldren and Vara had one block each, labelled `variant: The Reading` only because the blocks are level 10 and the NPC entries said 7 and 2. Ruling: the source's level 10 is right. `npcs/uldren-harthwright.md` and `npcs/vara-cairn.md` now say `level: 10` (headers read "Human Rogue 10", "Human Psychic 10"); the blocks lost `variant:` and `level:` and are renamed `creature.uldren-harthwright` / `creature.vara-cairn` (from `uldren-reading` / `vara-reading`, which redirect).
 - References updated: `encounters/the-reading.md`, `docs/act-3/the-burden-phase-4.md` (`::embed`), `sources/remaining-reconciliation.yaml`, `sources/coverage.yaml` (regenerated).
 - Checks: validator 366 entities; GM build 416 pages, 180,179 links, privacy scan 858 files; designer build 437 pages, 193,171 links; server tests 96 pass. The first designer build again wrote a partial output folder (broken source-doc links); a rebuild was clean.
+
+## 2026-12-01 — "Sources and Active Sources" renamed "Sources"
+
+- `rules/sources-and-active-sources.md` → `rules/sources.md`: name "Sources", id `rule.sources`, slug `sources`; `previousSlugs` gains `sources-and-active-sources`, so the old URL (and the three before it) redirect to `/rules/sources/`.
+- References updated: every `{#rule.sources-and-active-sources …}` in content (section attributes unchanged), the Veiled part's chapter entries, `bad-maps` links, `scripts/coverage-inventory.mjs` RULES, `sources/coverage.yaml` (regenerated); BOOK-STRUCTURE.md §1 Part III.
+- Checks: validator clean; GM build 450 pages / 197,034 links, privacy scan 920 files clean (the first attempt failed on a missing `.prerender` chunk, the usual iCloud problem; a rerun was clean).
+
+## 2026-12-01 — Three more Veiled rule renames
+
+- "Dispersal and the Stabilization Window" → **Dispersal and Stabilization** (`rule.dispersal-and-stabilization`, `rules/dispersal-and-stabilization.md`).
+- "Recovering and Restoring Identity" → **Recovering Identity** (`rule.recovering-identity`, `rules/recovering-identity.md`).
+- "Containment, Routing, and Suppression" → **Containment** (`rule.containment`, `rules/containment.md`). Its `previousSlugs` no longer lists `containment` (now its own slug) and gains `containment-routing-and-suppression`.
+- Each entry's `previousSlugs` gains its previous slug, so the just-retired URLs and the pre-merge ones redirect to the new page.
+- References rewritten in content (ids; `section=` attributes unchanged; `:ref` text that named a page now uses the new name), `scripts/coverage-inventory.mjs`, `sources/coverage.yaml` (regenerated), `sources/migration-map.yaml` targets, the Veiled part's chapter entries, and BOOK-STRUCTURE.md §1 Part III.
+- Checks: validator clean; GM build 452 pages / 197,038 links, privacy scan 922 files clean (two build attempts failed first, the usual iCloud problem; the third was clean). Redirects and the sidebar checked in the output.
+
+## 2026-12-01 — Veiled rules: planning-review corrections
+
+- **Rule decision, Window timing** (`rules/dispersal-and-stabilization.md`, new "When the Condition Breaks"): Pressure accumulates only while the Reconstruction Condition is true. When it turns false the Window ends at once (the breaking action adds none) and the Source is dormant and safely exposed; Identity work continues there without Pressure; a condition that becomes true again opens a fresh Window at Pressure 0. Closing no longer lists "condition false"; the Bad Maps example is reordered to show it. This resolves the design note's open question, recorded there as a ruling with the untested-clock note (about 10 non-exempt actions at Class I, about 5 at Class V; playtest Bad Maps and The Burden before tuning).
+- `rules/recovering-identity.md`: Stabilization is about what reality is reconstructing (usually a forgotten life; also a relationship, an event, or genuine Weight versus an observer-supplied Form); Fragments and Acceptance wording broadened to match; Restoration may also happen while the Source is dormant and safely exposed (links the new section).
+- `rules/anchoring-and-resolution.md`: opening and the Connection question no longer assume one Forgotten person.
+- `rules/sources.md`: creature, institutional and distributed Sources must have their Ward-bearing interfaces (what bears the Ward, whether attacks strike Ward or body, what counts as contact, movement) stated in their Source entry or encounter before play. Not yet done for Gressa as the cloth toy's post-Rupture Source (`veiled-sources/evin-cloth-toy.md`); needs a user ruling.
+- `rules/reconstruction-and-resonance.md`: the Echo Imperative is a common pattern ("often has… can"), not a requirement.
+- Reference check: no pre-merge rule id remains in content, scripts, coverage or migration-map targets; the app does not model rule ids; `:stat` values name Source ids and are unaffected.
+- Checks: validator clean; GM build 452 pages / 197,047 links, privacy scan 922 files clean.
+
+## 2026-12-01 — Living creatures share Mnemonic Backlash (user ruling)
+
+- `rules/sources.md`, Touching an Active Source, new step 4: when contact triggers Backlash from a Ward around a living creature (a living Source, or a creature the Ward encloses or binds), that creature also attempts the basic Will save against the Source DC and takes the same rolled damage on its own degree of success. Reflection stays with the contacting creature; if it critically succeeds, the living creature is the endpoint (one save, not two). The creature/institutional/distributed Sources paragraph now asks entries for Ward-bearing interfaces, contact and movement only, since attacks and Backlash follow the universal rules. Ruling recorded in the entry's design note, with the reading taken ("a percentage" = the basic-save degrees).
+- `veiled-sources/evin-cloth-toy.md`: new "Gressa's Ward" (her body bears the Ward once one exists; attacks strike the Ward first; touching her is contact and she shares the Backlash, so Backlash that kills her causes another Rupture; she moves as a creature). Closes the gap noted in the previous entry.
+- `encounters/the-tangled-web.md`, The Webbed Witnesses: a restrained person shares the Backlash from ordinary handling of the web. Slicing's concentrated Backlash and the web's calibration remain the encounter's open items.
+- Checks: validator clean; GM build 452 pages / 197,050 links, privacy scan 922 files clean (one build retry, iCloud).

@@ -2,69 +2,183 @@
 title: "The Colony Turn"
 description: "How factions act between sessions: goals, Momentum, the Character Phase, and what the app does for you."
 sidebar:
-  order: 7
+  order: 4
 readiness:
   status: compiled
 canon:
   concepts: [book.parts-one-two]
 ---
 
-The Colony Turn gives the next session a world that has moved since the Party last saw it. Faction ambitions and personal pressures continue without requiring the GM to choose which dramatic outcome ought to happen.
+The Colony does not wait for the Party.
 
-The complete procedure lives in :ref[The Colony Turn rule]{#rule.colony-turn}. :ref[Faction Goals and Champions]{#rule.faction-goals} defines eligibility, assignments, completion, and resolution tasks. Use those entries at the table; this page explains how to turn the results into preparation.
+While the Party investigates a mystery, other people are pursuing ambitions of their own. Factions gather resources, protect their interests, compete for influence, and attempt to shape the city's future. Their leaders make plans, their agents take action, and their relationships change as events unfold.
 
-## Begin With What Actually Happened
+The **Colony Turn** is the system that allows those activities to continue between sessions without requiring the GM to decide which faction ought to succeed.
 
-Record the previous session's direct consequences before running the Turn: injuries, deaths, agreements, defections, Asset transfers, and any goal outcomes established through play. Check who can still direct an operation. Reassign an unowned goal explicitly if someone has actually taken responsibility for it.
+It provides a changing world for the Party to encounter, shaped by the people who inhabit it rather than by the demands of a predetermined story.
 
-The app owns those live records. Starting values in the book describe the beginning of the campaign, not a second copy of the current Colony.
+## A Living Colony
 
-## Let the Turn Establish the World
+Every faction has goals it is actively pursuing, and those goals do not depend upon the Party discovering them.
 
-The Opening resolves accumulated Momentum signals. The Faction Phase resolves drawn operations against the same starting snapshot. The Character Phase then resolves personal crises and changes. Publish makes the result available for the next session.
+An Order officer may attempt to secure a dangerous artifact. The Shattered may work to expose a concealed record. EGRESS may prepare an experiment, while Dawn attempts to organize opposition to a policy it considers unjust.
 
-Inspect the results before creating scenes. A changed guard pattern may make an archive harder to reach; a damaged route may put a practical limit on a faction's plan. Those are circumstances the Party can respond to, not encounters it must complete in a prescribed order.
+Each operation has a champion: someone with a reason to pursue it, the authority or resources to act, and something at stake in its outcome.
 
-## Bring Consequences Into View
+The Colony Turn determines which eligible operations receive attention, whether they make progress, and how the circumstances surrounding them change.
 
-Translate a consequential result into something people can observe. If an operation produces public preparation, show the preparation. If it remains secret, show only the evidence its actual effects leave. Do not reveal hidden goals merely to explain a die roll.
+**Success does not mean a faction is right.** A successful operation may protect the Colony, threaten it, or accomplish something valuable while creating an entirely new problem.
 
-Choose the developments relevant to the places and people the Party is approaching. The rest remain true without demanding a scene. A useful Turn leaves a playable world, not a checklist of compulsory interruptions.
+The system does not choose the best story.
 
-## Leave Played Outcomes to Play
+It determines what the Colony's inhabitants have managed to accomplish.
 
-A Ready to Resolve task means an ambition has reached a point needing resolution. Defer outcomes that require the Party's intervention, a confrontation, or a consequential choice. Do not accept an assassination or a front's success as bookkeeping when its culmination is the encounter.
+## Between Sessions
 
-Once the session begins, people act and the world changes through play. Record those effects directly; no general faction draw ratifies a victory or supplies an unseen penalty. Use the encounter's authored deadline where one exists.
+Run **one Colony Turn before each actual session, beginning with Session 2**.
 
-## Running the Colony Turn in the App
+The Turn is a preparation procedure, not a unit of fictional time. It does not automatically advance the calendar, grant downtime, restore daily resources, or represent a fixed number of days. Time, recovery, and other ongoing effects follow the events of the campaign.
 
-Run **one Turn before each actual session from Session 2 onward**, after recording the previous session's consequences. Do not run a Turn after every encounter, and do not change the session number merely to generate another faction result. :ref[The Colony Turn rule]{#rule.colony-turn} owns the mechanics; the checklist below describes the app workflow.
+Before running a Turn, record the consequences of the previous session.
 
-1. Open **Sessions**. In the previous session, use **+ Add Event**, give the event a title and description, and **Save**. Add the supported effects for changes actually established in play. Use the session's **Edit → Summary** for the recap. Save these changes before drawing the next Turn.
-2. Use **+ New Session** to create the coming session with its actual number, title, Act and Week. Find that session's **Colony Turn** card beneath its events. Its Turn prepares that session, not the session below it in the newest-first list.
-3. Check champion vacancies and current campaign state. Then select **Start**. This draws a draft; nothing is saved until confirmation. The Opening is calculated automatically rather than presented as a separate button.
-4. On **Factions**, examine operations and their consequences. For a goal that reaches resolution, **Accept** means it will be accomplished when the Turn is confirmed. Use **Defer** when its outcome belongs in an encounter or a meaningful player decision. Do not resolve an assassination or a confrontation simply because the interface offers Accept.
-5. Use the forward arrow to review **Characters**, then **Review**. Inspect departures, crises, changed conditions and the resulting circumstances. These results tell you what to prepare; they do not dictate the Party's response.
-6. Select the checkmark labelled **Confirm the turn** to save the whole Turn. Verify the card displays its completed results. If history changed while the draft was open, follow the stale-draft message and **Reset** before reviewing again. Reset redraws the Turn; it is not an undo of a completed Turn or a way to shop for a preferred story.
-7. Translate relevant results into visible preparations, rumors with identifiable speakers, changed access, or a new request. Keep secret results behind the screen until their evidence is encountered.
+If the Party injured a champion, secured an Asset, negotiated an agreement, disrupted an operation, or helped someone change their allegiance, those events must be reflected in the Colony's current state.
 
-During play, resolve direct interventions as they happen. A deferred task appears with the session's resolution tasks; select **Accomplished**, **Failed**, or **Remains Progressing** only when the fiction supports that result. Accomplished can apply declared target effects, so check for effects already recorded in another event. Do not enter the same transfer twice.
+The Turn begins with the world as the Party left it.
 
-The app's live history owns faction state, goal progress and supported effects. Vara's Act I Trust, her confidence, and Agency Stance are encounter notes, not a substitute for Influence or a new NPC psychological statistic. Put them in the GM record or an event's description. Do not edit canonical starting values to record a played outcome.
+### What Happens During a Turn
+
+The Colony Turn has four stages:
+
+1. **Opening:** Resolve the Momentum accumulated through previous successes, setbacks, and other established events.
+2. **Faction Phase:** Determine which operations the factions attempt and whether those operations advance.
+3. **Character Phase:** Resolve the personal pressures, changes, and potential defections affecting faction members.
+4. **Publish:** Commit the results and establish the starting conditions for the next session.
+
+The application's simulation handles the mechanical procedure. The GM reviews its results and determines how they should be represented in the adventure.
+
+For the exact rules, see :ref[The Colony Turn]{#rule.colony-turn} and :ref[Faction Goals and Champions]{#rule.faction-goals}.
+
+## From Results to Story
+
+The most important part of the Colony Turn happens after the dice are rolled.
+
+A goal advancing does not mean the GM must interrupt the next session with an announcement. It means something has changed in the Colony.
+
+That change should have a tangible presence whenever the Party encounters its consequences.
+
+A faction preparing to seize an archive might increase its patrols. A damaged trade route might delay supplies. A leader losing the confidence of their followers might become unusually cautious, aggressive, or receptive to an unexpected alliance.
+
+These developments should emerge naturally through the places the Party visits and the people it encounters.
+
+**Show what has changed, not the simulation that changed it.**
+
+The Party does not need to know that a faction rolled successfully, accumulated Momentum, or advanced a goal. It needs to see the preparations, actions, and consequences those results produced.
+
+Secret operations remain secret until the Party discovers appropriate evidence. Public activities become visible through the normal life of the city.
+
+Not every development deserves its own scene. The Colony Turn may produce several changes, but the Party will only encounter some of them immediately.
+
+The others remain true.
+
+## When an Operation Needs the Party
+
+Some faction goals can be resolved entirely through the Colony Turn. Others reach a point where their conclusion requires a played encounter, a consequential decision, or direct GM adjudication.
+
+These goals become **Ready to Resolve**.
+
+For example, a faction may successfully prepare an attempt to seize a strategic Asset. That preparation can occur offscreen, but if the culmination requires a confrontation involving the Party, the operation should be brought into play.
+
+The application allows the GM to **Accept** or **Defer** such outcomes.
+
+- **Accept** when the prepared outcome can legitimately be established without further intervention.
+- **Defer** when its resolution belongs in an encounter or a meaningful player decision.
+
+A deferred goal remains unresolved until the fiction establishes its outcome.
+
+Do not let bookkeeping decide the result of a confrontation the Party is actually participating in. Equally, do not require the Party to witness every faction operation for it to matter.
+
+## Running the Turn in the Application
+
+The application manages the mechanics and preserves the results, allowing the GM to focus on what those results mean.
+
+### 1. Close the Previous Session
+
+Open **Sessions** and record the significant events of the previous session.
+
+Use **+ Add Event** to capture consequences that change the Colony's state, including relevant character conditions, Asset changes, agreements, and faction developments. Use the session's **Edit → Summary** to record the broader narrative.
+
+Save those changes before starting the next Colony Turn.
+
+### 2. Prepare the Next Session
+
+Use **+ New Session** to create the upcoming session with its number, Act, title, and Week.
+
+Locate that session's **Colony Turn** card.
+
+Check the current state of the factions and any goals that require a champion assignment. Reassign champions explicitly when someone has genuinely taken responsibility for an unfinished goal.
+
+### 3. Run and Review the Turn
+
+Select **Start** to generate the draft Colony Turn.
+
+The application calculates the Opening and presents the Faction Phase. Review the operations that advanced and any goals requiring resolution. Choose **Accept** or **Defer** according to whether their outcomes belong in offscreen activity or in play.
+
+Continue through **Characters** and **Review**, examining personal developments and the combined changes to the Colony.
+
+The Turn is still a draft at this stage.
+
+### 4. Confirm the Results
+
+Select **Confirm the turn** to commit the complete Turn.
+
+If the application reports that the draft is stale because the underlying campaign state changed, use **Reset** and review the new results before confirming.
+
+Resetting is not a means of rerolling an unfavorable outcome. The purpose of the system is to let the Colony act independently of the GM's preferred story.
+
+### 5. Prepare the Consequences
+
+Review the results and identify what the Party might reasonably encounter during the coming session.
+
+Consider changes in access, public activity, faction preparations, personal relationships, and emerging threats.
+
+Prepare only the developments likely to matter immediately. The remaining changes are already part of the Colony's current state and will become relevant when the Party encounters them.
+
+## During Play
+
+Once the session begins, the Party's actions and NPC responses determine what happens.
+
+Do not run general Colony Turn draws during an active session. When characters intervene in an operation, resolve that intervention through play and record its consequences directly.
+
+A goal that reaches its target through the Party's actions can be accomplished without another simulation roll. A faction can also lose something it gained earlier without erasing the fact that its original operation succeeded.
+
+Deferred resolution tasks should be marked **Accomplished**, **Failed**, or **Remains Progressing** according to what actually happens.
+
+Record each meaningful change once. An Asset transfer, injury, or new agreement should not be applied a second time simply because it appears in both a session Event and a deferred goal.
 
 ## The Narrative Handoff
 
-Alongside the app's live state, keep brief session notes on:
+The application can track who controls an Asset, which goals have advanced, and how the Colony's recorded state has changed.
 
-- **The Keeper:** Vara's intentions if alive, or the particular residues and recovered relationships if Forgotten.
-- **Faction access:** who trusts the Party, what agreements bind them, and which capabilities are usable on what terms.
-- **Identity:** lessons actually experienced and evidence already recovered.
-- **Open promises:** relationships or clues the campaign still owes a payoff.
-- **Weight:** the specific people, objects, places, and institutions currently carrying it.
+It cannot replace the GM's understanding of what those changes mean to the people involved.
 
-These notes explain how to play the recorded state. They do not duplicate goal progress or add hidden mechanical tracks. See [Promises and Threads](/docs/running/promises-and-threads/) for the continuity obligations.
+Alongside each session's mechanical record, preserve a few brief narrative observations:
 
-:::design
-From :cite[Faction Goals]{doc=faction-goals} and :cite[Campaign Outline]{doc=campaign-outline}, checked against the later decisions in BOARD-GAME-REVIEW.md and the app's ColonyTurnEngine. Rules and numerical settings remain in their owners; no app state was modified.
-:::
+- **The Keeper:** Vara's intentions and relationships, or the surviving traces of her life if she has been Forgotten.
+- **Faction relationships:** Who trusts the Party, which agreements remain in force, and what help each faction would genuinely offer or refuse.
+- **Discoveries:** Which parts of the Colony's history and Identity the Party actually understands.
+- **Unresolved promises:** The people, questions, and relationships that still deserve attention.
+- **Mnemonic Weight:** The meaningful people, objects, places, and institutions currently carrying it.
+
+These are notes about how to portray the world, not additional mechanical tracks or replacements for the application's recorded state.
+
+See [Preserve Narrative Promises](/docs/running/preparing-and-running-sessions/#preserve-narrative-promises) for keeping track of what play has made meaningful.
+
+## A World That Keeps Moving
+
+The Colony Turn should never feel like a collection of unrelated random events. Each development comes from someone pursuing something they believe matters, using whatever power and opportunities remain available to them.
+
+The Party can intervene in those ambitions, cooperate with them, redirect them, or leave them alone.
+
+But it cannot make the Colony stand still.
+
+**The factions do not wait for the party. The Colony's future is being shaped by everyone who lives there.**

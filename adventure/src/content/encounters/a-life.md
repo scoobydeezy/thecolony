@@ -70,7 +70,7 @@ Once the smaller Infant manifests, Vara may compare it to the two versions of he
 
 - :ref[Infant]{#creature.evin-infant}, :ref[Child]{#creature.evin-child}, :ref[Adult]{#creature.evin-adult}, and :ref[Keeper]{#creature.evin-keeper}.
 - :ref[Cloth Toy]{#source.evin-cloth-toy}, :ref[Hobby Horse]{#source.evin-hobby-horse}, :ref[Bow]{#source.evin-bow}, and :ref[Shaving Case]{#source.evin-shaving-case}.
-- :ref[Identity Restoration]{#rule.identity-and-stabilization} and :ref[Anchoring]{#rule.anchoring-and-resolution}.
+- :ref[Identity Restoration]{#rule.recovering-identity section="Recover, Restore, Accept"} and :ref[Anchoring]{#rule.anchoring-and-resolution}.
 
 ### Narrative Container
 The intact cloth toy reaches Celia Harthwright and the Hall of Remembrance. The Hall contains thousands of Fractured Objects whose provenance has been forgotten. No label says that any object belonged to Evin. Twelve otherwise ordinary, numbered display objects are already visible on a first Hall visit; their repeatable first-visit labels live in :ref[the display labels]{#handout.hall-display-labels}. Do **not** pre-expose the later Spider's three objects or interpret those displays as an encounter clue yet. The Ledger records relationships and circumstances around holdings without preserving the missing Name.

@@ -9,46 +9,66 @@ canon:
   concepts: [book.parts-one-two]
 ---
 
-The seven factions offer different answers to the burden. Each protects something the Colony needs, and each mistakes part of the problem for the whole. Play them as communities of people whose loyalties and methods can change.
+The Colony's seven factions are more than competing philosophies. They are communities of people who govern, trade, preserve records, offer shelter, carry out repairs, investigate dangers, and argue over how the city ought to live.
 
-## Answers in Conflict
+Each protects something valuable. Each has learned to see the Colony's problems through the work it knows how to do—and each has mistaken part of the answer for the whole.
 
-The :ref[Order]{#faction.order-of-theia} sees the cost of losing a working protection. The :ref[Witnesses]{#faction.witnesses} insist that its human cost remain visible. The :ref[Dawn Assembly]{#faction.dawn-assembly} asks what shared responsibility would require, while the :ref[Shattered]{#faction.shattered} distrust reforms that leave the sacrifice intact.
+**No faction exists simply to be defeated, and no faction speaks for all its members.** The histories, people, goals, and holdings of each are described in its own entry. This page is an introduction to how their competing perspectives appear in everyday life.
 
-The :ref[Cult]{#faction.cult-of-the-unknown} approaches what others fear with reverence. :ref[EGRESS]{#faction.egress-institute} approaches it as an observable mechanism. :ref[Aspis]{#faction.aspis} follows obligations and material consequences that neither moral certainty nor forgetting can erase.
+## Seven Ways of Seeing the Colony
 
-Use these differences to create specific disputes. The Order may favor restricting access to something the Institute wants to study. A Witness may preserve an object that an Aspis administrator needs to trace through an inheritance. Dawn and the Shattered may agree about an injustice and disagree about what a tolerable remedy costs. These are lenses for improvisation, not a permanent alliance chart.
+| Faction | What it protects | What its approach can overlook |
+|---|---|---|
+| :ref[Order of Theia]{#faction.order-of-theia} | The protections and procedures that have kept the Colony safe. | A working protection does not give an institution the right to decide another person's burden. |
+| :ref[Witnesses]{#faction.witnesses} | The objects, relationships, and evidence that survive forgotten lives. | Preservation alone cannot restore a whole person or decide where the Weight should rest. |
+| :ref[Dawn Assembly]{#faction.dawn-assembly} | The possibility of reform, public responsibility, and meaningful choice. | A society's willingness to change does not guarantee that its proposed solution can work. |
+| :ref[Shattered]{#faction.shattered} | Truths concealed by the institutions that claim to protect the city. | Revealing a wound without the means to care for it can make that wound worse. |
+| :ref[Cult of the Unknown]{#faction.cult-of-the-unknown} | Hospitality, acceptance, and connection with what others fear. | Feeling a connection does not make one's understanding of another person true. |
+| :ref[EGRESS Institute]{#faction.egress-institute} | Knowledge of the phenomena and practical ways to measure or contain them. | Understanding a mechanism does not settle questions of personhood or consent. |
+| :ref[Aspis Consortium]{#faction.aspis} | Contracts, property, trade, and obligations that persist through unexplained absences. | A complete accounting is not necessarily a fair or humane answer. |
 
-## What Each Community Sees
+These differences are sources of conflict, not fixed alliances. Dawn and the Shattered may agree that the Reading must change while disagreeing profoundly about how. The Order and EGRESS may both want to prevent an Incursion but dispute who should control the evidence. A Witness and an Aspis administrator may need the same object for entirely different reasons.
 
-The following comparison comes from the faction and social-class entries. Follow a name for its history, members, holdings, and fuller outlook.
+Start with what someone is trying to accomplish, not with a speech about their faction's beliefs. Let their methods and priorities reveal the philosophy behind them.
+
+## The Faction Directory
+
+Follow each faction's entry for its history, members, goals, and Assets.
 
 ::directory{type=faction}
 
-## Social Classes Are Not Additional Factions
+## Where the Colony Turns for Help
 
-The **Burdened**, **Civilians**, **Fractured**, and **Heirs** describe different relationships to the Colony's cost. They are separate from faction membership. A person's social position does not give them a fifth, eighth, or eleventh faction operation, and it does not dictate their politics.
+The factions' ideas have practical consequences because their institutions do real work. When the Party needs assistance, begin with the people and places that might actually provide it.
 
-The Burdened understand more of what the Colony carries. Civilians sustain ordinary life. The Fractured perceive breaks that the accepted account cannot explain. The Heirs inherit a compromise they did not choose. Read those positions through an individual's circumstances; do not make every member deliver the same speech.
+| The Party needs… | Where to begin |
+|---|---|
+| Public authority or protection | The :ref[Hall of the Keepers]{#asset.hall-of-the-keepers} and :ref[Order Watch Garrison]{#asset.order-watch-garrison}; :ref[Serevan Ilvar]{#npc.serevan-ilvar} and :ref[Kelda Varruk]{#npc.kelda-varruk} embody different parts of the Order's authority. |
+| A hearing, reform, or public works | The :ref[Assembly Hall]{#asset.assembly-hall}, :ref[Civic Improvement Fund]{#asset.civic-improvement-fund}, and :ref[Public Works Yard]{#asset.public-works-yard}; :ref[Julian Arrett]{#npc.julian-arrett} and :ref[Miriel Stoutfoot]{#npc.miriel-stoutfoot} can give public concerns a human recipient. |
+| Trade, contracts, or disputed obligations | The :ref[River Exchange]{#asset.river-exchange}, :ref[Docks]{#asset.docks}, :ref[Clearing House]{#location.clearing-house}, and :ref[Claims Registry]{#asset.claims-registry}; :ref[Perrik Tallow]{#npc.perrik-tallow} makes the records and their consequences legible. |
+| Care for a Called Keeper | The :ref[House of Abiding]{#location.house-of-abiding}, where :ref[Uldren Harthwright]{#npc.uldren-harthwright} tends to the living Keeper. |
+| Records and possessions of the Forgotten | The :ref[Hall of Remembrance]{#location.hall-of-remembrance}, :ref[Celia Harthwright]{#npc.celia-harthwright}, and the :ref[Ledger]{#asset.ledger}. |
+| Technical research or containment | The :ref[EGRESS Institute]{#location.egress-institute}. Its :ref[Engram Vault]{#asset.engram-vault} and :ref[Occlusion Containment]{#location.occlusion-containment} are specialized facilities, not unrestricted public services. |
+| Shelter, hospitality, or a different way of approaching the Unknown | :ref[Pilgrim's Rest]{#location.pilgrim-s-rest} and :ref[Maelyn]{#npc.maelyn}. |
 
-## From Philosophy to Action
+The Shattered do not offer an equivalent public civic service. Their influence is more readily encountered through the people they organize, the truths they expose, and the actions they take.
 
-Each method supplies part of a response to mnemonic Weight. These are applications of the factions’ existing outlooks, not exclusive permissions or new bonuses.
+The Order holds ultimate governing authority, but that does not make Dawn's established place in civic life an illusion. Likewise, the presence of Aspis, EGRESS, or the Cult does not make them interchangeable branches of city government. Their authority, access, and obligations differ.
 
-| Faction | Useful contribution | Where its answer stops |
-|---|---|---|
-| :ref[Order of Theia]{#faction.order-of-theia} | Isolate Sources, protect people, prepare containment and ritual access. | Successful containment does not confer authority to choose another person’s burden. |
-| :ref[Witnesses]{#faction.witnesses} | Preserve objects, provenance, relationships and evidence for a truthful destination. | Remembering does not by itself supply Capacity, Consent, or a destination. |
-| :ref[Dawn Assembly]{#faction.dawn-assembly} | Organize volunteers, recover Choice, establish Consent and collective responsibility. | Political legitimacy does not manufacture metaphysical Capacity. |
-| :ref[The Shattered]{#faction.shattered} | Expose hidden Sources, stolen histories and suppressed Recognition. | Recognition without Meaning and protection can create an Incursion. |
-| :ref[Cult of the Unknown]{#faction.cult-of-the-unknown} | Offer relational reception, communion and candidate Form. | Meaningful experience does not prove that a proposed Form is true. |
-| :ref[EGRESS]{#faction.egress-institute} | Measure Class and Capacity, protect, partition and route Weight, recover Memory. | Technical coherence cannot manufacture personhood or Consent. |
-| :ref[Aspis]{#faction.aspis} | Trace ownership, debts, dependents and obligations through material consequences. | A complete account is not necessarily justice or a legitimate Anchor. |
+## Access Is a Relationship, Not a Reward Token
 
-In a scene, begin with what a person protects and what they are currently doing to protect it. Show disagreements within factions as well as between them. A leader's sincere belief does not make every subordinate agree with their method.
+A request should have a human recipient and a concrete purpose: permission to inspect a record, help transporting a dangerous object, space for a meeting, or protection for someone at risk.
 
-Between sessions, use [The Colony Turn](/docs/running/colony-turn/) to establish offscreen movement. In Act III, [Faction Operations](/docs/running/faction-operations/) explains how surviving capabilities and relationships affect the finale. A hostile faction still acts to save the Colony according to its own understanding; hostility is not absence.
+Distinguish ordinary public services from restricted evidence, personal favors, and major faction commitments. Directions to an office need not create a political debt. Access to the Claims Registry may require permission. A strategic Asset may be usable without changing ownership, and a friendly official cannot promise resources they do not control.
+
+Let an institution explain a refusal through the responsibilities it actually has: competing obligations, limited authority, genuine danger, or disagreement with the Party's plan. When another approach is possible, give the players a way to discover it. Don't turn access into guessing the GM's preferred request.
+
+## People Beyond Their Factions
+
+The **Burdened**, **Civilians**, **Fractured**, and **Heirs** describe different relationships to the Colony's inherited cost, not four more factions. These social positions are useful as general starting points for a character's values.
+
+Within any faction, individuals may disagree with their leaders, change their minds, or place another obligation ahead of the institution's goals. The :ref[Colony Turn]{#rule.colony-turn} helps those ambitions continue between sessions; what the Party witnesses and changes during play becomes part of the city's actual history.
 
 :::design
-Synthesis from :cite[Campaign Vision]{doc=campaign-vision}, :cite[Foundational Truths]{doc=the-colony--foundational-truths}, :cite[GM Design Guide]{doc=gm-design-guide}, and existing faction owners. Conflicting legacy mottos are not silently replaced: the directory uses current entry facts. Suggested disputes are GM applications, not newly fixed relations.
+Consolidated from the former *The Factions* and *Civic Institutions* overview pages. Individual faction, NPC, location, and Asset entries remain the owners of their histories and facts. The examples describe possible points of contact, not guaranteed access, new institutional authority, or automatic faction commitments.
 :::

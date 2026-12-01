@@ -5,24 +5,21 @@
 #   home     entry ids, planned pages (page:...), planned entries, "designer", or "unclassified"
 #   basis    provenance (a book file cites the section) · name (named in the heading) · rule (the script's table) · none
 #   status   migrated · in-progress · not-started
-generated: "2026-11-19"
+generated: "2026-12-01"
 planned:
   page:running/how-to-use: Part I · How to Use This Book
   page:running/campaign-at-a-glance: Part I · The Campaign at a Glance
-  page:running/gm-truths: Part I · GM Truths
   page:running/reading-and-branches: Part I · The Reading and Its Branches
   page:veiled/seven-components: Part III · The Seven Components of Identity
-  page:veiled/primer: "Part III · The Veiled: A Practical Primer"
+  page:veiled/primer: Part III · Veiled Encounters
   page:running/colony-turn: Part I · The Colony Turn
-  page:running/faction-operations: Part I · Faction Operations and the Act III Fronts
-  page:running/running-the-game: Part I · Running Investigations, Relationships and Consequences
+  page:running/preparing-and-running-sessions: Part I · Preparing and Running Sessions
   page:running/progression-and-rewards: Part I · Character Progression and Rewards
-  page:running/promises-and-threads: Part I · Promises and Threads
+  page:act-3/campaign-record: Part VI · Act III Campaign Record
   page:setting/history: Part II · History of the Colony
   page:setting/geography: Part II · Geography and Districts
   page:setting/everyday-life: Part II · Everyday Life and Traditions
   page:setting/factions: Part II · The Factions
-  page:setting/institutions: Part II · Civic Institutions
   page:setting/whos-who: Part II · Who's Who
   page:act-1: Part IV · Act I overview
   page:act-2: Part V · Act II overview
@@ -36,19 +33,6 @@ planned:
   handout.ledger: "Part VII · Handouts: the Ledger (Hall of Remembrance records)"
   handout.material-concordance: "Part VII · Handouts: the Witnesses' Material Concordance"
   designer: Designer area (rationale, open decisions, tuning, production)
-  rule.sources-and-resonance: "Part VII · Rules Reference: sources and resonance (planned)"
-  rule.class: "Part VII · Rules Reference: class (planned)"
-  rule.active-sources: "Part VII · Rules Reference: active sources (planned)"
-  rule.dispersal: "Part VII · Rules Reference: dispersal (planned)"
-  rule.stabilization-window: "Part VII · Rules Reference: stabilization window (planned)"
-  rule.source-transfer: "Part VII · Rules Reference: source transfer (planned)"
-  rule.source-destruction: "Part VII · Rules Reference: source destruction (planned)"
-  rule.containment: "Part VII · Rules Reference: containment (planned)"
-  rule.keystones: "Part VII · Rules Reference: keystones (planned)"
-  rule.recover-and-restore: "Part VII · Rules Reference: recover and restore (planned)"
-  rule.acceptance-and-stabilization: "Part VII · Rules Reference: acceptance and stabilization (planned)"
-  rule.anchoring: "Part VII · Rules Reference: anchoring (planned)"
-  rule.corrupted-engrams: "Part VII · Rules Reference: corrupted engrams (planned)"
 summary:
   - doc: Campaign Outline
     sections: 50
@@ -127,7 +111,7 @@ documents:
       lines: 70
       subheadings: 6
       home:
-        - page:running/gm-truths
+        - page:setting/history
       basis: rule
       status: in-progress
       citedBy:
@@ -143,10 +127,10 @@ documents:
       basis: rule
       status: in-progress
       citedBy:
-        - rule.keystones
+        - rule.recovering-identity
       concepts:
         - book.parts-one-two
-        - rule.keystones
+        - rule.recovering-identity
       dependsOn:
         - encounter.the-burden
       confirmed: true
@@ -166,7 +150,7 @@ documents:
       lines: 117
       subheadings: 14
       home:
-        - page:running/promises-and-threads
+        - page:act-3/campaign-record
       basis: rule
       status: in-progress
       citedBy:
@@ -481,14 +465,14 @@ documents:
       lines: 48
       subheadings: 2
       home:
-        - page:running/faction-operations
+        - rule.act-three-fronts
       basis: rule
       status: in-progress
       citedBy:
         - rule.act-three-fronts
-        - rule.keystones
+        - rule.recovering-identity
       concepts:
-        - rule.keystones
+        - rule.recovering-identity
         - rule.act-three-fronts
       confirmed: true
       note: Reviewed against compiled chapters and prior reconciliations; designer-only criteria and remaining preparation are tracked in design-review.md and MIGRATION-REVIEW.md.
@@ -642,7 +626,7 @@ documents:
       lines: 40
       subheadings: 9
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       confirmed: true
@@ -719,7 +703,7 @@ documents:
       lines: 71
       subheadings: 7
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       confirmed: true
@@ -1080,14 +1064,13 @@ documents:
       subheadings: 0
       home:
         - encounter.containment
-        - rule.tuned-suppression
-        - rule.controlled-routing
+        - rule.containment
         - creature.evin-caretaker
         - creature.caretaker-bed
       basis: name
       status: in-progress
       citedBy:
-        - rule.tuned-suppression
+        - rule.containment
       confirmed: true
       note: Compiled or retained as design guidance; see remaining-reconciliation.yaml and MIGRATION-REVIEW.md. Range homes identify the owning chapter and supporting references.
     - heading: Containment — EGRESS Route > Gressa Peakwalker — Living Source 15
@@ -1096,8 +1079,7 @@ documents:
       subheadings: 2
       home:
         - encounter.containment
-        - rule.tuned-suppression
-        - rule.controlled-routing
+        - rule.containment
         - creature.evin-caretaker
         - creature.caretaker-bed
       basis: name
@@ -1114,8 +1096,7 @@ documents:
       subheadings: 9
       home:
         - encounter.containment
-        - rule.tuned-suppression
-        - rule.controlled-routing
+        - rule.containment
         - creature.evin-caretaker
         - creature.caretaker-bed
       basis: name
@@ -1130,8 +1111,7 @@ documents:
       subheadings: 5
       home:
         - encounter.containment
-        - rule.tuned-suppression
-        - rule.controlled-routing
+        - rule.containment
         - creature.evin-caretaker
         - creature.caretaker-bed
       basis: name
@@ -1146,14 +1126,13 @@ documents:
       subheadings: 0
       home:
         - encounter.containment
-        - rule.tuned-suppression
-        - rule.controlled-routing
+        - rule.containment
         - creature.evin-caretaker
         - creature.caretaker-bed
       basis: name
       status: in-progress
       citedBy:
-        - rule.controlled-routing
+        - rule.containment
       confirmed: true
       note: Compiled or retained as design guidance; see remaining-reconciliation.yaml and MIGRATION-REVIEW.md. Range homes identify the owning chapter and supporting references.
     - heading: Containment — EGRESS Route > EGRESS Pattern Containment Cell — Routed Source 15
@@ -1162,8 +1141,7 @@ documents:
       subheadings: 2
       home:
         - encounter.containment
-        - rule.tuned-suppression
-        - rule.controlled-routing
+        - rule.containment
         - creature.evin-caretaker
         - creature.caretaker-bed
       basis: name
@@ -1568,10 +1546,10 @@ documents:
       basis: name
       status: in-progress
       citedBy:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
         - inventory.book-of-names-prop
       concepts:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
         - encounter.the-reading
       confirmed: true
       note: Compiled or retained as design guidance; see remaining-reconciliation.yaml and MIGRATION-REVIEW.md. Range homes identify the owning chapter and supporting references.
@@ -2500,9 +2478,9 @@ documents:
       basis: name
       status: in-progress
       citedBy:
-        - rule.dispersal
-        - rule.sources-and-resonance
-        - rule.stabilization-window
+        - rule.dispersal-and-stabilization
+        - rule.sources
+        - rule.dispersal-and-stabilization
       concepts:
         - encounter.bad-maps
       confirmed: true
@@ -2547,10 +2525,10 @@ documents:
       status: in-progress
       citedBy:
         - location.ritual-chamber
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
         - inventory.book-of-names-prop
       concepts:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
         - encounter.the-reading
       confirmed: true
       note: Reviewed against compiled chapters and prior reconciliations; designer-only criteria and remaining preparation are tracked in design-review.md and MIGRATION-REVIEW.md.
@@ -2718,7 +2696,6 @@ documents:
       subheadings: 4
       home:
         - rule.faction-goals
-        - page:running/faction-operations
       basis: rule
       status: in-progress
       concepts:
@@ -2760,7 +2737,6 @@ documents:
       subheadings: 6
       home:
         - rule.act-three-fronts
-        - page:running/faction-operations
         - event.totality
       basis: rule
       status: in-progress
@@ -2773,7 +2749,7 @@ documents:
       lines: 33
       subheadings: 3
       home:
-        - page:running/faction-operations
+        - rule.act-three-fronts
       basis: rule
       status: in-progress
       confirmed: true
@@ -2804,7 +2780,7 @@ documents:
       lines: 8
       subheadings: 0
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2816,7 +2792,7 @@ documents:
       lines: 42
       subheadings: 7
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2828,7 +2804,7 @@ documents:
       lines: 51
       subheadings: 2
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2840,7 +2816,7 @@ documents:
       lines: 45
       subheadings: 4
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2852,7 +2828,7 @@ documents:
       lines: 41
       subheadings: 4
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2864,7 +2840,7 @@ documents:
       lines: 44
       subheadings: 6
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2876,7 +2852,7 @@ documents:
       lines: 32
       subheadings: 4
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2920,7 +2896,7 @@ documents:
       lines: 46
       subheadings: 3
       home:
-        - page:running/running-the-game
+        - page:running/preparing-and-running-sessions
       basis: rule
       status: in-progress
       concepts:
@@ -2977,9 +2953,9 @@ documents:
       basis: rule
       status: in-progress
       citedBy:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
       concepts:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
       dependsOn:
         - page:veiled/seven-components
       confirmed: true
@@ -3001,7 +2977,6 @@ documents:
         - source.book-of-names
         - hazard.monument-ray-emitter
       concepts:
-        - rule.book.keeper-bound-handling
         - source.book-of-names
       dependsOn:
         - page:veiled/seven-components
@@ -3019,7 +2994,7 @@ documents:
       citedBy:
         - creature.borrowed-first-keeper
       concepts:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
       dependsOn:
         - page:veiled/seven-components
       confirmed: true
@@ -3074,7 +3049,7 @@ documents:
       citedBy:
         - creature.serevan-ilvar
       concepts:
-        - rule.book.keeper-bound-handling
+        - source.book-of-names
       dependsOn:
         - page:veiled/seven-components
       confirmed: true
@@ -3212,7 +3187,7 @@ documents:
       lines: 13
       subheadings: 0
       home:
-        - page:running/gm-truths
+        - page:setting/history
       basis: rule
       status: in-progress
       confirmed: true
@@ -3222,7 +3197,7 @@ documents:
       lines: 18
       subheadings: 0
       home:
-        - page:running/gm-truths
+        - page:setting/history
       basis: rule
       status: in-progress
       confirmed: true
@@ -3232,7 +3207,6 @@ documents:
       lines: 52
       subheadings: 0
       home:
-        - page:running/gm-truths
         - page:setting/history
       basis: rule
       status: in-progress
@@ -3243,7 +3217,7 @@ documents:
       lines: 48
       subheadings: 0
       home:
-        - page:running/gm-truths
+        - page:setting/history
       basis: rule
       status: in-progress
       confirmed: true
@@ -3253,7 +3227,7 @@ documents:
       lines: 18
       subheadings: 0
       home:
-        - page:running/gm-truths
+        - page:setting/history
       basis: rule
       status: in-progress
       confirmed: true
@@ -3592,7 +3566,7 @@ documents:
       lines: 122
       subheadings: 6
       home:
-        - rule.sources-and-resonance
+        - rule.sources
       basis: provenance
       status: in-progress
     - heading: The Reading Is the Same Process
@@ -3615,7 +3589,7 @@ documents:
       status: in-progress
       citedBy:
         - rule.containment
-        - rule.dispersal
+        - rule.dispersal-and-stabilization
     - heading: The Forgotten and the Veiled
       line: 197
       lines: 73
@@ -3629,21 +3603,21 @@ documents:
       lines: 136
       subheadings: 6
       home:
-        - rule.sources-and-resonance
+        - rule.sources
       basis: rule
       status: in-progress
       citedBy:
-        - rule.source-transfer
+        - rule.transfer-rupture-and-scars
     - heading: Class
       line: 406
       lines: 100
       subheadings: 5
       home:
-        - rule.class
+        - rule.sources
       basis: rule
       status: in-progress
       citedBy:
-        - rule.source-transfer
+        - rule.transfer-rupture-and-scars
         - source.book-of-names
       concepts:
         - source.book-of-names
@@ -3663,7 +3637,7 @@ documents:
       subheadings: 0
       intro: true
       home:
-        - rule.active-sources
+        - rule.sources
       basis: rule
       status: in-progress
     - heading: Active Sources > Mnemonic Weight
@@ -3671,7 +3645,7 @@ documents:
       lines: 25
       subheadings: 0
       home:
-        - rule.active-sources
+        - rule.sources
       basis: provenance
       status: in-progress
     - heading: Active Sources > Mnemonic Ward
@@ -3679,7 +3653,7 @@ documents:
       lines: 49
       subheadings: 1
       home:
-        - rule.active-sources
+        - rule.sources
       basis: provenance
       status: in-progress
     - heading: Active Sources > Mnemonic Backlash
@@ -3687,8 +3661,8 @@ documents:
       lines: 102
       subheadings: 5
       home:
-        - rule.active-sources
-        - rule.book.keeper-bound-handling
+        - rule.sources
+        - source.book-of-names
       basis: provenance
       status: in-progress
       concepts:
@@ -3698,7 +3672,7 @@ documents:
       lines: 15
       subheadings: 0
       home:
-        - rule.active-sources
+        - rule.sources
       basis: provenance
       status: in-progress
     - heading: Dispersal
@@ -3706,7 +3680,7 @@ documents:
       lines: 27
       subheadings: 0
       home:
-        - rule.dispersal
+        - rule.dispersal-and-stabilization
       basis: rule
       status: in-progress
     - heading: The Stabilization Window
@@ -3714,7 +3688,7 @@ documents:
       lines: 108
       subheadings: 10
       home:
-        - rule.stabilization-window
+        - rule.dispersal-and-stabilization
       basis: rule
       status: in-progress
     - heading: Source Transfer
@@ -3722,7 +3696,7 @@ documents:
       lines: 55
       subheadings: 2
       home:
-        - rule.source-transfer
+        - rule.transfer-rupture-and-scars
       basis: rule
       status: in-progress
     - heading: Source Destruction and Mnemonic Spill
@@ -3731,7 +3705,7 @@ documents:
       subheadings: 0
       intro: true
       home:
-        - rule.source-destruction
+        - rule.transfer-rupture-and-scars
       basis: rule
       status: in-progress
     - heading: Source Destruction and Mnemonic Spill > Mnemonic Rupture
@@ -3739,8 +3713,7 @@ documents:
       lines: 71
       subheadings: 3
       home:
-        - rule.source-destruction
-        - rule.source-transfer
+        - rule.transfer-rupture-and-scars
       basis: provenance
       status: in-progress
     - heading: Source Destruction and Mnemonic Spill > Scars
@@ -3749,7 +3722,7 @@ documents:
       subheadings: 7
       home:
         - rule.containment
-        - rule.source-destruction
+        - rule.transfer-rupture-and-scars
       basis: provenance
       status: in-progress
     - heading: Source Destruction and Mnemonic Spill > Why Source Destruction Should Feel Bad
@@ -3757,7 +3730,7 @@ documents:
       lines: 19
       subheadings: 0
       home:
-        - rule.source-destruction
+        - rule.transfer-rupture-and-scars
       basis: provenance
       status: in-progress
     - heading: Containment
@@ -3769,14 +3742,13 @@ documents:
       basis: rule
       status: in-progress
       citedBy:
-        - rule.class
-        - rule.controlled-routing
+        - rule.sources
     - heading: Identity as Meaning
       line: 1230
       lines: 24
       subheadings: 0
       home:
-        - rule.identity-and-stabilization
+        - rule.recovering-identity
       basis: rule
       status: in-progress
       concepts:
@@ -3839,7 +3811,7 @@ documents:
       lines: 109
       subheadings: 5
       home:
-        - rule.identity-and-stabilization
+        - rule.recovering-identity
       basis: rule
       status: in-progress
       concepts:
@@ -3849,12 +3821,12 @@ documents:
       lines: 69
       subheadings: 7
       home:
-        - rule.keystones
+        - rule.recovering-identity
       basis: rule
       status: in-progress
       citedBy:
         - thread.the-face-of-the-unknown
-        - rule.corrupted-engrams
+        - rule.engrams-frames-and-proxies
       concepts:
         - rule.keystones
     - heading: Recover and Restore
@@ -3862,7 +3834,7 @@ documents:
       lines: 56
       subheadings: 1
       home:
-        - rule.identity-and-stabilization
+        - rule.recovering-identity
       basis: rule
       status: in-progress
       concepts:
@@ -3872,7 +3844,7 @@ documents:
       lines: 79
       subheadings: 4
       home:
-        - rule.identity-and-stabilization
+        - rule.recovering-identity
       basis: rule
       status: in-progress
       concepts:
@@ -3961,7 +3933,7 @@ documents:
       lines: 26
       subheadings: 0
       home:
-        - rule.identity-and-stabilization
+        - rule.recovering-identity
       basis: rule
       status: in-progress
       concepts:
@@ -4001,7 +3973,7 @@ documents:
       lines: 131
       subheadings: 7
       home:
-        - rule.corrupted-engrams
+        - rule.engrams-frames-and-proxies
       basis: rule
       status: in-progress
     - heading: The Final Veiled
@@ -4030,7 +4002,7 @@ documents:
       lines: 23
       subheadings: 0
       home:
-        - page:running/promises-and-threads
+        - page:act-3/campaign-record
       basis: rule
       status: in-progress
       dependsOn:
@@ -4046,7 +4018,7 @@ documents:
       basis: rule
       status: in-progress
       citedBy:
-        - rule.sources-and-resonance
+        - rule.sources
     - heading: Minimal Worked Example — Bad Maps
       line: 2763
       lines: 141
@@ -4056,11 +4028,10 @@ documents:
       basis: rule
       status: in-progress
       citedBy:
-        - rule.active-sources
         - rule.containment
-        - rule.dispersal
-        - rule.source-destruction
-        - rule.stabilization-window
+        - rule.dispersal-and-stabilization
+        - rule.sources
+        - rule.transfer-rupture-and-scars
         - source.evin-cloth-toy
       concepts:
         - encounter.bad-maps
@@ -4094,7 +4065,7 @@ documents:
       status: in-progress
       citedBy:
         - rule.containment
-        - rule.source-destruction
+        - rule.transfer-rupture-and-scars
     - heading: Final Design Test
       line: 3114
       lines: 55

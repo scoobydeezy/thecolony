@@ -6,13 +6,14 @@ import remarkColony from './src/lib/remark-colony.mjs';
 import { BOOK_TARGET, isDesigner, BASE } from './src/lib/target.mjs';
 import { loadRegistry, loadParts, partChapters, unplacedItems, entityUrl, ENTITY_TYPES } from './src/lib/registry.mjs';
 
-// Reference (BOOK-STRUCTURE.md §1, Part VI): generated from the entries, in the approved order. Each index
+// Reference (BOOK-STRUCTURE.md §1, Part VI): generated from the entries, in the approved order. Factions are
+// listed under The Colony › The Factions instead (user, 2026-11-30); their index page is still generated. Each index
 // is a collapsed group (its index page, then its entries in the index page's order) so the page you are on
 // is selectable under its parent; Starlight opens the group that holds the current page. An index with no
 // entries stays a plain link.
 const REFERENCE = [
   ['Bestiary', 'creature'], ['Veiled Sources', 'source'], ['Hazards', 'hazard'], ['Items and Treasure', 'item'],
-  ['NPCs', 'npc'], ['Factions', 'faction'], ['Faction Goals', 'goal'], ['Assets', 'asset'], ['Locations', 'location'],
+  ['NPCs', 'npc'], ['Faction Goals', 'goal'], ['Assets', 'asset'], ['Locations', 'location'],
   ['World Conditions', 'condition'], ['Narrative Threads', 'thread'], ['Branches', 'branch'], ['Rules Reference', 'rule'],
   ['Maps', 'map'], ['Handouts and Props', 'handout'],
 ];
@@ -48,8 +49,14 @@ const parts = loadParts().map((c) => ({
     ? [{ autogenerate: { directory: c.dir } }]
     : [
         { label: c.pageLabel, link: `/${c.dir}/` },   // sidebar.label, else the page title (also its name in Previous / Next)
-        ...c.pages.map((p) => ({ label: p.label, link: `/${c.dir}/${p.slug}/` })),   // the part's own pages, in sidebar.order
-        ...partChapters(reg, c).map((s) => ({
+        // The part's own pages, in sidebar.order; a chapter with `after` follows its page, the rest come last.
+        ...c.pages.flatMap((p) => [{ label: p.label, link: `/${c.dir}/${p.slug}/` }, ...chapterGroups(c).filter((g) => g.after === p.slug)]),
+        ...chapterGroups(c).filter((g) => !c.pages.some((p) => p.slug === g.after)),
+      ].map(({ after, ...item }) => item),
+}));
+function chapterGroups(c) {
+  return partChapters(reg, c).map((s) => ({
+          after: s.after,
           label: s.label ?? `${s.title}${ARRANGEMENT_HINT[s.arrangement] ?? ''}`,   // chapter label, else title + hint
           items: s.items.map((e) => {
             const link = stripBase(entityUrl(e) ?? '');
@@ -59,9 +66,8 @@ const parts = loadParts().map((c) => ({
               ? { label, items: [{ label: e.data.sidebar?.overviewLabel ?? 'Overview', link }, ...e.pages.map((p) => ({ label: p.label, link: `/${c.dir}/${p.slug}/` }))] }
               : { label, link };
           }),
-        })),
-      ],
-}));
+        }));
+}
 
 
 const designer = [

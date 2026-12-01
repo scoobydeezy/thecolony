@@ -23,13 +23,13 @@ provenance:
 | Stability Threshold | :stat{#source.veiled-house key=stability-threshold} |
 | Rupture radius | :stat{#source.veiled-house key=rupture-radius} |
 
-Use :ref[Active Sources]{#rule.active-sources}, :ref[Dispersal]{#rule.dispersal}, and :ref[The Stabilization Window]{#rule.stabilization-window}.
+Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel:** the whole house. **Resonance:** Pattern. **Reconstruction:** a Wound resolved through Context, manifesting :ref[the House Keeper]{#creature.house-keeper}. The table above gives the opening Class V state.
 
 ## Variable Class
 
-After a failed Set the Hearth submission, reclassify this **same Source** to the number of wrong scored relationships (1–5). Source Level remains 9. The values below follow from Class and Source Level under :ref[Class]{#rule.class}; the Keeper’s creature statistics do not change.
+After a failed Set the Hearth submission, reclassify this **same Source** to the number of wrong scored relationships (1–5). Source Level remains 9. The values below follow from Class and Source Level under :ref[Class]{#rule.sources section="Class"}; the Keeper’s creature statistics do not change.
 
 | Wrong scored Context relationships | Source Class | Source DC | Ward HP | Backlash | Stability Threshold | Rupture radius |
 |---:|---:|---:|---:|---:|---:|---:|

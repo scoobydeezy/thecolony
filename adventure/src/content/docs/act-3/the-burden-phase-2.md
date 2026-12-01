@@ -109,7 +109,7 @@ The Party can decide how much recovery is worth how quickly reality rebuilds.
 
 ## Keeper-Bound Book During the Window
 
-The ordinary Ward is absent, but :ref[Keeper-bound Handling]{#rule.book.keeper-bound-handling} still applies. Looking or reading an exposed page is permitted; unauthorized handling fails and triggers the Book’s derived Backlash.
+The ordinary Ward is absent, but :ref[Keeper-bound Handling]{#source.book-of-names section="Keeper-Bound Handling"} still applies. Looking or reading an exposed page is permitted; unauthorized handling fails and triggers the Book’s derived Backlash.
 
 ## Phase II Reconstruction
 
@@ -146,7 +146,7 @@ The closed Book remains visibly suspended in the black central void.
 
 ## Source and Opposition
 
-The Source is :ref[the Book of Names]{#source.book-of-names}; its :ref[handling restriction]{#rule.book.keeper-bound-handling} persists even without an ordinary Ward.
+The Source is :ref[the Book of Names]{#source.book-of-names}; its :ref[handling restriction]{#source.book-of-names section="Keeper-Bound Handling"} persists even without an ordinary Ward.
 
 ::embed{#creature.borrowed-first-keeper}
 

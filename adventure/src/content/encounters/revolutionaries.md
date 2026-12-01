@@ -602,7 +602,7 @@ If Choice is not Restored before the Window ends, the full six-rescuer Incursion
 
 ## Rewards
 
-The historical choice reframes the :ref[Dawn Charter]{#asset.dawn-charter} as the sixth :ref[Identity Keystone]{#rule.keystones}, supporting Choice. A Keystone is earned through the outcome and access established in play; it does not replace the target’s actual agency.
+The historical choice reframes the :ref[Dawn Charter]{#asset.dawn-charter} as the sixth :ref[Identity Keystone]{#rule.recovering-identity section="Keystones and Other Evidence Tools"}, supporting Choice. A Keystone is earned through the outcome and access established in play; it does not replace the target’s actual agency.
 
 ## If the Party Does Not Intervene
 

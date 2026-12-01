@@ -26,7 +26,7 @@ test('raw HTML is refused', () => {
   refuses(':::player-facing\nA <span hidden>key</span>\n:::\n', /raw HTML/);
 });
 test('links and images are refused', () => {
-  refuses(':::player-facing\nSee [x](/docs/running/gm-truths/).\n:::\n', /a link/);
+  refuses(':::player-facing\nSee [x](/docs/running/colony-turn/).\n:::\n', /a link/);
   refuses(':::player-facing\n![map](/docs/maps/secret.png)\n:::\n', /an image/);
 });
 test('nested directives are refused', () => refuses(':::player-facing\n:::gm-note\nx\n:::\n:::\n', /Nested directives/));

@@ -23,7 +23,7 @@ provenance:
 | Stability Threshold | :stat{#source.spider-focus key=stability-threshold} |
 | Rupture radius | :stat{#source.spider-focus key=rupture-radius} |
 
-Use :ref[Active Sources]{#rule.active-sources}, :ref[Dispersal]{#rule.dispersal}, and :ref[The Stabilization Window]{#rule.stabilization-window}.
+Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 - **Original active reference Source:** a worn eight-stranded Nana Anadi devotional Focus, held by the Spider until each apparent Window; physically placed on the test plinth between performances.
 - **Correct co-resonant heirlooms:** **02 teacup + 03 thimble + 04 key**, belonging to a single forgotten Cult craftsperson at an east-annex personal needlework station. They reached the Hall through distinct channels and times.

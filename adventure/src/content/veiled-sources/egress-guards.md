@@ -23,7 +23,7 @@ provenance:
 | Stability Threshold | :stat{#source.egress-guards key=stability-threshold} |
 | Rupture radius | :stat{#source.egress-guards key=rupture-radius} |
 
-Use :ref[Active Sources]{#rule.active-sources}, :ref[Dispersal]{#rule.dispersal}, and :ref[The Stabilization Window]{#rule.stabilization-window}.
+Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel, Resonance and Reconstruction Condition:** Linked watch ledger and paired badges, one distributed Source; Chorus / Pattern. Their unresolved shared watch continues.
 

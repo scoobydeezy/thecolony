@@ -37,7 +37,7 @@ Use ordinary life to connect the emergencies: a route the Party knows, work inte
 
 ## Recording Fronts in the App
 
-Use the existing [Sessions workflow](/docs/running/colony-turn/#running-the-colony-turn-in-the-app); there is no additional front dashboard assumed here.
+Use the existing [Sessions workflow](/docs/running/colony-turn/#running-the-turn-in-the-application); there is no additional front dashboard assumed here.
 
 1. Before an actual session, record the previous session's direct changes, then review the Colony Turn. Defer a front goal whose resolution belongs in play; a staged response is not an accomplished rescue.
 2. When a front resolves, determine its one outcome from actual play and the prior-damage cap. Record its deadline, result, stance, people and consequences in a session Event or summary.
@@ -46,6 +46,12 @@ Use the existing [Sessions workflow](/docs/running/colony-turn/#running-the-colo
 5. At finale entry, lock the contributions actually established. Pending fronts provide no tactical aid. Later world changes are recorded normally but do not rewrite a phase already played.
 
 No general faction draws occur during live scenes. A pause in real-world play does not itself advance fictional time or recover resources.
+
+## Before the Finale
+
+Check that optional routes have not become mandatory keys, major promises have earned payoff routes, and surviving factions have shown both their value and their limits. The Party must have enough evidence and freedom to construct its own answer.
+
+Hope lies in people accepting responsibility and remaining willing to revise what they build. The campaign does not need to prove that their final institution will remain wise forever.
 
 ## Pack the Finale Before It Begins
 

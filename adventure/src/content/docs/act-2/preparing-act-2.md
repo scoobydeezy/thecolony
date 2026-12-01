@@ -15,7 +15,7 @@ Confirm the Reading outcome, Vara's choice, surviving people, Source custody, fa
 
 Choose one ordinary callback from Act I and show how it continues: a corrected map, an owed delivery, a meal, a repaired object, a person taking over another's task. The Colony still works. Its political crisis becomes more intelligible when the Party can see what people are trying to keep working.
 
-Run the [Colony Turn app checklist](/docs/running/colony-turn/#running-the-colony-turn-in-the-app) before the actual session, after recording direct outcomes. Use the resulting state to select visible developments. Do not add another Turn for reaching the Manor, completing a route, or taking an in-fiction night's rest.
+Run the [Colony Turn app checklist](/docs/running/colony-turn/#running-the-turn-in-the-application) before the actual session, after recording direct outcomes. Use the resulting state to select visible developments. Do not add another Turn for reaching the Manor, completing a route, or taking an in-fiction night's rest.
 
 ## Prepare the Situation Card
 

@@ -2,74 +2,87 @@
 title: "Character Progression and Rewards"
 description: "The expected party level, rewards, treasure, and Keystones as rewards."
 sidebar:
-  order: 10
+  order: 6
 readiness:
   status: compiled
 canon:
   concepts: [book.parts-one-two]
 ---
+*The Colony* is designed for an established party of six experienced Pathfinder Second Edition characters at **level 13, possibly 14**.
 
-The Party grows in practical capability as it learns the Colony, earns access, and gains methods for recovering Identity. Keep that campaign growth distinct from character level and treasure.
+The adventure does not require character advancement to tell its story. Over its approximately twelve planned sessions—and however many sessions the group actually spends exploring the Colony—the Party may remain at its starting level. It grows in other ways: through discoveries, relationships, equipment, institutional access, and the ability to recover and restore Identity.
 
-## Encounter Baseline
+## Character Level and Advancement
 
-Darkwing is expected to be **level 12 or 13, possibly higher**, with six characters. The encounter material (The Reading, the Engram Vault, The Burden and others) is drafted around six level-12 characters. Use the actual Party's level, size, and resources when preparing an encounter. A creature's level or a Source's level does not establish a character advancement milestone. The draft baseline is not a claim that every combination of opposition and custom Source pressure has been playtested.
+**Use the Party's actual starting level throughout the adventure.** The Reading, the Confluence, and the beginning of Act III are major narrative milestones, but none automatically grants a level.
 
-An act-by-act advancement schedule and complete treasure allocation are not fixed here. Until they are chosen, keep the established character level visible in preparation and review any encounter whose assumptions no longer fit.
+A level-up after the campaign is a possible reward, at the table's discretion. Completing the Reading, stopping it, pursuing additional investigations, or reaching a suggested session number does not confer advancement by itself.
 
-## Review the Opposition
+The published encounters should be prepared for **six level-13 characters**, with a **level-14 adjustment** available if the party arrives at that level. This is a production target, not a claim that either version has already been fully balanced. Several existing encounters were first drafted for six level-12 characters and require review.
 
-PF2e's encounter budgets begin with four characters. For six characters of the same level, a moderate encounter has a **120 XP budget** and a severe encounter a **180 XP budget**: add the category's character adjustment twice. These are preparation budgets; XP awarded to each character still uses the corresponding four-character value. When adjusting party size, adding or removing participants is generally preferable to replacing everything with a stronger solitary foe. See GM Core's [Combat Threats and Different Party Sizes](https://2e.aonprd.com/Rules.aspx?ID=2716).
+If the Party unexpectedly begins at another level, use its actual capabilities rather than reducing or advancing characters to match a draft.
 
-Before running a scene:
+## Balancing Encounters
 
-1. List the opposition that can actually act together, using levels relative to the actual Party. Separate allies, neutral people, reinforcements, and creatures whose participation depends on a choice.
-2. Check the intended threat against those participants. Include relevant hazards; then separately consider the custom Source pressure, reconstruction, restrictive terrain, and competing rescue or ritual objectives. Do not assume these are already priced into a creature's level.
-3. Review the characters' likely remaining resources and the time available before the next danger. A sequence that permits recovery is different from uninterrupted opposition.
-4. Check that the map, evidence, action costs, clock triggers, and alternatives support the encounter's intended decisions. Record any adjustment in the scene's preparation notes.
+For six characters, PF2e's encounter-building guidance uses a **120 XP Moderate** budget and a **180 XP Severe** budget. See [Combat Threats and Different Party Sizes](https://2e.aonprd.com/Rules.aspx?ID=2716).
 
-Ordinary encounter budgeting is a starting check for these custom encounters. It does not establish the difficulty of repeated reconstructions or a ritual with several simultaneous objectives. Keep the intended lesson and decision intact when adjusting opposition, and use actual play to assess the result.
+Creature levels must be evaluated against the Party's actual level. An encounter that was Severe for six level-12 characters can be considerably easier for the same characters at level 14. Adjust participating creatures and hazards deliberately rather than assuming the original opposition remains appropriate.
 
-## Choose Advancement Before Awarding It
+Also consider what the ordinary encounter budget does **not** measure well: overlapping objectives, a rescue under pressure, reconstruction during a Stabilization Window, restrictions on movement, and a sequence of battles without recovery. These factors can make an encounter demanding even when its creature XP budget appears modest.
 
-Tell the players whether the table uses XP or advancement at agreed milestones. If using XP, account for accomplishing objectives through negotiation, investigation, rescue, or bypass as well as defeating enemies. Resolving the same obstacle by several steps should not accidentally pay out as several independent victories.
+Custom Source Class and Source Level are not creature levels. Do not scale the Veiled's underlying mnemonic rules by simply raising every number alongside the Party. Consult the owning Source and encounter rules, preserving their intended interactions and lessons.
 
-If using milestones, record the actual accomplishments that justify advancement and review the next encounter at the new level. Neither reaching a suggested session number nor choosing one Reading branch establishes an automatic level-up. The final schedule remains a table decision; the book does not currently assign levels to acts.
+**The Burden requires a dedicated six-PC level-13 and level-14 balance pass**, including its multi-phase resource pressure. Its existing level-12 draft is a starting point, not a ready-to-run final encounter for either likely party level.
 
-## Prepare Equipment and Treasure
+## Planning Treasure
 
-For newly created high-level characters, use the actual starting level with GM Core's [Treasure for New Characters](https://2e.aonprd.com/Rules.aspx?ID=2662). Choose the table's item-and-currency allocation or its alternative lump sum; do not award both. Review availability and permissions for uncommon or rare choices. For an existing Party, inventory what it already owns before adding a starting allocation.
+Because this campaign may include **no level-ups**, it does not need three successive levels of treasure allocations. Use approximately **one level's worth of party treasure across the adventure**, adjusted to the equipment the Party already owns and what the group actually earns.
 
-Plan continuing rewards against [Treasure by Level](https://2e.aonprd.com/Rules.aspx?ID=2656), allowing for the actual party size. Its budget covers progression through a level, not each encounter. Place usable equipment, consumables, and currency where the Party's activities can reasonably earn or discover them, and review access to expected gear before a major confrontation.
+GM Core's [Treasure by Level](https://2e.aonprd.com/Rules.aspx?ID=2656) assumes four characters. For six, add two level-appropriate permanent items, four consumables, and the additional currency for two characters. A convenient provisional allocation is:
 
-Keep a simple reward ledger: item or amount, recipient or custodian, where it was earned, whether it was delivered, and which level's allocation it belongs to. The final allocation still needs to be authored for this Party. Relationships and Identity tools below are additional forms of campaign progress; they do not silently fill an equipment shortfall.
+| Party's starting level | Permanent items across the adventure | Consumables | Currency and valuables |
+|---|---|---|---:|
+| **13** | 3 level-14 items; 3 level-13 items | 4 level-14; 4 level-13; 2 level-12 | **9,000 gp** |
+| **14** | 3 level-15 items; 3 level-14 items | 4 level-15; 4 level-14; 2 level-13 | **13,500 gp** |
 
-## Rewards That Change What the Party Can Do
+These are **party-wide planning targets**, not guaranteed packages, mandatory item-level mixes, or an additional grant on top of discovered treasure. They adapt the published per-level guidance to a campaign where advancement may be unusually slow; PF2e does not require this precise allocation when no level is gained. Monitor the Party's actual capabilities and adjust as needed.
 
-Useful campaign rewards include a trustworthy relationship, permission to consult an archive, a reusable method, custody of an object, a safe place, transport, or a public commitment. Establish the terms: access is not ownership, cooperation is not unconditional obedience, and borrowing an Asset does not necessarily transfer control.
+The Party enters with the equipment it already possesses. Do not add the high-level starting-character package to the gear of existing characters. Use [Treasure for New Characters](https://2e.aonprd.com/Rules.aspx?ID=2662) only when creating replacement or newly joining characters, accounting for any items already retained by the group.
 
-Record actual transfers and agreements. A faction may still have duties toward an Asset it lets the Party use. Damaging or losing that Asset can have consequences for people who depended on it.
+Before finalizing rewards, review each character's weapons, armor, fundamental runes, consumables, and other level-appropriate equipment. That inventory—not a generic assumption about wealth—should determine which upgrades will be most useful.
 
-## Identity Tools
+## Where Rewards Belong
 
-A Keystone supplies reusable access to a kind of evidence. It does not automatically identify the person in front of the Party, Restore their Identity, or replace the need for a local lead. Use :ref[Identity and Stabilization]{#rule.identity-and-stabilization} for the recovery and restoration procedure.
+A reward should follow a discovery, an accomplished objective, a recovered possession, a negotiated agreement, or a relationship that makes it available. The Party should earn treasure through its actual methods, including negotiation or rescue rather than combat.
 
-There are six :ref[Identity Keystones]{#rule.keystones}, including the Dawn Charter for Choice. The Keystone rule lists their capabilities and access limits. Context has no Keystone. Every recovery, including Choice, still requires truthful evidence; a tool cannot substitute for a person's actual agency.
+**Act I** should establish practical resources and introduce rewards that matter to the characters as investigators. Neither outcome of the Reading should lock the Party out of necessary equipment.
 
-No missing tool should prevent completion of the campaign. Each required component must have a local evidence route; tools and allies improve the Party's preparation and independence.
+**Act II** offers the widest range of discoveries and distinctive rewards. Optional investigations can provide unusual items, Identity tools, and lasting faction relationships. But if a conventional equipment upgrade is needed for the Party to remain capable, it must also be obtainable through another plausible opportunity. Skipping a route should mean missing its distinctive discoveries, not losing access to basic equipment progression.
 
-## Keep Different Kinds of Reward Distinct
+**Act III** should make any final useful equipment and consumables available **before** The Burden. The five crisis fronts may influence who can assist the Party and what capabilities survive, but unanimous faction cooperation must not be required for minimum combat readiness.
 
-| Reward | What to establish |
-|---|---|
-| Equipment or treasure | The actual item, its owner, and its mechanical entry |
-| Institutional access | Who grants it, what may be consulted or used, and any terms |
-| Identity method | What evidence it can recover and what lead it needs |
-| Relationship | What commitment was actually made, by whom |
-| Civic change | What becomes true in the Colony and who remains responsible |
+Keep a simple reward record showing each item's identity, level, value, where it can be obtained, and whether the Party actually acquired it. Count found treasure and usable items taken from opposition toward the budget rather than awarding them in addition to it.
 
-Do not silently replace expected equipment with goodwill, or treat an institution's strategic value as a sale price. Record a reward when it is earned, even if the Party solved the objective without combat. Its precise mechanical value belongs in the relevant encounter or item entry.
+## Rewards Beyond Equipment
+
+The Colony offers progress that cannot be purchased: trustworthy relationships, institutional access, safe passage, custody of an Asset, knowledge of a forgotten life, or a reusable way to recover evidence.
+
+Treat these as **meaningful rewards in their own right**, without using them to silently replace the ordinary treasure that supports PF2e characters.
+
+Be specific about the terms. Access is not ownership. Cooperation is not unconditional obedience. Borrowing an Asset does not automatically transfer control of it. If the Party gains a capability through a faction, that relationship may shape how—and whether—the capability can be used.
+
+The six :ref[Identity Keystones]{#rule.recovering-identity section="Keystones and Other Evidence Tools"} provide methods of accessing evidence. They do not automatically identify a Forgotten person, Restore Identity, or replace the need for a local lead. Context has no Keystone, and even the Dawn Charter's support for Choice cannot substitute for a person's actual agency. Follow :ref[Recovering Identity]{#rule.recovering-identity section="Recover, Restore, Accept"} for the underlying procedures.
+
+The campaign's required discoveries must remain obtainable even when the Party misses an optional route. Keystones and allies improve its options; they are not compulsory collection objectives.
+
+## Remaining Reward Design
+
+The advancement policy and tentative treasure envelope are now established. **Individual loot remains to be designed.** Each major act and encounter needs a concrete pass assigning appropriate magic items, consumables, currency, and any distinctive possessions or institutional rewards.
+
+That pass should ensure that rewards have an understandable place in the Colony, suit the characters likely to use them, and can be reached without following one prescribed route. It should also distinguish ordinary priced PF2e items from the strategic value of faction Assets, historical evidence, and mnemonic tools.
+
+The goal is for Darkwing to become more capable and more deeply connected to the Colony without needing to gain a character level to demonstrate that progress.
 
 :::design
-Current evidence: :cite[Creatures]{doc=creatures} and :cite[The Burden]{doc=the-burden--final-veiled-encounter} explicitly use the six-PC level-12 baseline. User ruling, 2026-11-18: leave the level schedule open; use six Keystones with the Dawn Charter supporting Choice. No level-up cadence, wealth budget, or new magic-item statistics have been invented. This page is usable reward guidance, not a completed treasure plan.
+**Working advancement plan, revised:** six established PCs, likely level 13 or possibly 14 when play begins; no level-ups required during the campaign, with an optional completion reward decided by the table. Existing level-12 encounter drafts must be calibrated to the actual Party. One published level's treasure allocation for six PCs is the provisional *whole-campaign* reference, not three sequential level budgets. **Still to author:** concrete encounter loot, an inventory-based wealth review, alternate reward access for skipped routes, and level-13/14 encounter tuning—especially The Burden. No canonical creature statistics or live campaign state have been changed here.
 :::

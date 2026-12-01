@@ -48,6 +48,10 @@ provenance:
 The next Keeper is a fifteen-year-old apparent orphan who has only just been Called when the Party arrives. She is being moved into the House of Abiding, celebrated by the Colony, and prepared for a future no one will explain clearly.
 Before she is a symbol, sacrifice, or solution, she is a person determined to remain part of her own story.
 
+:::secret
+Her own father, :ref[Marek Cairn]{#npc.marek-cairn}, was the previous Keeper, eighteen months ago. Vara does not remember that she ever had a father; the Colony believes her an orphan. The cartographer's compass she believes she has always owned was his.
+:::
+
 ## Personality
 
 Curious, meddlesome, and socially fearless. She asks personal questions, gives nicknames to people she likes, and dislikes being discussed while standing in the room.

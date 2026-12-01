@@ -2,62 +2,137 @@
 title: "The Reading and Its Branches"
 description: "How the Act I climax splits the campaign (stopped / succeeds), what each path changes, and how paths are marked in this book."
 sidebar:
-  order: 6
+  order: 3
 readiness:
   status: compiled
 canon:
   concepts: [book.parts-one-two]
 ---
+At the end of Act I, the Party faces a decision that will shape everything that follows.
 
-:ref[The Reading]{#branch.the-reading} is the campaign's required persistent branch. It changes what the Party has done to Vara and what the living inherit from that decision. It does not divide the rest of the Colony into unrelated alternate adventures.
+The Colony has entrusted its accumulated memories to a succession of Keepers for generations. The Reading is the ritual through which that responsibility passes from one person to the next. It works. It protects the Colony from a very real danger.
+
+But when the Reading is complete, the Keeper is forgotten.
+
+The current Keeper is **Vara Cairn**, a fifteen-year-old girl whom the Party has come to know during its investigation. She understands more about the sacrifice than she did when she was first Called, and she may sincerely believe it is her responsibility to see the Reading through.
+
+The Party must decide whether to let her continue, persuade her to reconsider, or prevent the ritual against her wishes.
+
+**Whatever happens, the consequences will reach far beyond the Ritual Chamber.**
 
 ## The Choice at the End of Act I
 
-The Reading works. Vara may sincerely choose to continue after encountering the lives the Book carries. Let the Party understand both the sacrifice and her agency before it acts. :ref[The Reading encounter]{#encounter.the-reading} owns the ritual's timing, opposition, and interruption procedures.
+The Reading is not a deception, and Vara is not simply a prisoner waiting to be rescued. Her willingness matters, even when the Party disagrees with her decision.
+
+The relationship Darkwing builds with Vara throughout Act I is reflected in **Vara Trust**, a score from 0 to 4. The Party earns that trust through its treatment of her: including her in investigations that affect her future and respecting a confidence she shares. **Higher Trust lowers the difficulty of convincing her to stop the Reading.** The Party's **Agency Stance**—whether it has respected her right to make that choice, even when she is absent—also affects the appeal.
+
+Trust does not give Darkwing control over Vara's decision. It gives her a reason to believe the Party when it asks her to reconsider a sacrifice she may sincerely wish to make. **Stopping the Reading and convincing Vara to stop are not the same achievement.**
+
+See [Act I — The Secret](/docs/act-1/) for the Trust opportunities and Agency Stance. :ref[The Reading]{#encounter.the-reading} provides the Appeal DC, Vara's Resolve, and the ritual's timing, opposition, and interruption procedures.
+
+The outcome establishes the campaign's central narrative branch.
+
+## If the Reading Is Stopped
 
 :::branch{when=path.the-reading-is-stopped}
-Vara survives. The eclipse recoils, and no immediate supernatural catastrophe follows. Political certainty collapses first. The factions begin acting on possibilities previously kept theoretical, unresolved Weight persists, and the living Keeper becomes someone institutions want to protect, study, recruit, or control.
+Vara survives.
 
-Keep her intentions present. Saving Vara grants neither the Party nor a faction authority over her future.
+The eclipse recoils, daylight returns, and nothing immediately catastrophic happens. The Colony is safe, at least for the moment.
 
-Record whether she voluntarily stopped or was prevented against her wishes. These share the stopped branch but create different relationships and obligations; the branch label must not erase that difference.
+But the certainty surrounding its most important tradition has been shattered.
+
+For generations, the Reading has been treated as necessary and inevitable. Now, for the first time in living memory, a Called Keeper remains among the people she was expected to save through her disappearance.
+
+The factions begin to reconsider what might be possible. Some see an opportunity for reform. Others see an unprecedented danger. Vara becomes a person whom institutions want to protect, study, persuade, recruit, or control.
+
+Meanwhile, the burden she was expected to carry remains unresolved.
+
+**Vara is alive, but her survival does not settle what should happen next.**
+
+Preserve one additional distinction throughout this branch: did Vara choose to stop, or did the Party prevent her from completing the Reading against her wishes?
+
+Both outcomes leave her alive. They do not leave her with the same relationship to Darkwing.
+
+The Party may have saved her life without respecting her choice. Conversely, it may have earned her trust deeply enough that she willingly reconsidered a responsibility she once accepted.
+
+Whatever happened, Vara remains a person with her own intentions. Neither the Party nor any faction acquires authority over her future simply because it helped determine her past.
 :::
+
+## If the Reading Succeeds
 
 :::branch{when=path.the-reading-succeeds}
-The Reading completes, the eclipse passes, and Vara is Forgotten. The Party forgets her too. Its notes, possessions, promises, habits, and feelings preserve consequences of a relationship it can no longer consciously identify.
+Vara completes the Reading.
 
-As the Party reconstructs her, it becomes another distributed mnemonic anchor for someone already carried within the Book. The question is no longer simply whether to stop a sacrifice: remembering can reopen one that was knowingly completed.
+The eclipse passes, the pressure subsides, and the Colony returns to ordinary life. Its inherited solution has worked exactly as generations of Keepers believed it would.
+
+But Vara is gone.
+
+The Colony forgets her, and so do the Party's characters. The players remember the girl they met, the conversations they shared, and the choices they made. Their characters remember none of it.
+
+Yet the consequences of those relationships remain.
+
+A possession carries an inexplicable familiarity. A promise persists without anyone remembering to whom it was made. Notes refer to someone whose identity can no longer be recalled. A feeling of loss survives without a conscious explanation.
+
+The Party gradually discovers that forgetting a person does not erase what their life changed.
+
+As Darkwing follows these surviving traces, it begins reconstructing the life that disappeared from its memory. In doing so, the Party becomes another distributed mnemonic Anchor for someone already carried within the Book of Names.
+
+**The Reading succeeded. But remembering Vara may reopen the very sacrifice she knowingly completed.**
+
+This branch should preserve the distinction between what the players know and what their characters have actually recovered. Let familiar objects and relationships acquire meaning through discovery rather than simply returning Vara's biography to the Party all at once.
 :::
 
-## The Same City, Different Responsibilities
+## Two Paths Through the Same Colony
 
-Both paths enter Act II's investigations. The :ref[Manor]{#event.the-manor} opens opportunities within the same continuing world. The Party may visit a subset, in an order shaped by its choices and faction activity. An unvisited route is not a separate timeline, and the factions do not automatically advance merely because their route was skipped.
+The Reading changes the circumstances of Act II, but it does not create two separate versions of the adventure.
 
-Carry the branch into conversations, risks, and evidence. On the stopped path, record Vara's experiences and intentions. On the succeeded path, record the particular residues the Party has encountered and what it has reconstructed. Do not play the successful Reading as though the Party retains an intact biography of Vara.
+Both paths lead to the same living Colony, with the same institutions pursuing their ambitions and the same unresolved questions waiting beneath its history.
 
-## Convergence and the Observer
+The :ref[Manor]{#event.the-manor} eventually opens several opportunities for investigation. Darkwing may pursue whichever leads seem important, useful, or personally compelling. The factions continue acting whether the Party investigates them or not.
 
-The Observer closes Act II on both paths, with the order of revelation and eclipse changed by the Reading:
+What differs is the meaning of those investigations.
 
-| Path | Transition |
+If Vara survives, Darkwing must navigate the consequences of interrupting a tradition that held the Colony together. The girl it knows remains present, and her intentions continue to matter.
+
+If Vara is Forgotten, Darkwing's investigation becomes entangled with the traces of someone it no longer remembers. Evidence that might otherwise be historical or abstract can become painfully personal.
+
+The places, people, and discoveries are not separate timelines. They belong to the same world, experienced through different consequences.
+
+## The Returning Eclipse
+
+As Act II reaches its conclusion, the Party's investigations and the factions' competing ambitions begin to collide.
+
+The two Reading paths approach this crisis differently:
+
+| Path | What Happens |
 |---|---|
-| Reading stopped | The eclipse begins at :ref[The Confluence]{#event.the-confluence}; :ref[The Observer]{#event.the-observer} then delivers the reveal. |
-| Reading succeeds | The Observer reveals himself, then the eclipse begins. |
+| **The Reading Is Stopped** | The eclipse returns amid :ref[The Confluence]{#event.the-confluence}, as Vara's interrupted Reading is resumed. The Observer reveals himself afterward. |
+| **The Reading Succeeds** | :ref[The Observer]{#event.the-observer} reveals himself first. As the Party's reconstruction of Vara becomes sufficiently coherent, the eclipse returns without another Called Keeper beginning a Reading. |
 
-:ref[Eclipse]{#event.eclipse} opens Act III with the eclipse already under way. :ref[Totality]{#event.totality} is the mechanical convergence: both paths have reopened an inheritance the old closed chain can no longer contain. The emotional consequences remain different.
+In both cases, the returning eclipse reveals that the Colony's inherited solution can no longer restore the stability it once provided.
 
-## Reading Branches in This Book
+By :ref[Totality]{#event.totality}, the paths converge mechanically. Memory has established connections beyond the Book's closed succession of Keepers, and the old system can no longer gather the entire burden into one place.
 
-Path-labelled blocks apply only to their stated Reading outcome. Shared prose applies to both unless the scene says otherwise. A route being available, a Source being contained, or an NPC being absent is a local condition, not an additional campaign-wide Reading path.
+The circumstances that brought Darkwing here remain different. The crisis confronting the Colony is now shared.
 
-Preserve actual outcomes beyond the two labels. A death, departure, damaged Asset, or changed relationship still matters. Reassigning a narrative function does not resurrect its former bearer or automatically transfer their faction goal.
+## What Carries Forward
 
-## One Shared Ending Question
+The Reading is the campaign's only required persistent narrative branch, but it is far from the only decision with lasting consequences.
 
-Neither path is the designated right answer. Both eventually ask where the Weight should rest, on what terms, and with whose consent. Optional Identity lessons make the Party better prepared; required evidence must remain recoverable locally in the finale.
+Characters may survive, disappear, change allegiance, or abandon their ambitions. Assets may change hands. Relationships may deepen or fracture. Some investigations may never be undertaken, while their consequences continue unfolding elsewhere.
 
-The final Reading in :ref[The Light Remains]{#event.the-light-remains} enacts the answer the table has already built. It is not a surprise new test that can invalidate that answer.
+Preserve those outcomes as they occur.
+
+The Reading determines the campaign's central narrative perspective. It does not override the world the players have created through their other choices.
+
+And neither path is secretly the correct one.
+
+Both eventually bring the Party to the same fundamental question: what should become of the burden the Colony has carried for generations, and who has the right to decide where it rests?
+
+The players will have encountered different people, learned different lessons, and preserved different capabilities along the way. Their answer should emerge from those experiences, not from a predetermined resolution.
+
+The Final Reading, described in :ref[The Light Remains]{#event.the-light-remains}, enacts the answer the Party has built. It is the consequence of their decisions, not another hidden test of whether they chose correctly.
 
 :::design
-From :cite[Campaign Outline]{doc=campaign-outline}, branch.the-reading, and the recorded observer-timing and final-reading rulings. The current Observer transition supersedes older Confluence → Eclipse → Observer sequencing. No new branch or scene procedure is introduced.
+Adapted from :cite[Campaign Outline]{doc=campaign-outline}, :ref[The Reading]{#branch.the-reading}, and the recorded Observer-timing and Final Reading rulings. The path-dependent Observer/eclipse sequence is preserved. No new branch or encounter procedure is introduced.
 :::

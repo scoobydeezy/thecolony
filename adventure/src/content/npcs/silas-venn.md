@@ -98,6 +98,12 @@ It needs to produce evidence that his conclusion is incomplete.
 The Observer is the campaign’s central question made into a person and the GM’s in-world tool for preventing premature certainty.
 He stress-tests assumptions, introduces long-term consequences, and keeps the Party constructing an answer rather than merely choosing a faction.
 He is not the campaign’s authority, secret mastermind, or final judge. He should never explain what the Party must do, settle a moral dispute, or repeatedly challenge a conclusion after the players have accepted its risks.
+
+:::gm-note
+He is not the campaign's villain. He creates conditions, asks questions and watches what emerges; he hopes, without quite believing it, that Darkwing will prove his conclusions incomplete.
+
+Use him to expose an assumption or ask who will inherit a proposed solution's cost. Choose a question that helps the Party examine its own answer: who is accountable if this fails, what circumstances would require revision, or what happens to the person who refuses? Once asked, listen. Repeating the challenge until the players agree turns inquiry into a demand.
+:::
 His final transformation occurs when the Party creates something he could not predict.
 For the first time in years, the observer of institutional certainty must decide whether he is willing to become a participant in uncertain hope.
 

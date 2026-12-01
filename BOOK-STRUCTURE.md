@@ -55,7 +55,7 @@ Authored pages in `docs/running/`. They explain; the rules they mention link to 
 
 ### Part II — The Colony (the gazetteer)
 
-Authored overview pages in `docs/setting/`. They are prose about the place, linking to the entity entries, which hold the facts. After them, two chapters on the part page list the entries themselves (user, 2026-11-19): **Factions** (every faction entry, social classes included, by name) and **Faction Goals** (every goal entry, by name). The entries keep their URLs and Reference indexes but appear in the sidebar only here.
+Authored overview pages in `docs/setting/`. They are prose about the place, linking to the entity entries, which hold the facts. A **Factions** chapter on the part page lists the entries themselves (every faction entry, social classes included, by name; user, 2026-11-19), placed in the sidebar directly under The Factions page by its `after: factions` setting (user, 2026-11-30). The entries keep their URLs and appear in the sidebar only here; Reference has no Factions link, though the index page is still generated. Faction goals are not a Colony chapter (user, 2026-11-30): each faction entry lists its goals, and the goal entries live in Reference › Faction Goals.
 
 | Page | Covers | Main sources |
 |---|---|---|
@@ -68,11 +68,11 @@ Authored overview pages in `docs/setting/`. They are prose about the place, link
 
 ### Part III — The Veiled
 
-The campaign's supernatural danger in one place (user, 2026-11-19). Authored pages in `docs/veiled/`, then two chapters on the part page that list existing entries: **Rules** (the sixteen Veiled rule entries, in reading order) and **Veiled Sources** (every source entry, by name, via `entriesOf: source`). The entries keep their own URLs (`/rules/…`, `/veiled-sources/…`) and their Reference indexes, but each appears in the sidebar only here. Veiled creatures stay in the Bestiary.
+The campaign's supernatural danger in one place (user, 2026-11-19). Authored pages in `docs/veiled/`, then chapters on the part page that list existing entries. The Veiled rules are eight entries in three chapters (2026-12-01; previously sixteen): **Understanding the Phenomenon** (Sources; Dispersal and Stabilization), **Restoring Truth** (Recovering Identity; Reconstruction and Resonance; Anchoring and Resolution) and **Managing Unresolved Weight** (Containment; Transfer, Rupture, and Scars; Engrams, Frames, and Proxies). Then **Veiled Sources** (every source entry, by name, via `entriesOf: source`). The entries keep their own URLs (`/rules/…`, `/veiled-sources/…`) and their Reference indexes, but each appears in the sidebar only here. The merged rules' old ids are retired: references name the new entry, and `section="Heading"` on `:ref` or `::embed` links to or inlines one heading of it (the validator checks the heading exists). Old rule URLs redirect to the new page (`previousSlugs`). The Book of Names' Keeper-bound handling is a heading of `source.book-of-names`, which is the Book's Veiled Source profile; `asset.book-of-names` is the Book as an app-tracked Asset. Veiled creatures stay in the Bestiary.
 
 | Page | Covers | Main sources |
 |---|---|---|
-| A Practical Primer (`veiled/primer`) | The mnemonic cycle, Sources, Class, Dispersal, the Stabilization Window, Restore / Anchor, in table terms; links to every rule entry | The Veiled (player-facing vocabulary and the GM-facing core) |
+| Veiled Encounters (`veiled/primer`) | The mnemonic cycle, Sources, Class, Dispersal, the Stabilization Window, Restore / Anchor, in table terms; links to every rule entry | The Veiled (player-facing vocabulary and the GM-facing core) |
 | The Seven Components of Identity | Name, Relationship, Form, Context, Pattern, Choice, Memory: what each is, how it is restored, where each is taught | Campaign Outline: The Seven Components of Identity; The Veiled: Identity as Meaning, Recovering Identity |
 
 ### Part IV — Act I: The Secret
@@ -116,7 +116,7 @@ These are generated from the entries, never authored as separate copies. Most ex
 | Veiled Sources | source entries (listed in the sidebar under Part III) | exists |
 | Hazards | **new** hazard entries | to add (see §6) |
 | Items and Treasure | item entries (unique items, treasure by act) | type exists, no entries |
-| NPCs · Factions · Faction Goals · Assets · Locations | the entries (factions and goals are listed in the sidebar under Part II) | exist |
+| NPCs · Faction Goals · Assets · Locations | the entries (factions are listed in the sidebar under Part II, so Factions has no Reference link) | exist |
 | World Conditions · Narrative Threads · Branches | the entries | exist |
 | Rules Reference | rule entries (the Veiled rules are listed in the sidebar under Part III; the index lists all) | exists |
 | Maps | **new** map entries: artwork, grid, scale, orientation. The keyed-area descriptions belong to the location or encounter that uses the map | to add |

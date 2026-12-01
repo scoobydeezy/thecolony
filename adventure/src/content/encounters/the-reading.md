@@ -20,7 +20,6 @@ links:
   - npc.serevan-ilvar
   - asset.book-of-names
   - asset.ritual-chamber
-  - rule.book.keeper-bound-handling
   - source.book-of-names
   - creature.kelda-varruk
   - location.ritual-chamber
@@ -186,7 +185,7 @@ Vara can convey the human weight of what she reads without reciting a fabricated
 
 The Book is fixed at the lectern during this encounter.
 
-::embed{#rule.book.keeper-bound-handling}
+::embed{#source.book-of-names section="Keeper-Bound Handling"}
 
 Short of handling the Book, Darkwing can still interfere with the Reading by:
 

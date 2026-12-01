@@ -11,58 +11,79 @@ part:
       label: Factions
       arrangement: reference
       entriesOf: faction
-    - key: faction-goals
-      title: Faction Goals
-      label: Faction Goals
-      arrangement: reference
-      entriesOf: goal
+      after: factions
 readiness:
   status: compiled
 canon:
   concepts: [book.parts-one-two]
 ---
 
-The Colony is a prosperous independent city-state whose people have learned to live around absences they cannot explain. Meals are cooked, debts settled, streets repaired, and children taught. The institutions that make that continuity possible also conceal its cost.
+The Colony is a prosperous independent city-state whose people have learned to live with absences they cannot explain.
 
-Use this part to give the players a place worth caring about before asking them to change it. Its descriptions are for the GM: a citizen's explanation of a custom, an institution's public purpose, and the truth behind it are not always the same.
+It is, above all, a place that works. Streets are maintained, debts are settled, goods change hands, and children grow up surrounded by people who care for them. Its institutions provide genuine stability, its traditions give everyday life a familiar rhythm, and most of its citizens have good reason to believe in the society they have inherited.
+
+But the Colony has learned to accommodate things it cannot remember. Possessions outlive their owners. Obligations persist after the people who made them have disappeared from memory. Customs make room for absences no one consciously recognizes. What might seem extraordinary to an outsider is simply part of ordinary life here.
+
+**The Colony should feel like a place worth caring about before the Party discovers what its survival has cost.**
+
+These pages describe the city as it exists at the beginning of the campaign. They distinguish what citizens believe, what institutions publicly teach, and what is actually true. Those perspectives will not always agree.
+
+## The First Law
+
+:::secret
+> **Memory has weight. It cannot be destroyed. It can only be carried.**
+
+This is not philosophy or religion. It is a property of reality.
+
+Most of the time, that weight is diffuse, distributed across countless lives and generations. Its effects are subtle: an inexplicable familiarity, a place that feels haunted without reason, a dream that lingers longer than it should. People explain these things as déjà vu, grief, or coincidence.
+
+But under sufficient pressure, memory can do far more than linger.
+
+The Book of Names, the Reading, the Forgotten, and the Veiled all arise from this underlying truth. Their history begins in [History of the Colony](/docs/setting/history/); their supernatural behavior is detailed in [Veiled Encounters](/docs/veiled/primer/).
+:::
 
 ## Finding Your Way
 
 | To prepare | Read |
 |---|---|
-| What the Colony inherited | [History of the Colony](/docs/setting/history/) |
-| Where a scene belongs | [Geography and Districts](/docs/setting/geography/) |
-| What makes an ordinary day distinctive | [Everyday Life and Traditions](/docs/setting/everyday-life/) |
-| Competing answers to the burden | [The Factions](/docs/setting/factions/) |
-| Who handles a practical civic problem | [Civic Institutions](/docs/setting/institutions/) |
-| People connected to a faction or place | [Who's Who](/docs/setting/whos-who/) |
-| One faction or social class in detail | its entry, listed below |
-| What a faction is working toward | its goals, listed below |
+| The Colony's origins and inherited burden | [History of the Colony](/docs/setting/history/) |
+| Customs, celebrations, and ordinary life | [Everyday Life and Traditions](/docs/setting/everyday-life/) |
+| Districts, landmarks, and travel | [Geography and Districts](/docs/setting/geography/) |
+| The seven competing philosophies | [The Factions](/docs/setting/factions/) |
+| The people who bring the city to life | [Who's Who](/docs/setting/whos-who/) |
 
-## A Place That Responds
+## Bringing the Colony to Life
 
-Begin with work, relationships, and things people use. Let a familiar face introduce an institution; let an institution's response reveal its priorities. A repaired bridge, an inherited tool, or an extra portion of supper can establish the Colony more effectively than a speech about its history.
+Introduce the Colony through its people rather than explanations of its history.
 
-The directories show the campaign's starting state. Injuries, changed loyalties, damaged holdings, and new obligations established in play belong to the continuing Colony. Use those changes when revisiting a place.
+Let the Party meet an administrator who takes pride in an efficient office, a guard who knows the people on her street, a merchant worried about a delayed shipment, or a child who cannot imagine living anywhere else.
 
-## What an Arrival Can Learn
+Show institutions doing their jobs well before exposing their limitations. Let customs appear ordinary before revealing the absences they have learned to accommodate.
 
-A visitor can ask where to find a public building, who handles a practical problem, or what people ordinarily do during a ceremony. Give those answers through signs, directions, and ordinary conversation. Residents can describe familiar customs without understanding their origins or the hidden mechanism beneath them.
+Not every unusual possession is a dangerous artifact. Not every inconsistency hides a sinister plot. Much of life in the Colony is exactly what it appears to be, and that ordinary life is worth preserving.
 
-Keep three kinds of information separate: what people publicly do, what a particular witness has experienced, and what the GM knows to be true. An institution's representative knows their work and whatever their own entry establishes; they do not automatically know every secret in their faction's chapter. Let uncertainty sound like uncertainty, and a sincere explanation remain sincere even when incomplete.
+The city's mysteries will matter more if the Party first understands the people who live among them.
 
-For an opening walk through the city, choose one place with work under way, one person who needs something ordinary, and one custom being used. At the next visit, show what continued and what changed. A repaired shutter, a delayed shipment, or a person taking over another's task can make a consequence legible without a public speech.
+## What the City Knows
+
+Residents can readily explain where to find a public building, which institution handles a problem, or why a particular custom is observed.
+
+These explanations should be sincere, even when incomplete.
+
+Keep three kinds of information distinct: what the Colony publicly believes, what an individual has personally experienced, and what the GM knows to be true. A citizen may understand a tradition perfectly well without knowing why it originally began. An official may competently explain a procedure without understanding every consequence of the institution that performs it.
+
+Don't make ordinary people mysteriously evasive merely because the GM knows something they don't.
 
 ## The Colony Between Adventures
 
-The Party will need food, lodging, supplies, treatment, and somewhere to plan. Use established locations and people as the first points of contact, then settle any unlisted practical detail consistently for the table. Record a recurring host or arrangement once it matters; an incidental purchase need not become a faction negotiation.
+The Party will need somewhere to sleep, purchase supplies, recover from injuries, conduct research, and make plans. The Colony has working markets, workshops, inns, healers, and civic services. Use established locations and recurring characters to make those ordinary needs part of the setting.
 
-The setting does not yet provide a complete PF2e settlement stat block or a level-based market inventory. Prosperity alone does not promise every magic item or spellcasting service. Establish ordinary availability and exceptional requests before players depend on them, using the group's equipment plan and the actual institution's capabilities. [Civic Institutions](/docs/setting/institutions/) identifies useful contacts, and [Geography and Districts](/docs/setting/geography/) establishes the broad geography.
+Prosperity does not mean every magical item or service is automatically available. Establish practical limits consistently, using the Party's progression and equipment guidelines.
 
-For the underlying secret, read [GM Truths](/docs/running/gm-truths/). For how to keep the city moving between sessions, read [The Colony Turn](/docs/running/colony-turn/).
+As the campaign unfolds, return to familiar places. A repaired building, a changed guard rotation, a new proprietor, or an unfinished task can reveal how the city has responded to recent events.
+
+**The Colony does not wait for the Party to return.**
+
+Its people continue living, its factions continue pursuing their ambitions, and its institutions continue doing what they believe is necessary.
 
 ::part-contents
-
-:::design
-Part II reconciliation, 2026-11-18. Overview synthesized from :cite[Campaign Vision]{doc=campaign-vision} and :cite[Foundational Truths]{doc=the-colony--foundational-truths}. Entity records remain the owners of individual facts; see sources/parts-1-2-reconciliation.yaml for unresolved geography and source conflicts.
-:::

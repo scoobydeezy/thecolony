@@ -79,7 +79,7 @@ The Nurse is initially calm. Let observation and conversation occur before someo
 
 ## Reference at the Table
 
-Use :ref[Caretaker]{#creature.evin-caretaker}, :ref[the Bed]{#creature.caretaker-bed}, and :ref[the transferred Weight]{#source.evin-cloth-toy}. :ref[Tuned Suppression]{#rule.tuned-suppression} explains why the known Baby profile stays quiet while the Nurse emerges; :ref[Controlled Routing]{#rule.controlled-routing} owns the transfer requirements.
+Use :ref[Caretaker]{#creature.evin-caretaker}, :ref[the Bed]{#creature.caretaker-bed}, and :ref[the transferred Weight]{#source.evin-cloth-toy}. :ref[Tuned Suppression]{#rule.containment section="Tuned Suppression"} explains why the known Baby profile stays quiet while the Nurse emerges; :ref[Controlled Routing]{#rule.containment section="Controlled Routing"} owns the transfer requirements.
 
 ## Objective
 

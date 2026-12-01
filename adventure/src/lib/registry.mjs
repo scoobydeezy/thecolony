@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
+import GithubSlugger from 'github-slugger';
 import { BASE } from './target.mjs';
 
 // Project root = nearest folder (from the working directory, then this file) with
@@ -152,6 +153,25 @@ export function entityUrl(entity) {
   if (!area || !entity.data.slug) return null;
   if (area === PART) return `${BASE}/${partDir(entity.data.part)}/${entity.data.slug}/`;
   return `${BASE}/${area}/${entity.data.slug}/`;
+}
+
+// A heading's section of a Markdown body (:ref and ::embed with section="Heading"): its anchor (github-slugger, as Astro assigns heading ids, counting
+// earlier headings so a repeated heading gets its -1 suffix) and the text under it, up to the next heading
+// of the same or a higher level. Headings inside fenced code are ignored.
+export function sectionOf(body, heading) {
+  const lines = (body ?? '').split(/\r?\n/);
+  const slugger = new GithubSlugger();
+  let fence = false, start = -1, level = 0, anchor = null;
+  for (let i = 0; i < lines.length; i++) {
+    if (/^\s*(```|~~~)/.test(lines[i])) fence = !fence;
+    const m = !fence && lines[i].match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
+    if (!m) continue;
+    if (start >= 0 && m[1].length <= level) return { anchor, body: lines.slice(start + 1, i).join('\n').trim() };
+    const text = m[2].replace(/[*_`]/g, '');
+    const id = slugger.slug(text);
+    if (start < 0 && text === heading) { start = i; level = m[1].length; anchor = id; }
+  }
+  return start >= 0 ? { anchor, body: lines.slice(start + 1).join('\n').trim() } : null;
 }
 
 // ---------------------------------------------------------------- parts and chapters

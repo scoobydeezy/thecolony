@@ -22,10 +22,9 @@ links:
   - location.abiding-way
   - creature.evin-baby
   - source.evin-cloth-toy
-  - rule.active-sources
-  - rule.dispersal
-  - rule.stabilization-window
-  - rule.source-destruction
+  - rule.sources
+  - rule.dispersal-and-stabilization
+  - rule.transfer-rupture-and-scars
   - rule.containment
 status: draft
 readiness:
@@ -174,13 +173,13 @@ The Party can recognize a real mother-child relationship here. It cannot yet sup
 
 ## Dispersal and the Window
 
-::embed{#rule.dispersal}
+::embed{#rule.dispersal-and-stabilization section="Dispersal"}
 
-::embed{#rule.stabilization-window}
+::embed{#rule.dispersal-and-stabilization section="The Stabilization Window"}
 
 The Source's threshold is :stat{#source.evin-cloth-toy key=stability-threshold}. Track Pressure openly once the Window begins. Let the Party see that useful actions consume time while ordinary movement can change the relationship without doing so. Resolve an action's effect before its Pressure.
 
-For direct attacks, handling and movement of a manifested Source, use :ref[Active Sources]{#rule.active-sources}. For a destroyed vessel, use :ref[Source Destruction]{#rule.source-destruction}; breaking the toy is never a shortcut around that procedure.
+For direct attacks, handling and movement of a manifested Source, use :ref[Active Sources]{#rule.sources section="Active Sources"}. For a destroyed vessel, use :ref[Rupture]{#rule.transfer-rupture-and-scars section="Rupture"}; breaking the toy is never a shortcut around that procedure.
 
 ## The Order Arrives
 
@@ -188,7 +187,7 @@ The Order calls the event **“Class Two Echo. Source unsecured.”** It does no
 
 Kelda and the Guard clear civilians, coordinate with the Party and help create a safe interval. If the Party already secured the scene, acknowledge that success. If it needs help, the Order's practical response establishes why people trust the institution. Do not erase player achievements to demonstrate Order competence.
 
-::embed{#rule.containment}
+::embed{#rule.containment section="Containment"}
 
 An intact toy can be secured and transferred to the Hall of Remembrance. Living Gressa requires EGRESS's suppression and containment infrastructure; the Order can protect and quarantine her while arranging that response.
 

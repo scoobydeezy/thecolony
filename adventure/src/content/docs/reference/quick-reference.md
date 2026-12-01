@@ -9,13 +9,13 @@ readiness:
 
 Keep the relevant owner open; these cards are embedded from the rules, not separately maintained copies.
 
-::embed{#rule.sources-and-resonance}
+::embed{#rule.sources section="Sources and Resonance"}
 
-::embed{#rule.dispersal}
+::embed{#rule.dispersal-and-stabilization section="Dispersal"}
 
-::embed{#rule.stabilization-window}
+::embed{#rule.dispersal-and-stabilization section="The Stabilization Window"}
 
-::embed{#rule.identity-and-stabilization}
+::embed{#rule.recovering-identity section="Recover, Restore, Accept"}
 
 ::embed{#rule.anchoring-and-resolution}
 

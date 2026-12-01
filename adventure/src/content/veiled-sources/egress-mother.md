@@ -23,7 +23,7 @@ provenance:
 | Stability Threshold | :stat{#source.egress-mother key=stability-threshold} |
 | Rupture radius | :stat{#source.egress-mother key=rupture-radius} |
 
-Use :ref[Active Sources]{#rule.active-sources}, :ref[Dispersal]{#rule.dispersal}, and :ref[The Stabilization Window]{#rule.stabilization-window}.
+Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel, Resonance and Reconstruction Condition:** A worn birthing basin at the reservoir edge; Echo / Relationship. Separation of the fry from their Mother recognizes incomplete birth.
 
