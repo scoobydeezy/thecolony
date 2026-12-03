@@ -7,7 +7,7 @@ readiness:
   status: compiled
 ---
 
-Act II begins with what the Party actually did to Vara and the Colony. Read [the overview](/docs/act-2/), carry forward the [Act I record](/docs/act-1/campaign-record/), and prepare the Morning After and Manor before choosing a route kit. Use the [component inventory](/docs/act-2/components/) and [Act II record](/docs/act-2/campaign-record/) throughout.
+Act II begins with what the Party actually did to Vara and the Colony. Read [the overview](/docs/act-2/), carry forward Act I's outcomes from the application or your own notes, and prepare the Morning After and Manor before choosing a route. Each encounter lists its own table components; the application or your own notes hold the played state.
 
 ## Before the First Act II Session
 
@@ -54,6 +54,8 @@ Read the linked scene's NPC owners before using its dialogue. Suggested lines ex
 Two substantial investigations are a pacing expectation. Prepare the selected route thoroughly and keep the other leads available. If the Party changes direction, pause to assemble the appropriate board rather than forcing the prepared encounter into another location.
 
 Keep each route's evidence method distinct: Old Town uses fixed lives and player-authored Names; the Shape tests projection; the Vault uses deterministic comparisons; Revolutionaries restores authority over a choice; Witness Me separates present topology from historical Context. Do not import one route's success procedure into another.
+
+Photograph or transcribe a board before a session break. Do not reshuffle a partially discovered house, restore broken Vault capacity, remove earned Names, or reset a relationship to make the prepared scene easier to reuse.
 
 Before a complex board enters play, walk through one legal state change using blank practice pieces, then reset. Test a fragment swap, a Form release, a shared corridor opening, a formation movement, or a reciprocal Hearth connection as appropriate. Explain controls the characters can inspect; withhold hidden answers and unrecovered history.
 

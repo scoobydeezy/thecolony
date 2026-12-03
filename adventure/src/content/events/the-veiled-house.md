@@ -18,9 +18,6 @@ links:
   - npc.celia-harthwright
   - asset.ledger
 status: draft
-inventory:
-  - id: inventory.act-two-the-veiled-house-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -30,7 +27,7 @@ provenance:
 
 ## GM Preparation and Custodial Warning
 
-Prepare the original Hearth/Parlor sketch, the knocker marker, and the room materials listed in the [Act II inventory](/docs/act-2/components/). Put the warning before the temptation. If Celia accompanies the Party, use her actual knowledge; otherwise an available custodian can state the recorded caution without inheriting her biography or all her expertise.
+No map, miniatures or props are needed; :ref[Witness Me]{#encounter.witness-me} lists its own components if play continues into it. Put the warning before the temptation. If Celia accompanies the Party, use her actual knowledge; otherwise an available custodian can state the recorded caution without inheriting her biography or all her expertise.
 
 :::read-aloud
 The house has been cared for without being made comfortable. Marks show where things once stood. At one doorway a round iron fitting remains in place, its worn mounting surrounded by the traces of repeated inspection. The instruction beside it is short: do not move it.

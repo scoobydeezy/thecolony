@@ -24,11 +24,11 @@ The Party must decide whether to let her continue, persuade her to reconsider, o
 
 The Reading is not a deception, and Vara is not simply a prisoner waiting to be rescued. Her willingness matters, even when the Party disagrees with her decision.
 
-The relationship Darkwing builds with Vara throughout Act I is reflected in **Vara Trust**, a score from 0 to 4. The Party earns that trust through its treatment of her: including her in investigations that affect her future and respecting a confidence she shares. **Higher Trust lowers the difficulty of convincing her to stop the Reading.** The Party's **Agency Stance**—whether it has respected her right to make that choice, even when she is absent—also affects the appeal.
+The relationship Darkwing builds with Vara throughout Act I is reflected in **Vara Trust**, a score from 0 to 4. The Party earns that trust through its treatment of her: including her in investigations that affect her future, respecting a confidence she shares, and affirming her right to make the choice even when she is absent. **Higher Trust lowers the difficulty of convincing her to stop the Reading.**
 
 Trust does not give Darkwing control over Vara's decision. It gives her a reason to believe the Party when it asks her to reconsider a sacrifice she may sincerely wish to make. **Stopping the Reading and convincing Vara to stop are not the same achievement.**
 
-See [Act I — The Secret](/docs/act-1/) for the Trust opportunities and Agency Stance. :ref[The Reading]{#encounter.the-reading} provides the Appeal DC, Vara's Resolve, and the ritual's timing, opposition, and interruption procedures.
+See [Act I — The Secret](/docs/act-1/) for the four Trust opportunities. :ref[The Reading]{#encounter.the-reading} provides the Appeal DC, Vara's Resolve, and the ritual's timing, opposition, and interruption procedures.
 
 The outcome establishes the campaign's central narrative branch.
 

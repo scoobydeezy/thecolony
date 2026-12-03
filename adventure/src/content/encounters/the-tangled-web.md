@@ -21,9 +21,6 @@ links:
   - asset.hall-of-remembrance
   - asset.ledger
 status: draft
-inventory:
-  - id: inventory.act-three-the-tangled-web-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -43,6 +40,18 @@ provenance:
 ## GM Preparation and the First Performance
 
 **Production layout:** use a 240-by-80-foot gallery crop with its long axis west–east. Place the testing plinth at the center and mark the 100-foot radius. Keep the unused candidates in the outermost 15 feet at either end, beyond that radius; use side passages if the actual Hall arrangement requires them. Celia's desk is at the eastern end. Stage two defenders on each side of the central manifestation and the neutral routines in distant alcoves. Keep routes to the holdings and desk open enough for the actual miniatures. This authored extension is a tactical schematic, not a change to the city's surveyed geography.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Hall Totality Gallery]{#map.hall-totality-gallery} on a 5-foot grid (240 × 80 feet), with the testing plinth and its 100-foot radius marked.
+- PC tokens; the Spider; Celia; four defenders; four neutral manifestations; a separate Focus marker and plinth marker.
+- Twelve candidate cards or object markers, web markers, and a four-stage craft record.
+- The four player handouts: :ref[Celia's field procedure]{#handout.celia-field-procedure}, :ref[the Focus examination]{#handout.spider-focus}, :ref[the Ledger]{#handout.ledger} and :ref[the Material Concordance]{#handout.material-concordance}. A Life's display labels alone are not enough.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** physical candidate objects, a sculpted Spider, printed gallery art.
 
 Prepare four Witness defender tokens, Celia, the Spider, four neutral manifestations, the separate devotional Focus, twelve candidate objects/cards, and the four existing player-only document exports. Keep the correct trio and craft progress off player cards. Use a measured gallery with holdings beyond the 100-foot test radius; Act I's small Hall crop is insufficient for this operation.
 

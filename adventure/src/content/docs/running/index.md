@@ -35,7 +35,7 @@ These are capable adventurers. Plan with their actual travel, divination, healin
 
 Read [The Campaign at a Glance](/docs/running/campaign-at-a-glance/) for the premise and three acts. [History of the Colony](/docs/setting/history/) explains the secret beneath it, and [The Reading and Its Branches](/docs/running/reading-and-branches/) explains the persistent choice at the end of Act I.
 
-Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers. [Preparing Act I](/docs/act-1/preparing-act-1/) supplies the opening scenes' preparation and packing plan. Choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
+Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers. [Preparing Act I](/docs/act-1/preparing-act-1/) covers the act's preparation; each encounter lists its own table components. Choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
 
 ## Between Sessions
 

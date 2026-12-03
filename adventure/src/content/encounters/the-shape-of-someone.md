@@ -21,9 +21,6 @@ links:
   - asset.pilgrim-s-rest
   - asset.face-of-the-unknown
 status: draft
-inventory:
-  - id: inventory.act-two-the-shape-of-someone-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -42,7 +39,20 @@ provenance:
 
 ## GM Preparation and Production Layout
 
-Prepare twelve distinct Form prompts with matching tokens; use the owning creature's package names and abilities. Select the six used in the rite without changing what the participants said. The proposed physical kit uses six single-square outer plinths, a seventh central Face plinth, and a creature display with three visible Form slots. A reflective blank Face is optional; a plain mask card works. Do not add powers because a miniature has an extra horn or limb.
+Prepare twelve distinct Form prompts with matching tokens; use the owning creature's package names and abilities. Select the six used in the rite without changing what the participants said. Do not add powers because a miniature has an extra horn or limb.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Pilgrim's Ritual Floor]{#map.pilgrims-ritual-floor} on a 5-foot grid (80 × 80 feet), with the station zones marked.
+- PC tokens; a Large marker for the Shape, with a three-slot Form display beside it.
+- Seven single-square plinth markers (six outer, one central for the Face) and a Face marker; a plain mask card works.
+- The six station cards selected at the Thin Place (blank backs, flipped together at the authored transition) and six matching Totems.
+- Six Capture Strength markers and an active/Released marker for each Form.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** a reflective blank Face, a sculpted Shape miniature, printed floor art.
 
 For a first tabletop layout, use an 80-foot square with the Face at its center. Place the six outer station centers roughly 30 feet from it, distributed evenly around the room. Mark each station's control zone as a 15-foot square and preserve open routes between them. The central interaction zone is a 15-foot square around the Face. These are authored staging dimensions, not a universal Source radius; check bases, movement and sightlines before play. The :ref[ritual-floor map brief]{#map.pilgrims-ritual-floor} records the drawing specification.
 

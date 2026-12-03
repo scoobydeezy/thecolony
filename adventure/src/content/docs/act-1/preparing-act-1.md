@@ -7,96 +7,94 @@ readiness:
   status: compiled
 ---
 
-Act I needs a lived-in Colony, a relationship with Vara, and enough evidence for an informed but difficult decision at the Reading. Prepare situations that can change through play. The four suggested sessions are a pacing guide; an investigation can take more than one evening.
+This page covers the preparations and continuity particular to Act I; [Preparing and Running Sessions](/docs/running/preparing-and-running-sessions/) provides the general GM approach.
 
-Keep the [component inventory](/docs/act-1/components/) and [campaign record](/docs/act-1/campaign-record/) beside the scene pages. Assemble only the investigation kit the surviving Source and the Party's choice require. The mechanical references linked by each encounter remain the owners of creature abilities and Veiled procedures.
+Each encounter lists its own table components under **Table Components**, separating required play materials (maps, miniatures or tokens, trackers) from optional presentation. The narrative scenes need none. Individual scenes own their narration, encounter procedures, and outcomes.
 
-## Before the First Session
+## Before the Party Arrives
 
-- Confirm the actual PCs, their levels, and what the players already know. The current encounter work anticipates six PCs around level 12–13, possibly higher; it does not establish an advancement schedule. Review the combined opposition at that actual level before play, especially Duskwood and the Reading.
-- Read the Act I overview, the nine scene pages, the relevant NPC entries, and Veiled Encounters. Open the Source, Dispersal, Window, and containment references before Bad Maps. Prepare the selected Session 3 route before running it.
-- Establish the Party's actual mission briefing. The detailed UFO mission order is not supplied by this book; do not substitute an invented secret objective. The opening only requires the appointment with Perrik and the investigation premise already agreed with the players.
-- Pick one real PC interest that the Colony can answer: recordkeeping, caregiving, institutional duty, travel, or another established interest. Invite that character to engage; do not invent a forgotten relative or mandatory backstory connection.
-- Prepare Vara's map and three ordinary things she wants to ask about the world. Her interest in the Party comes before her usefulness to the plot. Read Uldren as a capable caretaker and Perrik as a capable administrator.
-- Create Session 1 in the app. Begin from the established campaign starting state; do not run a preparatory Colony Turn for Session 1.
+**Establish the assignment.** The Party needs a reason to investigate Aspis's disproportionate investment in the Colony and an appointment with :ref[Perrik Tallow]{#npc.perrik-tallow}. Adapt the briefing to the characters' established circumstances. A particular secret mission order or personal connection to the Colony is not required.
 
-## Let the Colony Become Familiar
+**Confirm the actual Party.** Review character levels, party size, capabilities, and available equipment. Several encounters were initially drafted around six level-12 characters; check the opposition against the group that will actually play, especially in *Duskwood* and *The Reading*. Act I does not assume a level-up.
 
-Use [Everyday Life and Traditions](/docs/setting/everyday-life/) as the owner of the customs. The scene details put them into practice; they do not establish secret origins. Choose one or two details the players can interact with in a session, then let the rest of the town get on with its work. A chair should give someone a place to sit before it suggests an absence.
+**Prepare people before revelations.** Give Perrik a real accounting problem to solve, Uldren ordinary duties of care, and Vara interests of her own. Have her bad map ready, along with a few questions she might ask about life beyond the Colony. Give at least one PC an opening based on an established interest rather than an invented secret backstory connection. Vara should be enjoyable company before the Party learns what her office costs.
 
-Give a returning place a returning person or task. Ask who took over the delivery, whether the repaired step is usable, or what happened to the bread left at the hearth. Use the actual Colony Turn and played consequences. If the street was damaged, its next appearance cannot quietly restore the original cheerful setup. Equally, a terrible event does not erase the neighbours' humour, skill or interest in tomorrow's work.
+**Establish the campaign's starting state.** Create the opening session in the application without running a Colony Turn first. From the second actual session onward, run one Turn before play, after recording the previous session's consequences. Session boundaries do not advance fictional time or end an unfinished scene.
 
-### Introductions to Carry Forward
+### A Forgotten Connection
 
-The details below are openings for play, not a checklist to perform. Keep the character and faction entries as the owners of motives and knowledge.
+:::secret
+Before play, identify one PC whose established backstory has room for a sibling they cannot remember.
 
-| Introduction | What the players can see | What can return later |
+At some point in the past, that sibling left home, traveled independently to the Colony, and eventually became a Keeper. They completed the Reading before Marek Cairn and were Forgotten.
+
+The PC has no memory of their sibling's existence and need never have visited or heard of the Colony.
+
+Establish the sibling's name, their approximate history, and a few details of the relationship that once existed. These might survive in an inexplicable family possession, a familiar habit, a document, or an emotional association the PC cannot explain.
+
+Do not contradict established character history or dictate how the PC must feel upon learning the truth. Leave room for the player to help give the recovered relationship its meaning.
+
+Throughout Act I, Vara should take a particular interest in this PC. She may give them her first nickname, seek out their opinion, or gravitate toward them when uncertain. Let that attachment develop according to how the PC responds.
+
+The sibling's identity should not be revealed before the Reading. Their story becomes a recurring personal thread through Act II and may find its resolution during the final reconstruction.
+:::
+
+## Prepare by Story Stage
+
+| Stage | Have ready | Carry forward |
 |---|---|---|
-| Perrik and :ref[Aspis]{#faction.aspis} | His digressions stop when a delivery needs an answer; he helps and records the obligation. | The same clerks and records make :ref[fresh discrepancies]{#thread.pepe-sylvya} personal. Competent logistics still create leverage. |
-| :ref[Vara]{#npc.vara-cairn} | She keeps an incorrect mark alongside its correction, and tries to make herself useful before accepting care. | :ref[Bad Maps]{#thread.bad-maps} becomes a way to think, not a catchphrase; the Reading tests whether usefulness has consumed belonging. |
-| :ref[Uldren]{#npc.uldren-harthwright} and the Witnesses | He redirects a question to Vara and moves ceremony around a meal. | His practical care also prepares her for the rite. His response to her actual choice at the Reading grows from the same relationship. |
-| Gressa and the :ref[Fractured]{#faction.fractured} | An experienced merchant corrects change; a neighbour supplies food but cannot stay with her repeated question. | The :ref[toy]{#thread.the-cloth-toy} belongs to a person already encountered, not merely the victim introduced to start combat. |
-| Kivren and the :ref[Shattered]{#faction.shattered} | The pale patch, carefully folded wrapping, absorbed curiosity and quick look toward an exit. | Recognition at :ref[the Broken Bell]{#thread.the-reckoning-is-coming}; insight and responsibility remain together. Do not reveal the faction badge before it is known. |
-| Kelda and Serevan | She makes the doorway safe and records rescue accurately. He attends to an injury before setting the terms. | Two different loyalties within :ref[the Order]{#faction.order-of-theia}; operational competence is not the same as knowledge of the concealed ritual. |
-| Celia and :ref[the Witnesses]{#faction.witnesses} | She saves the wrapping's provenance and shares unremarked domestic habits with Uldren, if he is present. | Their care for people and belongings can preserve a life in pieces. Records need context; preservation does not settle what the living should do. |
-| Veyra, Nix and :ref[EGRESS]{#faction.egress-institute} | Relief is demonstrable; the next measurement takes priority. Nix rejects bad inference but keeps the boundary closed. | Later confinement feels like an extension of established habits, not a sudden betrayal by previously uncomplicated helpers. |
-| Tarn and :ref[the Cult]{#faction.cult-of-the-unknown} | Supplies and a guest room are ready; he listens to an experience without mystifying a claw mark. | Hospitality and voluntary risk prepare the ground for later questions about receiving, defining and keeping a guest. No early explanation of the Face is needed. |
-| Miriel, Julian and :ref[Dawn]{#faction.dawn-assembly} | A resident gets an unfinished repair put back on the list; a promise becomes both useful work and public credit. | The revised Charter and Dawn's practical successes matter before its bid to govern. The :ref[older revolutionary story]{#thread.the-dusk-of-the-dawn} remains unrevealed. |
+| **The Calling and House of Abiding** | Perrik's contradictory records; the public celebration; Vara's map and questions; Uldren's household routines. | The Party's first impression of the Colony and Vara's **Inclusion** Trust opportunity. |
+| **Bad Maps and Prisoners** | The street layout, Gressa, the cloth toy, the manifestation, Source defenses, Dispersal and Reconstruction rules; the Order's response and Vara's compass. | The toy's actual fate, Gressa's condition, what the Party learned, and Vara's **Confidence** Trust opportunity. |
+| **The Incursion Investigation** | Only the investigation kits supported by the current Source state and the Party's choices; Vara's renewed request to participate. | Evidence actually recovered, new relationships, and **Continued Participation** Trust. |
+| **An Opportunity** | Dawn's protest plan, Serevan's competing offer, practical routes to the Ritual Chamber, and consequences of the Party's approach. | Access arrangements, faction commitments, and the fourth Trust opportunity: **Respect for Vara's Agency**. |
+| **The Reading** | The Ritual Chamber, opposition, the Book's handling rules, the ritual and Appeal procedures, and both possible aftermaths. | Whether the Reading completes, whether Vara chooses to stop or is stopped against her wishes, and the state of the Colony afterward. |
 
-### Speech Without a Lecture
+These stages are narrative developments, **not scheduled sessions**. Prepare the next stage when play approaches it. Don't require a new session to move the story forward, or end an unfinished investigation because a suggested pacing slot has passed.
 
-Use a phrase because someone needs to offer a seat, pass on a possession, or say goodbye. “That one's for visitors,” “It came to the house,” and “Leave it by the hearth” can do ordinary conversational work. “The light remains” can be a quick farewell well before it accompanies the descent to the chamber. People need not explain a saying unless asked, and they need not all use the same wording.
+## Let Vara Be Part of the Adventure
 
-Let citizens differ in patience, faith and enthusiasm. A neighbour can welcome Vara's Calling while worrying about a late delivery. A clerk may find the Party's persistent questions rude without being a conspirator. A person who helps Gressa may still avoid her distress. These differences make a shared culture feel inhabited.
+Vara's curiosity about maps and the wider world gives the Party a relationship with her beyond the Reading. She wants to contribute, ask questions, and take risks that concern her own future. Uldren's care is genuine; so is his difficulty separating her welfare from the ceremony he is preparing her to undertake.
 
-If the players ask, answer plainly according to the speaker's knowledge; subtle presentation is not deliberate obscurity. Do not turn every familiar object into a Source, every custom into a puzzle, or every uncertain memory into proof of a particular missing person. The compass's significance and :ref[Marek's identity]{#thread.the-missing-father} still require evidence. Citizens who do not know what the Reading does cannot explain it through an unnaturally knowing proverb.
+**Vara Trust is one score, from 0 to 4.** It records four opportunities in Act I: Inclusion, Confidence, Continued Participation, and Respect for Her Agency. The final point may be earned during *An Opportunity* while Vara is absent. It measures the Party's demonstrated respect for her judgment, not information she has somehow overheard.
 
-### Remember Only What Was Played
+The first opportunity remains decisive: refusing Vara's initial request to accompany the Party locks Trust at 0 for the remainder of Act I. Later refusal to include her does not erase Trust already earned, and each opportunity can award its point only once. The [Act I overview](/docs/act-1/) defines the opportunities; :ref[The Reading]{#encounter.the-reading} owns the Appeal mechanics.
 
-Keep two or three details the Party noticed: the person, the gesture or phrase, and its actual circumstances. Reuse one when circumstances change. Do not force an unvisited investigation's introduction into another NPC's mouth to complete the table above. The GM can prepare later introductions for skipped factions when the Party actually encounters them.
+**Trust is not control.** It gives Vara a reason to take the Party's appeal seriously. She may still sincerely choose to complete the Reading. Persuading her to stop and preventing her against her wishes are different outcomes; prepare to honor that distinction.
 
-At the Reading, reuse established habits instead of announcing what each character represents. Uldren's preparations, Kelda's clear exit, Serevan's quiet attention, and Vara's lost humour can carry the scene. Afterward, let the Colony's ordinary work continue under the actual outcome. That continuity can hold both hope and loss without an explanatory speech.
+## Make the First Incursion Understandable
 
-## The Session Planning Card
+*Bad Maps* is the Party's first practical lesson in the Veiled. Before running it, understand the difference between the **manifestation**, the **cloth toy as Source**, and the **relationship that activates it**. Have the creature profile and the Source's Class, Ward, Backlash, Incursion Trigger, Reconstruction Condition, and Dispersal procedure at hand. Know what the Party can actually do during the Stabilization Window and how the Order can contain an exposed Source.
 
-Answer these questions in a few sentences before each session. They adapt the GM Design Guide's planning sections.
+Make Gressa and the street real before the danger begins. The manifestation should interrupt a place where people were already living and working, not arrive in an empty arena built for a combat demonstration. When the Order responds, show why people trust its protection.
 
-| Question | Preparation to bring to the table |
-|---|---|
-| What changed? | Last session's direct consequences and this session's published Colony Turn; distinguish public developments from secret ones. |
-| Which faction operation matters here? | One visible consequence, the person pursuing it, and what the Party could actually change. Other factions continue without needing a scene. |
-| What assumption may be challenged? | The present explanation, observable contrary evidence, and a better question it creates. |
-| What should return or escalate? | One person, object, promise, custom, or unanswered question the players already recognize. |
-| What meaningful decision is available? | Two or more real approaches, what each protects, and the immediate cost of refusal or delay. |
-| Why might people fight now? | Their practical objectives, exits, and grounds to stop fighting. Do not add a combat merely to fill a session quota. |
-| Whose character gets an opening? | A concrete invitation tied to an established PC value or capability, with room to decline. |
-| How can the Colony be different afterward? | A relationship, custody decision, fact learned, promise made, or live-state change to record. |
+What the Party does to the toy matters beyond the encounter. If it remains the intact Source, :ref[A Life]{#encounter.a-life} is available through the Witnesses. If the toy Ruptures and its Weight passes into Gressa, :ref[Containment]{#encounter.containment} offers the EGRESS investigation. :ref[Duskwood]{#encounter.duskwood} remains available in either case. The Party may follow more than one lead, but none is a compulsory stop, and later scenes must respect what actually happened to the Source.
 
-Check the five spotlights: **faction, combat, mystery, world, and player character**. They are design goals, not five mandatory scenes. An ordinary meal, a repaired toy, or a clerk carefully preserving a receipt can establish the world more effectively than another speech.
+The Duskwood's dangers are **not Veiled manifestations**. Preserve that contrast; it is part of what makes the Colony's official explanation questionable.
 
-Before a revelation, check that the Party has experienced its smaller form, can recognize the evidence, and has a question it answers. Permit an early correct inference. The desired late understanding of the Keeper system is pacing, not a reason to deny what the characters have discovered.
+## Give the Colony a Life Between Clues
 
-## Running the Colony Turn in the App
+Choose a few ordinary details from [Everyday Life and Traditions](/docs/setting/everyday-life/): a guest offered the open chair, a second portion set aside, a worker finishing somebody else's task. Let those details accomplish something useful before they suggest an absence.
 
-Use the [Introduction’s app checklist](/docs/running/colony-turn/#running-the-turn-in-the-application) before each actual session from Session 2 onward. It covers recording direct outcomes, creating the next session, reviewing and confirming the Turn, and resolving deferred tasks. Keep Vara’s Trust, confidence, and Agency Stance in the [Campaign Record](/docs/act-1/campaign-record/); these are encounter notes rather than faction statistics.
+Return to the people and places the Party has noticed. A repaired doorway, an unfinished delivery, or a familiar greeting can show how the Colony responds to events. Don't arrange for every faction leader to appear in Act I merely because the cast is large. Introduce the people whose work intersects with the Party's actual investigation; later scenes can establish the rest.
 
-## Pack by Session
+Most residents do not know the hidden truth of the Reading or the Veiled. Answer questions according to what each speaker knows. Their explanations can be sincere and incomplete without being deliberately cryptic.
 
-| Suggested session | Open pages and kit | Decision to carry forward |
-|---|---|---|
-| 1: Calling | The Calling, House of Abiding; records, bad map, Vara/Uldren portraits or tokens | Inclusion, Trust lock if refused, unanswered accounting questions |
-| 2: Bad Maps | Run the Colony Turn first; street kit, Baby and Source rules, Prisoners, compass | Actual vessel and custodian, Gressa's condition, confidence choice, investigation invitation |
-| 3: Investigation | Run the Colony Turn first; one chosen route kit, An Opportunity | Truth actually learned, continued participation, Agency Stance, faction commitment and access plan |
-| 4: Reading | Run the Colony Turn first; chamber kit, all five combat profiles, Book and Resolve trackers | Completion or prevention; Vara's choice; survivors, custody, and the correct Morning After branch |
+## Before the Reading
 
-If the players visit several investigations, preserve their chronology and the actual preparations for the Reading. Award each Trust opportunity once. A second investigation is not a second chance to earn the same point.
+Review the Party's actual knowledge, relationships, and preparations. It should have enough evidence to understand why the Reading is dangerous and why reasonable people believe it necessary; it need not know the Colony's entire history.
 
-## Close the Session
+Check **Vara Trust (0–4)**. Confirm what Vara herself has said and chosen, not just what other people want for her. Prepare Dawn's and the Order's responses according to the access arrangement the Party actually made, including any credible alternative approach.
 
-Record what changed, which operation was attempted or opposed, the question answered, the new assumption challenged, and the continuing consequence. Update the campaign record before the next Turn. Record both **what is true** and **what the characters know**; they diverge sharply if the Reading succeeds.
+Read the :ref[Reading encounter]{#encounter.the-reading} for its ritual clock, Resolve and Appeal procedures, opposition, and the Book's special handling. Prepare the consequences of both branches without deciding which one the players should produce.
 
-Check which promise still needs a payoff. If the Party skips Evin's reconstruction, his adult life remains a thread, not a solved encounter. If it keeps Vara alive against her wishes, her disagreement remains a relationship, not a failed persuasion roll to erase between sessions.
+## After Each Session—and After the Act
+
+Record direct changes in the application before the next Colony Turn, and keep anything the application doesn't hold in your own notes. Focus on what will affect later play: Vara's Trust and expressed intentions; the toy's current Vessel and Gressa's fate; evidence actually recovered; injuries, custody, agreements, and faction relationships.
+
+After the Reading, distinguish **what happened** from **what the characters remember**. If Vara is Forgotten, the players retain their experience of Act I but their characters do not retain an intact recollection of her. If she survives, preserve whether the Party respected her decision or overruled it. Neither outcome erases the relationships and obligations created along the way.
+
+The act has done its job if the Colony is a place the Party understands well enough to care about, and Vara is a person whose choice matters—regardless of how many sessions it took to get there.
 
 :::design
-Production pass, 2026-11-29. Planning derives from GM Design Guide; app instructions checked against Sessions and ColonyTurnCard components. New narration and staging are authored connective material. Evidence and chat-retrieval limits are recorded in sources/act-one-production.yaml. This is a prepared first pass, not a playtest claim.
+Act-specific preparation consolidated from :cite[GM Design Guide]{doc=gm-design-guide}, :cite[Campaign Outline — Act I]{doc=campaign-outline anchor=act-i--the-secret}, and the earlier session-planning checklist. Prepares by narrative stage, including the **Incursion Investigation**, and uses **Vara Trust 0–4**. General session planning and application workflows remain with their Introduction pages; detailed encounter procedures and table components remain with their owners. Live campaign state belongs in the application or the GM's own notes. Encounter balancing and any unfinished Duskwood opposition are production tasks, not rules established here.
 :::

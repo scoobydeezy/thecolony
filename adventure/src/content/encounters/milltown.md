@@ -20,9 +20,6 @@ links:
   - location.milltown
   - asset.assembly-hall
 status: draft
-inventory:
-  - id: inventory.act-three-milltown-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -42,6 +39,17 @@ provenance:
 ## GM Preparation and Rescue Faces
 
 Assemble the exact sixteen-tile board, eighteen-card Flood Deck, nine-step Warden strip, three barriers and three debris pieces below. Test front/back orientation and the physical doorway/interior distinction on each shelter. Use the current hazard owners for PF2e values; older simulation assumptions are not a substitute.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Milltown Rescue Board]{#map.milltown-rescue-board}: sixteen 25-foot tiles (twelve reversible, four fixed shelters) of five-by-five squares, with north printed on both sides and the southern loss boundary marked.
+- PC tokens; six civilian tokens with Floating and Submerged sides; three debris pieces; three shaped barriers.
+- The eighteen-card Flood Deck, the nine-step Warden strip, two d4, and rescued/lost area markers.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** printed tile art, sculpted debris and barriers.
 
 Give civilian tokens A–F one ordinary identifying detail each: an apron, a bundled coat, a tool belt, a delivery satchel, a basket handle, a bright scarf. Use established residents where available. These details give players people to refer to without changing starting positions or inventing six new campaign biographies.
 

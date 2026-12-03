@@ -8,7 +8,7 @@ function: "Identity: Relationship"
 synopsis: >-
   The Witnesses begin with an almost boring tour of the Hall's archival and quarantine procedures. During ordinary processing, the newly arrived cloth toy is placed near a childhood object from the same forgotten life, and the two begin reconstructing it: an Infant and a Child manifest first. Finding the Child brings an archived bow into the active network, and an Adult manifests, hostile. Violence creates safety but does not resolve it. The Caretaker recognizes one continuous life in the matching initials, then uses the Ledger to identify a fourth Source, a shaving case, which the Party deliberately brings into the resonance. The exaggerated reconstructions collapse into one ordinary person, and restoring his true relationship to his mother ends the encounter. The Ledger cannot recover his name, but it proves that the infant was only one piece of an entire life.
 part: part.act-1
-chapter: session-3-investigations
+chapter: incursion-investigations
 order: 1
 route: Witnesses
 leadsTo:
@@ -24,9 +24,6 @@ links:
 status: draft
 readiness:
   status: compiled
-inventory:
-  - id: inventory.act-one-a-life-kit
-    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 3 — Dusk > Witness Route — A Life
@@ -46,7 +43,19 @@ Run this route if the toy remains a Source and the Party brings it to the Witnes
 
 ## GM Preparation and Arrival
 
-**Pack:** [M2 Hall and P5 evidence](/docs/act-1/components/), all four Echo profiles, the four Source cards, and the Child/Infant/arrow trackers. Put the initials on the actual object cards. Keep the full name **Evin Peakwalker** on the GM side. The Ledger corroborates a life without supplying its erased Name.
+**Pack:** the components below and all four Echo profiles. Keep the full name **Evin Peakwalker** on the GM side. The Ledger corroborates a life without supplying its erased Name.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Hall of Remembrance Floor]{#map.hall-of-remembrance-floor} map on a 5-foot grid (80 × 60 feet), drawn or printed.
+- PC tokens; tokens for Celia and her assistant; four Echo markers (Infant, Child, Adult, and Keeper, held back until Coherence).
+- Four Source cards: the cloth toy, the hobby horse, the bow and the shaving case. The last three carry the **E.P.** initials on their player side, and no other name.
+- A Baby carrier marker, **You're Not Mommy** condition markers, one comfort-cooldown note per PC, a Child game-state and count marker, and up to two Returning Arrow tokens.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** a printed or illustrated Hall, sculpted Echo miniatures, a physical hobby horse, bow or shaving case in place of the cards.
 
 Celia wants every object to retain its relationships and circumstances, even when she cannot recover its owner. She fears losing or misidentifying the evidence that someone mattered. Her instinct is to make that evidence safe and carefully recorded; what the living should be able to do with it does not always receive the same attention. Her response to contrary evidence is investigation, not wounded professional pride. Give the Party a short ordinary tour before the accident: an intake number, a storage decision, a repaired object kept because its repair matters.
 
@@ -56,7 +65,7 @@ The Hall is busy with small acts of care. Someone folds tissue around a cracked 
 Celia lifts an object card without touching the object beside it. “Oh, do take your time. Just leave things where they are, please.” She turns the card toward you. “We know where this was found. We're still trying to find out who misses it.”
 :::
 
-Let the players inspect the twelve ordinary exhibits using their display labels. Do not turn the tour into the later Spider puzzle. If someone asks about a specific object, answer what its first-visit label supports and keep the inquiry in the campaign record.
+Let the players inspect the twelve ordinary exhibits using their display labels. Do not turn the tour into the later Spider puzzle. If someone asks about a specific object, answer what its first-visit label supports and note the inquiry for later.
 
 ### Two Kinds of Care
 
@@ -87,7 +96,7 @@ Four objects ultimately participate:
 - The **Infant** is recognizably the same baby as the enormous *Bad Maps* reconstruction, now Tiny rather than Huge. Its cry, dependence, and gestures provide the continuity.
 - The **Child** is an uncanny goblin-centaur hybrid, as though the child who played at being a horse has become the horse. It giggles and treats everything as a game. The hobby horse is a physical archival Source, not an abstract clue.
 - The **Adult** is an absurdly capable archer, with four arms and two longbows. The historical fact was skill with a bow; the false conclusion is that no normal body could have been so skilled.
-- Place real, separately identifiable **E.P.** markings on the hobby horse, bow, and shaving case props or clue cards. The repeated initials are evidence, not a required skill check or the answer by themselves.
+- Place real, separately identifiable **E.P.** markings on the hobby horse, bow, and shaving case Source cards. The repeated initials are evidence, not a required skill check or the answer by themselves.
 - Use a **Baby carrier marker**, **You're Not Mommy** condition markers, a **Child game-state/countdown** marker, and up to **two Returning Arrow** tokens. These make the encounter legible without tracking hidden locations.
 
 ### General Flow

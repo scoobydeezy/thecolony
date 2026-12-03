@@ -39,9 +39,6 @@ variants:
     synopsis: >-
       The eclipse reaches Totality and stops. The Book has rejected Vara's resumed attempt; she is not Forgotten. Five simultaneous fronts now open in the Colony actually established by play.
 status: draft
-inventory:
-  - id: inventory.act-three-totality-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -70,7 +67,16 @@ The Party’s distributed reconstruction of Vara has reopened the closed inherit
 
 ## GM Preparation and First Reports
 
-Put five front cards on the table, initially recording only information available to the Party. Behind the screen, note each relevant Asset's current condition, the operation and champion actually present, the announced deadline, and the consequence if no response arrives. Use the [front worksheet](/docs/act-3/campaign-record/) rather than five independent pressure tracks.
+Put five front cards on the table, initially recording only information available to the Party. Behind the screen, note each relevant Asset's current condition, the operation and champion actually present, the announced deadline, and the consequence if no response arrives. Track the five fronts together rather than as five independent pressure tracks.
+
+### Table Components
+
+**Required play materials:**
+
+- Five front cards: Sunny, The Breach, Milltown, The Tangled Web and The Open Door, each showing only what the Party knows.
+- A delegate roster, so the same people are not committed to incompatible operations.
+
+**Optional presentation:** a printed Colony overview map for placing the front cards.
 
 :::read-aloud
 The shadow stops. For a few breaths the city seems to be waiting for the next thing to happen. Then a bell sounds from Old Town. Another warning comes from the direction of the Institute. Nearer at hand, someone calls for help by name.

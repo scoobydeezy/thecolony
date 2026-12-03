@@ -29,8 +29,6 @@ readiness:
 inventory:
   - id: inventory.book-of-names-prop
     note: The countdown. Turn one page per Read a Name-Page.
-  - id: inventory.act-one-the-reading-kit
-    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 4 — Eclipse
@@ -52,9 +50,21 @@ The Order does not need to defeat the Party. It needs the Reading to finish.
 
 ## GM Preparation
 
-**Pack:** [M5 chamber and P7 Book](/docs/act-1/components/), all five supporting combat profiles, six principal NPC/guard tokens, the Resolve counters, one Appeal marker per PC, and the [Reading worksheet](/docs/act-1/campaign-record/#reading-worksheet). Check both possible Morning After branches before play. Put only player-safe evidence on the table.
+**Pack:** the components below and all five supporting combat profiles. Check both possible Morning After branches before play. Put only player-safe evidence on the table.
 
-Calculate Trust, the lock, Agency Stance, Appeal DC and starting Resolve before initiative. Recover one specific shared moment from the campaign record for Vara to recognize. List one distinct reason to continue for each Resolve point; for a larger party, add reasons grounded in her actual experience rather than repetitions of “duty.”
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Ritual Chamber Floor]{#map.ritual-chamber-floor} map on a 5-foot grid (100-foot nave, 80-foot cross arm), drawn or printed.
+- PC tokens; tokens for Vara, Uldren, Serevan and Kelda, and two Order Chamber Guard markers.
+- A 12-page Book clock: the :ref[Book of Names prop]{#inventory.book-of-names-prop}, or twelve numbered cards. Keep a separate count of pages since the start of Vara's current turn.
+- Resolve counters (three for six PCs; calculate the actual number below) and one Appeal marker per PC.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** a bound Book with clear page boundaries, lighting, an eclipse wheel (atmosphere only, not a second countdown).
+
+Calculate Trust, the lock, Appeal DC and starting Resolve before initiative. Recall one specific shared moment from play for Vara to recognize. List one distinct reason to continue for each Resolve point; for a larger party, add reasons grounded in her actual experience rather than repetitions of “duty.”
 
 Confirm where the access plan lets the Party stand and whether the rite has begun. Use the map brief's front-pew observation position for a timely, unopposed arrival. A late arrival retains elapsed pages; an early arrival creates room to speak before the clock. Do not start three pages ahead merely to punish a conversation the GM invited.
 
@@ -116,28 +126,20 @@ If the Reading has begun:
 
 Resolve the relationship history from earlier in Act I before rolling initiative.
 
-**Vara Trust (0–3)** is earned through three choices. Add 1 for each that happened:
+**Vara Trust (0–4)** is earned through four opportunities (see the [Act I overview](/docs/act-1/#varas-trust)). Add 1 for each that happened:
 
-1. The Party allowed Vara to accompany the first investigation after meeting her.
-2. The Party recognized that her unexplained compass might matter, and deliberately kept her confidence when Serevan asked about suspicious objects.
-3. The Party again allowed Vara to accompany the Session 3 investigation after the danger was known.
+1. **Inclusion:** the Party allowed Vara to accompany the first investigation after meeting her.
+2. **Confidence:** the Party recognized that her unexplained compass might matter, and deliberately kept her confidence when Serevan asked about suspicious objects.
+3. **Continued participation:** the Party again allowed Vara to accompany the Incursion Investigation after the danger was known.
+4. **Respecting her agency:** at An Opportunity, with Vara absent, the Party affirmed that she must remain the decision-maker.
 
 If the Party refused Vara's first request to accompany them, **Trust is locked at 0** for this encounter.
 
-**Agency Stance** comes from Darkwing's Dawn conversation while Vara was absent:
+> **Appeal DC = 40 − (2 × Trust)**
 
-- **Agency-supportive:** −2 to the Appeal DC.
-- **Unresolved or procedural:** no modifier.
-- **Agency-denying:** +2 to the Appeal DC.
-
-> **Appeal DC = 40 − (2 × Trust) + Agency Stance**
-
-| Trust | Supportive | Neutral | Denying |
-|---:|---:|---:|---:|
-| 0 | 38 | 40 | 42 |
-| 1 | 36 | 38 | 40 |
-| 2 | 34 | 36 | 38 |
-| 3 | **32** | 34 | 36 |
+| Trust | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| Appeal DC | 40 | 38 | 36 | 34 | **32** |
 
 ## Vara's Resolve
 
@@ -157,7 +159,7 @@ When Resolve drops, narrate which reason the argument has shaken.
 
 ::clock[Book of Names: ritual pages]{segments=12 note="Vara normally reads three pages a round, about four rounds in all. She can never advance more than four pages between the start of one of her turns and the start of her next."}
 
-Use the physical :ref[Book of Names prop]{#inventory.book-of-names-prop}. Each time Vara successfully reads a Name-Page, turn one page. Pages already read never come back.
+Use the Book clock: the :ref[Book of Names prop]{#inventory.book-of-names-prop} or twelve numbered cards. Each time Vara successfully reads a Name-Page, turn one page. Pages already read never come back.
 
 The twelfth page ends the inherited names and holds the space where Vara writes **Varenya Cairn**. Completing it ends the Reading immediately.
 
@@ -167,7 +169,7 @@ The four-page ceiling exists mainly for the free page a critically failed Appeal
 
 Before the first contested action, explain the practical choices: appeal to Vara, interrupt her ability to read, or make space to do either. Explain the two-action Appeal and usual once-per-character limit. The players should not discover the action cost after spending their turn trying to speak.
 
-When a page is read, turn the prop and announce the completed count. Mark pages since the start of Vara's current turn separately; reset that count at the start of her next turn. A critical-failure free page uses the same four-page ceiling. Do not advance the Book for real-world discussion, long player speeches, GM rules lookup, or an atmospheric eclipse cue.
+When a page is read, turn the page and announce the completed count. Mark pages since the start of Vara's current turn separately; reset that count at the start of her next turn. A critical-failure free page uses the same four-page ceiling. Do not advance the Book for real-world discussion, long player speeches, GM rules lookup, or an atmospheric eclipse cue.
 
 Use these short cues **when the corresponding page count is reached**. They show the same clock; they do not cause additional advances or conditions.
 

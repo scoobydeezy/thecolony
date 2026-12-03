@@ -20,9 +20,6 @@ links:
   - asset.pilgrim-s-rest
   - asset.face-of-the-unknown
 status: draft
-inventory:
-  - id: inventory.act-two-the-thin-place-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -34,7 +31,17 @@ provenance:
 
 ## GM Preparation and Hospitality
 
-Prepare the twelve Form prompt choices from the Shape's mechanical entry, with six station cards and blank reverse sides ready for the participants' selections. Use matching icons or plain descriptive sketches; do not pretend unavailable earlier artwork has been reproduced. Keep the demonstration's ordinary object separate from the central Face.
+Prepare the components below from the Shape's mechanical entry. Do not pretend unavailable earlier artwork has been reproduced. Keep the demonstration's ordinary object separate from the central Face.
+
+### Table Components
+
+**Required play materials:**
+
+- Twelve Form prompt cards or tokens, one per Form in :ref[the Shape profile]{#creature.shape-of-someone}, with matching icons or plain descriptions.
+- Six station cards with blank backs for the participants' selections. They carry into :ref[The Shape of Someone]{#encounter.the-shape-of-someone}.
+- A Face marker (a plain mask card works) and a separate marker for the demonstration object.
+
+**Optional presentation:** illustrated artwork for the twelve Forms, a reflective blank mask for the Face.
 
 :::read-aloud
 There is clay drying beside a bowl of water, and charcoal dust on a folded cloth. A rough little carving stands beside a painting someone has worked on for years. At the center of the room rests a smooth, blank face. Maelyn makes room at the table before asking what brought you here.
@@ -46,7 +53,7 @@ If Tarn is present, he clears the approaches and checks who intends to participa
 
 As Maelyn reaches for another task, he puts a filled cup where she will find it. **“You could sit for five minutes. Just a fought.”** She can ask him to stay nearby rather than dismissing the concern. He makes room beside her, then returns his attention to the participants. Neither needs to announce what the other means to them.
 
-Run the calm demonstration before the invitation. Describe the object, attention, and resulting manifestation in that order. When participants choose artworks, write their exact interpretations on separate GM slips. Do not reward a particular philosophical phrase or change the selected package secretly to punish an imaginative answer.
+Run the calm demonstration before the invitation. Describe the object, attention, and resulting manifestation in that order. When participants choose artworks, note their exact interpretations. Do not reward a particular philosophical phrase or change the selected package secretly to punish an imaginative answer.
 
 **If they decline:** continue the conversation, show the archive's contradictions, and respect the decision. If they recognize the mechanism early, use the encounter's benign mastery route. **Record:** who participated, their actual words, what Maelyn observed, and custody or permission concerning the Face. A warm welcome does not transfer a Keystone.
 

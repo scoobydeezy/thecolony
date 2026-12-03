@@ -84,7 +84,7 @@ Before the session, ask:
 
 After play, ask which people or questions the players want to return to. Their answers help you choose which threads deserve attention next—not which conclusion they ought to reach.
 
-For the finale's payoff and continuity checklist, see [Narrative Payoffs and Continuity](/docs/act-3/campaign-record/#narrative-payoffs-and-continuity). For Act III's simultaneous crises and their shared outcome procedure, see :ref[Act III Front Outcomes]{#rule.act-three-fronts}.
+For the finale's payoff and continuity checklist, see [Narrative Payoffs and Continuity](/docs/act-3/preparing-act-3/#narrative-payoffs-and-continuity). For Act III's simultaneous crises and their shared outcome procedure, see :ref[Act III Front Outcomes]{#rule.act-three-fronts}.
 
 **Prepare what the Colony is doing. Let the Party decide what it means to intervene.**
 

@@ -32,9 +32,6 @@ variants:
     synopsis: >-
       The Party has had time to deeply pursue only some of the Manor's leads while every unvisited faction continued advancing its own goals. Vara remains both a political symbol and the living focal point of an interrupted ritual whose burden has not been resolved. The Order, Dawn, EGRESS, Witnesses, Shattered, and others act on incompatible ideas about what should happen to her and to the Colony. Their operations collide according to the goals the Party has helped or hindered, while Vara pursues her own priorities rather than waiting to become someone else's solution.
 status: draft
-inventory:
-  - id: inventory.act-two-the-confluence-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -44,7 +41,7 @@ provenance:
 
 ## GM Preparation and Assembly
 
-Use the [Act II campaign record](/docs/act-2/campaign-record/) to select the actual collision. Write one immediate demand, one concrete action already underway, and one thing each participating faction will not willingly surrender. Bring two or three spokespeople into focus; other institutions can act through orders, staff, or absences. Do not conjure every faction leader into one room regardless of campaign state.
+Use what the application and your own notes hold from Act II to select the actual collision. No map, miniatures or props are needed. Write one immediate demand, one concrete action already underway, and one thing each participating faction will not willingly surrender. Bring two or three spokespeople into focus; other institutions can act through orders, staff, or absences. Do not conjure every faction leader into one room regardless of campaign state.
 
 :::read-aloud
 Someone has covered the ordinary business on the Assembly's table with new papers. A messenger waits for a signature before leaving. Another has returned without the person they were sent to fetch. Outside, work is already being done in the names of decisions the room has not yet agreed to make.

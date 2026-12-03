@@ -20,9 +20,6 @@ links:
   - npc.sundara-cobb
   - asset.broken-bell
 status: draft
-inventory:
-  - id: inventory.act-three-sunny-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -41,7 +38,19 @@ provenance:
 
 ## GM Preparation and the Returning District
 
-Use the exact 24-by-30 cemetery prototype below, with the private grave-number key and chosen true grave fixed before play. Prepare four individual Sundara markers, one Troop representation, Tom, the whistle, and a separate grave-test ledger. Only add the six calibration Anchors if earned in Act II; preserve their actual Names and positions.
+Use the exact 24-by-30 cemetery prototype below, with the private grave-number key and chosen true grave fixed before play. Only add the six calibration Anchors if earned in Act II; preserve their actual Names and positions.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Old Town Cemetery]{#map.old-town-cemetery} board (24 × 30 squares, 71 stones), with the grave-number key and true grave on the GM side only.
+- PC tokens; Tom; four individual Sundara markers; one Troop marker.
+- Four return-slot counters, flare markers and a grave-test log.
+- Up to six Anchor markers, only for graves earned in Old Town.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** printed cemetery art, a recorded sound for the whistle (no player has to blow a shared prop).
 
 :::read-aloud
 The missing part of the wall is back. Its broken stone ends against an unbroken black surface, with no mortar joints and no reflected light. Beyond it, the bell keeps ringing. Figures move between the graves. Tom calls out, “Sunny,” and more than one head turns.

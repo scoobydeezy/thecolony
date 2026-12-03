@@ -15,7 +15,7 @@ planned:
   page:running/colony-turn: Part I · The Colony Turn
   page:running/preparing-and-running-sessions: Part I · Preparing and Running Sessions
   page:running/progression-and-rewards: Part I · Character Progression and Rewards
-  page:act-3/campaign-record: Part VI · Act III Campaign Record
+  page:act-3/preparing-act-3: Part VI · Preparing Act III
   page:setting/history: Part II · History of the Colony
   page:setting/geography: Part II · Geography and Districts
   page:setting/everyday-life: Part II · Everyday Life and Traditions
@@ -150,7 +150,7 @@ documents:
       lines: 117
       subheadings: 14
       home:
-        - page:act-3/campaign-record
+        - page:act-3/preparing-act-3
       basis: rule
       status: in-progress
       citedBy:
@@ -4002,7 +4002,7 @@ documents:
       lines: 23
       subheadings: 0
       home:
-        - page:act-3/campaign-record
+        - page:act-3/preparing-act-3
       basis: rule
       status: in-progress
       dependsOn:

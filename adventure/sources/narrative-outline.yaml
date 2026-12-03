@@ -36,14 +36,14 @@ chapters:
   - id: chapter.act-1
     title: Act I — The Secret
     sections:
-      - title: Arrival and the first Incursion
+      - title: Arrival
         arrangement: sequence
         items:
           - { id: event.the-calling, kind: event, title: The Calling, appId: eee24d85-55d2-4f79-8c79-d106bc5da92e }
           - { id: event.the-house-of-abiding, kind: event, title: The House of Abiding, appId: c4aff6ca-c9a3-48ce-af47-bbb397e9ca43 }
           - { id: encounter.bad-maps, kind: encounter, title: Bad Maps, appId: 07cda0c1-c1bc-44d2-a106-78a00b5ac20f }
           - { id: event.prisoners, kind: event, title: Prisoners, appId: d0b2e471-f2a7-4b36-a7fe-59f68063b7ac }
-      - title: Session 3 investigations
+      - title: Incursion Investigations
         arrangement: alternatives
         # Selected by current Source state and Darkwing's choices (Campaign Outline, Session 3).
         items:

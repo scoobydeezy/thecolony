@@ -21,9 +21,6 @@ links:
   - npc.tarn
   - asset.pilgrim-s-rest
 status: draft
-inventory:
-  - id: inventory.act-three-the-open-door-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -42,7 +39,17 @@ provenance:
 
 ## GM Preparation and Welcome
 
-Prepare the open doorway on a simple room sketch, Maelyn and Tarn if available, the Offering Chest, and one private influence note per PC. Reuse people, objects, food or rooms the Party actually encountered at the Rest. Choose each affected guest's real outside obligation before play; the Wound makes that obligation feel less urgent rather than erasing it.
+Prepare the components below. Reuse people, objects, food or rooms the Party actually encountered at the Rest. Choose each affected guest's real outside obligation before play; the Wound makes that obligation feel less urgent rather than erasing it.
+
+### Table Components
+
+**Required play materials:**
+
+- A simple sketch of the Rest's room with its open doorway. No maze or locked door.
+- PC tokens; Maelyn and Tarn if available; guest markers.
+- An Offering Chest marker, offering and refusal cards, and one private influence-state note per PC. A card can stand in for a PC's personal object.
+
+**Optional presentation:** printed inn art, a physical chest.
 
 :::read-aloud
 The door stands open. Inside, someone moves along a bench to make room. Cups are being passed from hand to hand. A shape too tall for its chair bends carefully around the table, listening to a story. Maelyn sees you and reaches for another place setting.

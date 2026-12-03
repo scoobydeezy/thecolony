@@ -32,9 +32,6 @@ variants:
     synopsis: >-
       Vara completed her second attempt while the Party was in the Assembly with the factions, and the Book rejected it: Vara remains present and the eclipse does not move. The Observer’s full reveal follows that onset before Act III begins.
 status: draft
-inventory:
-  - id: inventory.act-three-eclipse-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -51,7 +48,7 @@ provenance:
 
 ## GM Preparation and Street-Level Opening
 
-Choose one location or working relationship the players actually know, one visible emergency on their route, and one destination they can reach. Carry forward the Confluence's custody and the Observer's branch timing. Do not replay the eclipse's onset as a new event.
+Choose one location or working relationship the players actually know, one visible emergency on their route, and one destination they can reach. Carry forward the Confluence's custody and the Observer's branch timing. Do not replay the eclipse's onset as a new event. No map, miniatures or props are needed.
 
 :::read-aloud
 The light has been thinning while people work. Now someone stops with a shutter half closed. Farther down the street, two neighbors try to agree where a doorway used to be. A handcart keeps moving between them, its owner asking them to make room.
@@ -61,7 +58,7 @@ Let practical choices happen before the citywide briefing: help a person cross, 
 
 Living Vara can state what happened at the Book and what she intends next. A reconstructed Vara can express a surviving relationship without becoming ordinarily alive. In either case, avoid a speech that declares the Party's branch morally correct. If others discuss her as though she is absent, she can interrupt: **“I'm here. Ask me.”** Then let her answer the actual proposal. Fear makes her quiet and direct; it does not turn her into a spokesperson for the campaign's philosophy.
 
-**Record:** present locations, people protected, interrupted operations, active Sources or changed custody, and the Party's immediate destination. Use the [Act III campaign record](/docs/act-3/campaign-record/); do not start a new round of offscreen faction draws during the street scene.
+**Record:** present locations, people protected, interrupted operations, active Sources or changed custody, and the Party's immediate destination. Record them in the application or your own notes; do not start a new round of offscreen faction draws during the street scene.
 
 ## Opening State
 

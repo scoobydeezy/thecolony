@@ -41,9 +41,6 @@ variants:
       - npc.vara-cairn
       - npc.orlombuthalde-nix
 status: draft
-inventory:
-  - id: inventory.act-two-playing-for-keeps-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -63,6 +60,18 @@ provenance:
 ## GM Preparation and Experiment Brief
 
 Prepare a public Vault board and an identical GM board. The public board shows the Core, sectors, terminals and known corridor states; the GM copy tracks the unseen Occlusion. Print the :ref[comparison catalog]{#handout.vault-comparison-catalog}. Select the hidden subject solely from the chosen OCC record's fixed GM key. Do not choose a different answer to reward or defeat a deduction.
+
+### Table Components
+
+**Required play materials:**
+
+- Two copies of the :ref[Engram Vault Board]{#map.engram-vault-board}: a public board showing the Core, sectors, terminals and known corridor states, and a GM board that tracks the hidden Occlusion.
+- PC tokens and markers for the available EGRESS staff; the Occlusion's marker stays on the GM board until sighted.
+- Six sector capacity tracks, six sets of five endpoint request markers, one active-channel marker and one validated marker.
+- Eighteen candidate cards or catalog rows, and the comparison catalog handout.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** printed Vault art, a sculpted Occlusion miniature.
 
 Use :ref[the Vault map brief]{#map.engram-vault-board} to construct its topology. For a first grid drawing, make each outer sector a 20-foot square and each corridor section 30 feet long, with bends where needed to preserve the connections. Mark length along every connection; crossings without a junction do not connect. PCs use those actual lengths and ordinary movement, while Stalk uses the authored route sections. Confirm these staging distances against the Party before play.
 

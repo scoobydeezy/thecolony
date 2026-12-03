@@ -59,7 +59,7 @@ For an ordinary journey, establish where the Party is going and what it passes a
 
 When a pursuit, deadline, or encounter makes distance important, use the relevant map to establish routes, scale, sightlines, and access before the players commit to a plan. A location's district membership does not determine travel time, and two institutions connected by history are not necessarily next-door neighbors.
 
-The city's overview map helps establish its general shape. Individual encounter maps govern tactical movement and placement; do not infer precise citywide travel times from their dimensions. Act I's [map and component inventory](/docs/act-1/components/) identifies the local layouts needed for its encounters.
+The city's overview map helps establish its general shape. Individual encounter maps govern tactical movement and placement; do not infer precise citywide travel times from their dimensions. Each encounter names the map it needs under **Table Components**.
 
 ## Location Directory
 

@@ -18,9 +18,6 @@ links:
   - npc.celia-harthwright
   - asset.ledger
 status: draft
-inventory:
-  - id: inventory.act-two-witness-me-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -37,7 +34,19 @@ provenance:
 
 ## GM Preparation and Room Handling
 
-Prepare the 22 topology cards, one master Hearth diagram with six thresholds, six object cards, the slate, and a two-way connection ledger. Label the sixteen Hearth variants conspicuously. A repeated room keeps its established variant, objects, and exits; the draw procedure discovers a fixed topology rather than revising it to create drama.
+Prepare the components below, labelling the sixteen Hearth variants conspicuously.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Veiled House Hearth]{#map.veiled-house-hearth}: one master Hearth diagram with six thresholds and a central working area, kept accessible in every variant.
+- PC tokens; a Keeper marker and a manifestation/Class tracker.
+- Twenty-two topology cards: sixteen Hearth variants and six waypoints.
+- Six object cards or tokens (knocker, slippers, hat stand, picture, bell and key board), a six-slot Hearth sheet, the slate (a paper card with replaceable messages), and a two-way connection ledger. Keep historical Context on a separate sheet.
+- The :ref[waypoint observations]{#handout.house-waypoint-observations} handout, released room by room.
+
+**Optional presentation:** dressed room tiles for the Hearth variants, physical object miniatures. A repeated room keeps its established variant, objects, and exits; the draw procedure discovers a fixed topology rather than revising it to create drama.
 
 Before rupture, draw the actual Parlor-to-South connection in view. If the knocker is removed:
 

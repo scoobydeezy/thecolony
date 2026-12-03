@@ -41,9 +41,6 @@ variants:
       - npc.serevan-ilvar
       - npc.julian-arrett
 status: draft
-inventory:
-  - id: inventory.act-two-the-morning-after-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -53,7 +50,7 @@ provenance:
 
 ## GM Preparation and Performance
 
-Carry forward the Reading record before choosing an opening. Have one actual possession, unfinished task, or shared habit from Act I ready; do not manufacture a close relationship the players never formed. Give the morning room to breathe before offering the Manor lead.
+Carry forward the Reading's outcome before choosing an opening. No map, miniatures or props are needed. Have one actual possession, unfinished task, or shared habit from Act I ready; do not manufacture a close relationship the players never formed. Give the morning room to breathe before offering the Manor lead.
 
 ::::branch{when=path.the-reading-is-stopped}
 :::read-aloud

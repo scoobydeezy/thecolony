@@ -20,9 +20,6 @@ links:
 variesBy:
   - branch.the-reading
 status: draft
-inventory:
-  - id: inventory.act-two-the-observer-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -34,7 +31,7 @@ provenance:
 
 ## GM Preparation and Reveal in Conversation
 
-Lay out the map as the Party last left it. Mark only routes it actually pursued. Have one correction in Marek's hand, the selected OCC record if tested, and an actual Party decision ready. Read :ref[Silas's portrayal]{#npc.silas-venn}: he is precise, attentive, and personally implicated; he is not a cryptic judge.
+Recall the Manor map as the Party last left it, and the routes it actually pursued. Know which correction is in Marek's hand, the selected OCC record if tested, and an actual Party decision. No miniatures or props are needed. Read :ref[Silas's portrayal]{#npc.silas-venn}: he is precise, attentive, and personally implicated; he is not a cryptic judge.
 
 :::read-aloud
 The room is familiar. The man beside the map has moved his chair to leave space for you. A notebook lies open under his hand. He looks at the marks you added, then closes it.

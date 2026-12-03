@@ -39,9 +39,6 @@ variants:
       - to: encounter.playing-for-keeps
         thread: thread.egress
 status: draft
-inventory:
-  - id: inventory.act-two-the-institute-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -53,7 +50,7 @@ provenance:
 
 ## GM Preparation and Demonstration
 
-Check prior EGRESS visits and Gressa's actual state. Prepare the :ref[Vault comparison catalog]{#handout.vault-comparison-catalog}, the damaged notation, and the five-record GM key in Playing for Keeps. Keep that key behind the screen. The catalog's Names are recorded labels, not restored relationships.
+Check prior EGRESS visits and Gressa's actual state. Prepare the :ref[Vault comparison catalog]{#handout.vault-comparison-catalog} and the five-record GM key in Playing for Keeps. Keep that key behind the screen. No map, miniatures or props are needed. The catalog's Names are recorded labels, not restored relationships.
 
 :::read-aloud
 A figure at the entrance turns with exact, economical movements. Beyond it, a technician checks a label against a second label before opening a case. The interruption is dealt with by authorization, entered and acknowledged, before anyone calls it a welcome.

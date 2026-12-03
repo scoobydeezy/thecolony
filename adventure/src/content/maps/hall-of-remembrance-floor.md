@@ -10,4 +10,4 @@ orientation: North is up for this schematic; not a claim about the city-scale su
 design: Authored production geometry, 2026-11-29. No image asset has been fabricated or verified. Encounter owns keyed areas and positions.
 ---
 
-Draw this footprint on the reusable grid or prepare a digital map with the same scale. Keep a GM layer for secret features. See :ref[the encounter]{#encounter.a-life} for its keyed **Production Layout** and [the Act I inventory](/docs/act-1/components/) for pieces to place on it.
+Draw this footprint on the reusable grid or prepare a digital map with the same scale. Keep a GM layer for secret features. See :ref[the encounter]{#encounter.a-life} for its keyed **Production Layout** and its **Table Components** for the pieces to place on it.

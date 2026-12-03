@@ -22,9 +22,6 @@ links:
   - asset.engram-vault
   - asset.occlusion-containment
 status: draft
-inventory:
-  - id: inventory.act-three-the-breach-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -43,7 +40,19 @@ provenance:
 
 ## GM Preparation and Operational Brief
 
-Prepare the selected campus profiles, separate Source markers, the facility diagram, and a visible two-stage return-to-service strip. Check whether Evin's unresolved Weight actually occupies Cell 11. Put the Sheep observation rule and beam hazard beside the diagram before play; this danger must be legible before anyone becomes the sole watcher.
+Prepare the selected campus profiles and the components below. Check whether Evin's unresolved Weight actually occupies Cell 11. Put the Sheep observation rule and beam hazard beside the diagram before play; this danger must be legible before anyone becomes the sole watcher.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Occlusion Containment Plan]{#map.occlusion-containment-plan} facility diagram (campus, perimeter cells, central Scar, working ring, reservoir, controls and observation lines), plus a 5-foot grid crop for each of the three tactical spotlights.
+- PC tokens; markers for the Frames and staff actually used, two Guards, the Mother, and the selected Incursions; Sheep and watcher markers.
+- Twelve cell labels with separate Source markers; one flow strip for the brood (no individual fry); reservoir and two control markers.
+- A Scar Boundary/Horizon overlay, the two-stage return-to-service strip, and a warning/calibration strip.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** a Dragon standee for its departure, sculpted Incursion miniatures, printed facility art.
 
 :::read-aloud
 The roof tears open. A vast black shape rises through it and leaves, carrying its darkness against the fixed eclipse. Below, a Frame backs toward an exit with a wounded researcher behind it. The alarms continue. Whatever held the building together is still trying to operate.

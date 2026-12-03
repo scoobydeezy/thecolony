@@ -7,7 +7,7 @@ summary: A living person has become a Source. The Party must learn what that mea
 function: "Identity: Pattern"
 synopsis: The Party goes to the EGRESS Containment facility to observe Source Containment procedures.
 part: part.act-1
-chapter: session-3-investigations
+chapter: incursion-investigations
 order: 2
 route: EGRESS
 leadsTo:
@@ -25,9 +25,6 @@ links:
 status: draft
 readiness:
   status: compiled
-inventory:
-  - id: inventory.act-one-containment-kit
-    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 3 — Dusk > EGRESS Route — Containment
@@ -43,7 +40,19 @@ provenance:
 
 ## GM Preparation and Arrival
 
-**Pack:** [M3 ward and P6 evidence](/docs/act-1/components/), Nurse and Bed profiles, four hand slots and a separate Bed slot, two reaction markers, and the routing reference. Put a captured character's marker into the relevant slot; never imply a fifth hand patient or a second Bed patient through loose description.
+**Pack:** the components below, the Nurse and Bed profiles, and the routing reference. Put a captured character's marker into the relevant slot; never imply a fifth hand patient or a second Bed patient through loose description.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[EGRESS Observation Ward]{#map.egress-observation-ward} map on a 5-foot grid (70 × 60 feet), drawn or printed, with the tuned lattice boundary and receiving cell marked.
+- PC tokens; markers for the Nurse and, separately, the Bed; tokens for Gressa, Veyra, Nix and one orderly.
+- Four labelled hand slots and one Bed patient slot beside the Nurse, and two reaction markers (one for the Nurse, one for the Bed).
+- Lattice and receiver markers; the receiver starts unready.
+- Initiative and ordinary condition markers, and a separate HP note for each patient.
+
+**Optional presentation:** a six-armed Nurse miniature, a folding Bed, a printed or illustrated ward. Tokens must still show separate patients and HP.
 
 Confirm that living Gressa actually carries the Weight. If the toy survived, do not destroy it between scenes to activate this route. Resolve Vara's investigation invitation only if it remains unplayed. Veyra Kess is the Director; Orlombuthalde Nix is the laboratory technician. Their scientific confidence does not make Gressa's permission irrelevant.
 
@@ -132,7 +141,7 @@ The medication chart supplies the first inconsistency immediately. The broader P
 
 After the new profile is classified and safely suppressed or otherwise controlled, use that breathing space to obtain the records and compare the four recurring obligations. If safety has not been established, keep the immediate objective on freeing patients and securing the ward. Classification can make containment possible before the group understands the life behind it.
 
-When the records arrive, lay out the four slips and show that the obligations stop together at a Reading. Perrik can say, “Different bills. The same hole.” Ask the players who was repeatedly doing these things for Gressa. Her ordinary memories and the already established mother–child relationship can corroborate their conclusion; no exact phrase or recovered Name is required.
+When the records arrive, name the four recurring obligations (medication purchases, household provision, rent and appointments) and show that they stop together at a Reading. Perrik can say, “Different bills. The same hole.” Ask the players who was repeatedly doing these things for Gressa. Her ordinary memories and the already established mother–child relationship can corroborate their conclusion; no exact phrase or recovered Name is required.
 
 ### Choosing the Destination
 
@@ -154,7 +163,7 @@ If the true Pattern is Restored, show the same enormous hands opening rather tha
 
 ### Record and Handoff
 
-Record Gressa's condition, consent and destination; the actual receiver and its custodian; whether Pattern was merely classified or truthfully Restored; any patient injuries; and what the Party saw elsewhere in the wing. Use the app for supported live consequences and the campaign record for the evidence and Source state. Gressa leaving without Weight does not itself mean that Weight reached Rest.
+Record Gressa's condition, consent and destination; the actual receiver and its custodian; whether Pattern was merely classified or truthfully Restored; any patient injuries; and what the Party saw elsewhere in the wing. Record them in the app or in your own notes. Gressa leaving without Weight does not itself mean that Weight reached Rest.
 
 ### Player Leverage
 - Observe the nurse's real caregiving knowledge to identify recurring responsibilities rather than seek a facial resemblance.

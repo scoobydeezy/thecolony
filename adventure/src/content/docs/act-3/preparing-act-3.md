@@ -7,7 +7,7 @@ readiness:
   status: compiled
 ---
 
-Prepare the Colony that exists after the Confluence. Read [the overview](/docs/act-3/), :ref[Act III Front Outcomes]{#rule.act-three-fronts}, and The Burden's contribution table together. Use the [component inventory](/docs/act-3/components/) and [campaign record](/docs/act-3/campaign-record/) for physical preparation and continuity.
+Prepare the Colony that exists after the Confluence. Read [the overview](/docs/act-3/), :ref[Act III Front Outcomes]{#rule.act-three-fronts}, and The Burden's contribution table together. Each encounter lists its own table components; the application or your own notes hold continuity.
 
 ## Before Totality
 
@@ -33,7 +33,7 @@ Keep familiar behavior recognizable while its limits become consequential. Tom b
 
 The factions need not all complete a personal transformation at the Confluence. Let the front supply evidence that changes a person, and retain what they actually learn. An alliance is not permanent agreement. A hostile faction still has people and a method; the finale's contribution can interfere rather than disappearing from the story.
 
-Use ordinary life to connect the emergencies: a route the Party knows, work interrupted, a familiar custom now under strain. Choose specific callbacks from the record, not a tour of every Colony tradition during every crisis.
+Use ordinary life to connect the emergencies: a route the Party knows, work interrupted, a familiar custom now under strain. Choose specific callbacks from your notes, not a tour of every Colony tradition during every crisis.
 
 ## Recording Fronts in the App
 
@@ -42,10 +42,33 @@ Use the existing [Sessions workflow](/docs/running/colony-turn/#running-the-turn
 1. Before an actual session, record the previous session's direct changes, then review the Colony Turn. Defer a front goal whose resolution belongs in play; a staged response is not an accomplished rescue.
 2. When a front resolves, determine its one outcome from actual play and the prior-damage cap. Record its deadline, result, stance, people and consequences in a session Event or summary.
 3. Resolve the corresponding deferred goal as **Accomplished** for Stable/Damaged or **Failed** for Lost, following the owning rule. Record supported Asset effects once. Inspect effects already applied by a task before adding an Event effect; do not duplicate a transfer or silently repair prior damage.
-4. Keep Finale Pressure and the contribution roster on the GM worksheet. These summarize the one front result; they are not new NPC statistics or an extra integrity roll. Lost includes functional unavailability and is recorded as Destroyed on the front Asset under the rule.
+4. Keep Finale Pressure and the contribution roster in your own notes. These summarize the one front result; they are not new NPC statistics or an extra integrity roll. Lost includes functional unavailability and is recorded as Destroyed on the front Asset under the rule.
 5. At finale entry, lock the contributions actually established. Pending fronts provide no tactical aid. Later world changes are recorded normally but do not rewrite a phase already played.
 
 No general faction draws occur during live scenes. A pause in real-world play does not itself advance fictional time or recover resources.
+
+## Narrative Payoffs and Continuity
+
+A narrative promise exists only once the table has experienced its setup. A Party that understood the cloth toy stood for someone's lost child, and never learned what became of him, is owed a chance at an answer; a Party that never met the toy is not owed that reunion. **Required information must remain discoverable. Optional emotional payoffs must remain earned.**
+
+The thread entries record what the book connects. This table records which of those connections need a particular kind of resolution, and what remains when an optional route was not taken.
+
+| Thread | What play must have established | Possible payoff | If the route was missed |
+|---|---|---|---|
+| :ref[Vara and the Keeper]{#thread.the-keeper} | Interests, intentions and relationships beyond being Called | If alive, her agency after rescue. If Forgotten, reconstruction through surviving relationships, and what reopening her sacrifice means | Follow the actual Reading branch |
+| :ref[Marek, the missing father]{#thread.the-missing-father} | The compass, a missing household adult, mapmaking habits, the unfamiliar hand on the Manor map | EGRESS can reveal Marek without requiring him to be the Vault's hidden subject | The Observer and the final manifestation still permit an earned discovery of the father and cartographer |
+| :ref[The cloth toy]{#thread.the-cloth-toy} | A mother's bond produces an infant-shaped false reconstruction | A Life can reveal Evin's adult life | The culminating Keeper material still makes clear that he grew up and later became a Keeper |
+| :ref[Old Town and Sunny]{#thread.old-town} | Tom's nickname and Old Town's damaged history | Old Town teaches six other lives; Sunny reveals Sundara's grave and whistle | An earned, relationship-based payoff elsewhere. Sundara was not a Keeper |
+| Uldren and Celia | Care for the living Keeper; preservation of the belongings that remain | Once Identity becomes coherent, they acknowledge the person their separate institutions preserved in pieces | — |
+| :ref[Pépé and the impossible accounts]{#thread.pepe-sylvya} | A legible signature without a remembered person; continuing obligations; a maintained Manor without a remembered owner | His testimony beside a record actually investigated. Recognition restores a person to the account without settling its claims | — |
+| :ref[Willow and Dawn]{#thread.the-dusk-of-the-dawn} | Miriel's family sign; a rescue remembered without its target's choice | Revolutionaries supplies the historical reversal; a later conversation with Willow finishes the personal question | That conversation does not require the Revolutionaries route or award its reward |
+| :ref[Portia and the House]{#thread.the-first-witnesses} | Domestic traces; custodial procedures that preserve objects while losing their Context | The House becomes comprehensible before its owner's life becomes a personal relationship; Portia can acknowledge recovered details or ask what remains | No fallback needed; her surname does not establish new ancestry |
+
+The later scene must actually supply the payoff; a note that it could do so is not enough. :ref[Aletheia's reunion cues]{#event.aletheia} provide short exchanges and fallbacks for Evin, Marek, Pépé, Willow and Portia, with a separate Old Town follow-up for Sundara. Select only promises established at this table. They preserve actual loss, distance and uncertain recognition; they do not require every family to reconcile.
+
+Before the finale, review your session notes. Check the Reading branch, actual participants, intact evidence and optional-route knowledge before selecting a reunion. A surviving obligation may become part of the Party's closing commitment; it should not vanish because combat ended.
+
+Some questions can remain open: the Colony's former name, its founding purpose, the Calling's selection mechanism, the Spider's independent future, and the long-term wisdom of the final institution. Do not add mandatory scenes merely to close them, and do not mistake an open future for an accidentally abandoned clue.
 
 ## Before the Finale
 
@@ -55,9 +78,11 @@ Hope lies in people accepting responsibility and remaining willing to revise wha
 
 ## Pack the Finale Before It Begins
 
-Stage four separate trays or folders: Monument geometry, Composite relics, Memory chase, and Succession. Open each phase's creature and hazard owners. Check the actual Party level and resources against the opposition; this production pass supplies narration and handling, not a playtest or a completed treasure plan.
+Stage The Burden's four phases separately, using its Table Components: Monument geometry, Composite relics, Memory chase, and Succession. Open each phase's creature and hazard owners. Check the actual Party level and resources against the opposition; this production pass supplies narration and handling, not a playtest or a completed treasure plan.
 
 The Book is one continuing Source. Its physical prop changes what is visible without changing custody or operating itself. Keep the early crowded memorial, the origin page, and later single-Name pages distinguishable. Conceal Aletheia's Name until the Last Secret makes it legible.
+
+Before a pause between phases, note each phase's state (HP, positions, pending triggers, contributions used). A session break preserves position and pending triggers. Do not refresh daily resources or replace a Damaged contribution with the full-strength example.
 
 Prepare Serevan's actual availability and Kelda's decision. If the preferred bearer cannot appear, resolve the existing Exceptional Continuity case from established testimony or records before play. Do not let a missing performer erase the final Name or revive someone the Party killed.
 

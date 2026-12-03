@@ -18,9 +18,6 @@ links:
   - npc.miriel-stoutfoot
   - asset.dawn-charter
 status: draft
-inventory:
-  - id: inventory.act-two-the-way-out-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -32,7 +29,7 @@ provenance:
 
 ## GM Preparation and Quiet Evidence
 
-Prepare a sketch connecting Crescent Island, the tunnel, and the rear of the Ritual Chamber; a copy of the old family mark; and the encounter's formation diagrams with the fourth maneuver damaged. Do not expose the completed stand-down instruction before its evidence supports it. Confirm Miriel's availability and the encounter's target priority.
+No map, miniatures or props are needed; :ref[Revolutionaries]{#encounter.revolutionaries} lists its own components if play continues into it. Do not expose the completed stand-down instruction before its evidence supports it. Confirm Miriel's availability and the encounter's target priority.
 
 :::read-aloud
 The passage was made for people who expected to use it. A brace has been fitted around a difficult patch of stone. The narrow places have been worked smooth where equipment would catch. Near the far end, the old masonry gives way to a different repair.

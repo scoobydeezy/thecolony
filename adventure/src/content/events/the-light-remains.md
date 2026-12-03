@@ -11,9 +11,6 @@ part: part.act-3
 chapter: finale
 order: 3
 status: draft
-inventory:
-  - id: inventory.act-three-the-light-remains-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -26,7 +23,7 @@ provenance:
 
 ## GM Preparation and Closing Images
 
-Read the agreed proposal back in plain language before beginning. Correct any misunderstanding of destinations, consent or losses now. Prepare one image for its implementation, one personal callback, and one ordinary change in the Colony. Use the table's actual answer, not every possible ending listed below.
+Read the agreed proposal back in plain language before beginning. Correct any misunderstanding of destinations, consent or losses now. Prepare one image for its implementation, one personal callback, and one ordinary change in the Colony. Use the table's actual answer, not every possible ending listed below. No map, miniatures or props are needed.
 
 :::read-aloud
 There is work to do. People take the places they agreed to take. Someone checks a name; someone asks a question before accepting what is offered. The Book is here among them. This time, the arrangements around it are the ones you have made.

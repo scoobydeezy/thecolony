@@ -18,9 +18,6 @@ links:
   - asset.ritual-chamber
   - npc.aletheia
 status: draft
-inventory:
-  - id: inventory.act-three-aletheia-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -33,7 +30,7 @@ provenance:
 
 ## GM Preparation and the Woman After the Office
 
-Set the combat counters aside, keeping injuries, commitments and custody on the record. Bring the final proposal worksheet and only the reunion prompts relevant to this Party. Aletheia is a practical, attentive person, not an oracle delivering the ending.
+Set the combat counters aside, keeping injuries, commitments and custody in your notes. Bring the :ref[Carrying the Weight]{#handout.carrying-the-weight} handout and only the reunion prompts relevant to this Party. No other props are needed. Aletheia is a practical, attentive person, not an oracle delivering the ending.
 
 :::read-aloud
 The black surface resolves into a woman. Her attention goes first to the people around her, then to the Book. She steadies it as if its pages might be damaged. When she speaks, she gives her name without ceremony.
@@ -82,7 +79,7 @@ This host provides a final place to pay off open promises that the Party's route
 Choose recognitions from the promises actually established in play:
 
 - **Marek Cairn**, Vara's father and the forgotten hand on the Manor map.
-- **Evin Peakwalker**, the adult Keeper whose infant relationship with Gressa produced the cloth-toy Veiled in Session 2, if this promise has not already been paid through **A Life**.
+- **Evin Peakwalker**, the adult Keeper whose infant relationship with Gressa produced the cloth-toy Veiled in Bad Maps, if this promise has not already been paid through **A Life**.
 - **Sundara Cobb's history**, through the separate Old Town follow-up below if Sunny was missed—not through an unexplained appearance among the Keepers.
 - The Keeper from Dawn's historical rescue.
 - The Keeper associated with the Veiled House.
@@ -93,7 +90,7 @@ The host should reward prior investigation without making optional routes mandat
 
 ## Closing Unvisited Promises
 
-Before this scene, choose the unpaid promises from the campaign record and prepare the corresponding evidence. Give two or three moments space here; offer the others when a player seeks that person or during the aftermath. The Host makes conversation possible. It does not automatically restore every living person's memories, transport absent relatives to the island, or release Weight from an existing Anchor.
+Before this scene, choose the unpaid promises from your notes (see [Narrative Payoffs and Continuity](/docs/act-3/preparing-act-3/#narrative-payoffs-and-continuity)) and prepare the corresponding evidence. Give two or three moments space here; offer the others when a player seeks that person or during the aftermath. The Host makes conversation possible. It does not automatically restore every living person's memories, transport absent relatives to the island, or release Weight from an existing Anchor.
 
 ### Evin and Gressa
 

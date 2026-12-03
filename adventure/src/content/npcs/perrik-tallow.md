@@ -73,7 +73,7 @@ He has documented its shape.
 
 ## Portrayal Notes
 
-Speak quickly, interrupt yourself, and jump between papers as though everyone else already knows the intermediate conclusions. The comedy comes from presentation, never incompetence. When the crisis becomes practical, the noise suddenly resolves into extraordinary clarity.
+Play Perrik as a man whose thoughts outrun his presentation. He repeats himself, interrupts explanations to retrieve proof, and forgets that his listeners haven't spent months living inside the same records. Yet every document is organized for a reason, and when his office needs him to make a decision, he becomes precise and efficient. **The comedy is in his presentation, never his competence.**
 
 ## Voice at the Table
 

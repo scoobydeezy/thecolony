@@ -25,7 +25,7 @@ part:
 
 ## The Act in Brief
 
-Start with [Preparing Act II](/docs/act-2/preparing-act-2/), pack the selected [scene kit](/docs/act-2/components/), and carry the [campaign record](/docs/act-2/campaign-record/) between routes.
+Start with [Preparing Act II](/docs/act-2/preparing-act-2/). Each encounter lists its own table components; the application or your own notes carry the played state between routes.
 
 The Reading has changed what the Party can recognize, not settled what the Colony should do. Presence leads the stopped path toward the Manor; absence leads the successful path there. Five investigations expose useful institutional methods and the mistakes hidden inside them.
 

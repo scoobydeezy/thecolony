@@ -33,9 +33,6 @@ variants:
     synopsis: >-
       Miriel discovers her grandparents' letters and an operational copy of the Dawn Charter; the evidence proves that the historical rescue succeeded at everything except bringing the Keeper out. When the Party reopens the sealed breach into the Ritual Chamber, the tunnel's Wound recognizes living Vara as the Keeper to be extracted. Six remembered rescuers manifest in the historical team's roles, each unmistakably resembling a member of Darkwing but with subtly wrong anatomy, and begin hauling Vara toward the river. Pulling her back toward the Chamber is the same mistake with a different answer: neither end of the tug is victory. When Vara demands that the contest stop, Darkwing wins only by voluntarily abandoning it; the remembered Captain orders the stand-down and Choice is Restored. The truth surfaces in full: the Keeper chose to stay, and Miriel's grandfather respected her choice. The encounter forces the Party to confront whether stopping Vara's Reading preserved her agency or substituted the Party's choice for hers.
 status: draft
-inventory:
-  - id: inventory.act-two-revolutionaries-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -54,7 +51,18 @@ provenance:
 
 ## GM Preparation and the Person in the Middle
 
-Prepare two 2-by-4 formation boards, the nine-space Progress track, target marker, six fixed-role mirror tokens, and the damaged maneuver evidence. Assign each mirror a current PC's outward resemblance with one wrong anatomical detail. Use the existing squad statistics, never copies of PC abilities. Read Miriel and, if applicable, Vara before choosing their responses.
+Prepare the components below. Describe the damaged fourth maneuver diagram when the Party examines it; no separate evidence prop is needed. Assign each mirror a current PC's outward resemblance with one wrong anatomical detail. Use the existing squad statistics, never copies of PC abilities. Read Miriel and, if applicable, Vara before choosing their responses.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Dawn Extraction Faceoff]{#map.dawn-extraction-faceoff}: two 2-column, 4-rank formation boards and the distance to the target.
+- PC tokens; a target marker; six fixed-role mirror tokens.
+- The nine-space Progress track (−4 to +4), Strain and HP notes for the target, and shared reaction and Front readiness markers.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** mirror miniatures that resemble the PCs, a printed tunnel backdrop.
 
 :::read-aloud
 Six figures approach through the route you have reopened. One holds its shoulders the way one of you does. Another carries a familiar outline of equipment. Then it moves, and the resemblance fails: an elbow bends where no elbow should be. They make room for one another with practiced precision.

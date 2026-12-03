@@ -21,9 +21,6 @@ links:
 status: draft
 readiness:
   status: compiled
-inventory:
-  - id: inventory.act-one-an-opportunity-kit
-    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 3 — Dusk > Convergence — Dawn and the Agency Stance
@@ -31,7 +28,7 @@ provenance:
 
 ## GM Preparation
 
-**Pack:** [the two offer notes](/docs/act-1/components/), the actual investigation outcome, the procession approach, and the Agency Stance record. Open The Reading before this conversation so access promises translate into real starting positions. Vara is away with Uldren; do not quietly have her overhear the Party's private discussion.
+**Pack:** the actual investigation outcome, the procession approach, and Vara's current Trust. No map, miniatures or props are needed. Open The Reading before this conversation so access promises translate into real starting positions. Vara is away with Uldren; do not quietly have her overhear the Party's private discussion.
 
 Miriel wants the Keeper's choice to be meaningful rather than inferred from ceremony. Julian wants public attention and a practical opening. Serevan wants the procession to proceed without a political confrontation. Each can offer something useful; none knows every truth the Party still lacks.
 
@@ -59,13 +56,12 @@ By this point Uldren has taken Vara away to prepare for the Reading. Miriel Stou
 
 Miriel does not tell the Party what conclusion to reach. She offers something more practical: access. Dawn can put the Party close enough to the procession and Ritual Chamber to observe what the Reading actually does and, if the Party decides intervention is necessary, to act.
 
-During this conversation, record the Party’s **Agency Stance** according to how it talks about Vara when she is not present:
+This conversation is Vara's fourth Trust opportunity, **Respecting her agency**. Listen to how the Party talks about Vara when she is not present:
 
-- **Agency-supportive:** Vara must remain the decision-maker even if Darkwing hopes she chooses differently.
-- **Unresolved / procedural:** Darkwing focuses on evidence, access, or stopping institutional secrecy without taking a clear position on Vara's authority.
-- **Agency-denying:** Vara's consent is dismissed; Darkwing speaks as though she must simply be rescued, overruled, or used as proof.
+- **Earns 1 Trust:** the Party explicitly affirms that Vara must remain the decision-maker, even if Darkwing hopes she chooses differently.
+- **Earns nothing:** the Party stays procedural (evidence, access, or stopping institutional secrecy, with no clear position on Vara's authority), or speaks as though she must simply be rescued, overruled, or used as proof.
 
-This state modifies how credible the Party’s later appeal is when it asks Vara to trust that its intervention is actually about her rather than another institution deciding for her.
+The point is available only if the Trust spine is still open. It makes the Party's later appeal more credible when it asks Vara to trust that its intervention is actually about her rather than another institution deciding for her.
 
 Dawn will be publically protesting the Reading along the Ritual procession line. Julian will use this as a distraction to draw the Order’s attention in order to provide access to the Ritual Chamber for the Party.  Serevan, however, knows this, and will ask the Party to help him remove the protesters instead to avoid creating a political scene.  Both sides promise access to the Ritual Chamber as a reward. The Party must choose a side.
 
@@ -113,16 +109,16 @@ If the Party is visible and Vara knows it, let her respond to its actual relatio
 
 ## Record the Decision
 
-Record the Party's expressed position on Vara's authority before calculating the Reading modifier. An argument for persuasion and an argument for force are different even if both oppose the ritual. If discussion remains divided, ask for the Party's intended approach and use the unresolved/procedural category unless a clear shared stance emerges. Preserve individual views for roleplay. No additional secret roll is needed.
+Decide whether the fourth Trust point is earned before the Reading. An argument for persuasion and an argument for force are different even if both oppose the ritual. If discussion remains divided, ask for the Party's intended approach; award the point only if that shared approach clearly affirms Vara's authority. Preserve individual views for roleplay. No additional secret roll is needed.
 
-Record side chosen, promises, access method, escort or guide, arrival timing and injuries. Agency Stance adds no Trust point, and choosing Dawn or the Order does not itself determine the stance. Bring the evidence the Party actually recovered to the Reading, with the physical cards it still possesses.
+Record side chosen, promises, access method, escort or guide, arrival timing and injuries. Choosing Dawn or the Order does not by itself earn or deny the Trust point. Bring the evidence the Party actually recovered to the Reading.
 
 ## Player Choices
 
 Dawn offers access through a public protest and Julian’s distraction. Serevan offers access in return for removing the protesters. Present their concrete requests. Both promise access to the Ritual Chamber, and **the Party must choose a side**.
 
-Record the Agency Stance from how the Party treats Vara’s authority, not from which faction it supports. Sympathy for Dawn alone does not establish respect for her consent.
+Award the Trust point from how the Party treats Vara’s authority, not from which faction it supports. Sympathy for Dawn alone does not establish respect for her consent.
 
 ## Possible Next Developments
 
-:ref[The Reading]{#encounter.the-reading} follows when the procession reaches the chamber. Carry Trust, Agency Stance, political commitments and actual access into that encounter.
+:ref[The Reading]{#encounter.the-reading} follows when the procession reaches the chamber. Carry Trust, political commitments and actual access into that encounter.

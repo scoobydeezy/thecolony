@@ -22,9 +22,6 @@ links:
   - npc.tavia-rusk
   - npc.damaris-holt
 status: draft
-inventory:
-  - id: inventory.act-two-the-broken-bell-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -34,7 +31,7 @@ provenance:
 
 ## GM Preparation and First Contact
 
-Check Kivren's actual survival, custody, and recognizability after Bad Maps. Bring the Party's account of Gressa and the toy. Read :ref[Kivren]{#npc.kivren-quozot}, :ref[Damaris]{#npc.damaris-holt}, and :ref[Tavia]{#npc.tavia-rusk} separately: their shared faction does not give them identical intentions.
+Check Kivren's actual survival, custody, and recognizability after Bad Maps. Bring the Party's account of Gressa and the toy. No map, miniatures or props are needed. Read :ref[Kivren]{#npc.kivren-quozot}, :ref[Damaris]{#npc.damaris-holt}, and :ref[Tavia]{#npc.tavia-rusk} separately: their shared faction does not give them identical intentions.
 
 :::read-aloud
 Someone is wiping a table while an argument continues over the last clean cup. The room beyond the tavern is quieter. A sheaf of papers has been squared against the table's edge; the person sitting beside it checks the order of the pages before looking up.

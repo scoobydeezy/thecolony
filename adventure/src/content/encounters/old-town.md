@@ -18,9 +18,6 @@ links:
   - npc.sundara-cobb
   - npc.tomlin-cobb
 status: draft
-inventory:
-  - id: inventory.act-two-old-town-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act II component inventory.
 readiness:
   status: compiled
 provenance:
@@ -39,7 +36,18 @@ provenance:
 
 ## GM Preparation and Arrival
 
-Use the cemetery drawing and grave key in Sunny as the shared physical board, keeping its later solution hidden. Before play assign the six life kernels to six ordinary graves; use the later calibration positions if no positions have already been established. They must not include Sundara's grave. The player board shows many ordinary markers, with no six highlighted answers. Prepare six fixed Shell mats, eighteen movable fragments, six Recognition Locks, and six blank Name slips.
+Use the cemetery drawing and grave key in Sunny as the shared physical board, keeping its later solution hidden. Before play assign the six life kernels to six ordinary graves; use the later calibration positions if no positions have already been established. They must not include Sundara's grave. The player board shows many ordinary markers, with no six highlighted answers.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Old Town Cemetery]{#map.old-town-cemetery} board on a 5-foot grid (150 × 120 feet), shared with Sunny: a player layer with many ordinary grave markers, and the GM grave key.
+- PC tokens and a token for Tom.
+- Six fixed Shell mats (one per PC), eighteen movable fragments (six each of Head, Arms and Back), six Recognition Locks, six blank Name slips, and return counters. Put working owner codes only on the GM backs.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** Shell miniatures with swappable parts, printed cemetery art.
 
 :::read-aloud
 The newer wall leaves the ruins on its far side. Among them, someone has cleared a path barely wide enough for a barrow. An old groundskeeper works a stone back into its bed, tests it with one hand, and looks up. “Mind that corner, Sunny. It's loose.”

@@ -14,9 +14,6 @@ leadsTo:
   - to: event.aletheia
     thread: thread.the-reading
 status: draft
-inventory:
-  - id: inventory.act-three-the-burden-kit
-    note: Required table functions, counts, substitutes and reveal timing are listed in the Act III component inventory.
 readiness:
   status: compiled
 provenance:
@@ -44,9 +41,9 @@ provenance:
 
 ## GM Production Preparation
 
-Use the [Act III component inventory](/docs/act-3/components/) and [campaign record](/docs/act-3/campaign-record/) to prepare all four phases before beginning. Pack the phase materials separately, with the Book's crowded memorial pages, concealed origin page, and single-Name succession pages in their proper sequence. No prop should expose Aletheia's Name early.
+Prepare all four phases' [Table Components](#table-components) before beginning. Pack each phase's materials separately, with the Book's crowded memorial pages, concealed origin page, and single-Name succession pages in their proper sequence. No prop should expose Aletheia's Name early.
 
-Freeze the front contributions actually earned at entry. Record each faction's capacity, direction and relevant people; record Perrik and Kelda separately. Pending fronts give no retrospective aid. Apply this page's contribution table before each phase's full-strength examples. An NPC who died, departed, or refused is not restored because their miniature appears in the packing list.
+Freeze the front contributions actually earned at entry. Record each faction's capacity, direction and relevant people; record Perrik and Kelda separately. Pending fronts give no retrospective aid. Apply this page's contribution table before each phase's full-strength examples. An NPC who died, departed, or refused is not restored because their miniature appears in the components.
 
 Tell players when the fiction permits a recovery interval. The first interphase Window runs in initiative under its rules; the pause before the Echo chase allows the recovery described in Phase III. Neither grants a free daily reset. If ending a session mid-phase, photograph or transcribe positions, current HP, conditions, Ward/Pressure, faction uses and pending triggers before dismantling the board.
 
@@ -320,11 +317,21 @@ Naming Aletheia ends **The Burden**; it does **not** end Totality. :ref[Aletheia
 
 The authored Phase IV assumes Serevan can arrive as Bearer of the Last Secret. Do not undo a death or decisive earlier removal merely to restage him. Preserve the final Name through already established testimony or records, and let the surviving Keeper history supply its rightful boundary. Do not add a secret replacement villain. This exceptional route requires a scene-specific adaptation recorded from the actual campaign state.
 
-:::design
-## Book / Table Prop Structure
+## Table Components
+
+Every phase needs PC tokens, initiative and ordinary condition markers, and the Book of Names: a binder or loose cards whose edges and contents don't expose future Names, holding the crowded memorial pages, the origin page and the single-Name succession pages in order. Paper, cards and labelled tokens satisfy everything below.
+
+| Phase | Map |
+|---|---|
+| I — Monument | :ref[Monument Arena]{#map.burden-monument-arena} (12 × 12 squares, eight sectors) |
+| II — Composite | :ref[Ruined Chamber]{#map.burden-ruined-chamber} (80 × 60 feet) |
+| III — Echo | :ref[Memory Chase Strip]{#map.burden-memory-strip} (a 60 × 40-foot scrolling window) |
+| IV — Succession | :ref[Succession Riverbank]{#map.burden-succession-bank} (80 × 80 feet) |
+
+**Optional presentation:** a bound Book with removable inserts, sculpted Captain and Host miniatures, lighting or an eclipse wheel.
 
 ### Phase I — Pattern Ring
-Prepare:
+Required:
 
 - eight physical triangular ray markers;
 - four state glyphs:
@@ -342,7 +349,7 @@ Do not number the battlefield for the players.
 Reading orientation is part of the Pattern problem.
 
 ### Phase II — Form Board
-Prepare:
+Required:
 
 - six family slots:
   - Assault
@@ -358,7 +365,7 @@ Prepare:
 - Cult-disabled marker.
 
 ### Phase III — Memory Chase
-Prepare:
+Required:
 
 - one scrolling chase strip;
 - three Memory cards:
@@ -371,7 +378,7 @@ Prepare:
 - one final blank page for Aletheia.
 
 ### Phase IV — Succession
-Prepare:
+Required:
 
 - four quarter-moon Host pieces;
 - four Captain minis / markers;
@@ -380,8 +387,7 @@ Prepare:
 - single-name Keeper pages after Aletheia's page;
 - Aletheia page that becomes legible only after the Last Secret.
 
----
-
+:::design
 ## Performance Ownership
 
 Playable performance cues now live with each phase. Phase III owns the Memory Cascade and origin presentation; Phase IV owns Serevan taking the Book and yielding the Last Secret. Aletheia and The Light Remains own the post-combat conversation and implementation. These are authored performance options, not mandatory dialogue or newly recovered historical quotations.

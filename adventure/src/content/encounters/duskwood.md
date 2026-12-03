@@ -8,7 +8,7 @@ function: Disprove the Duskwood Story
 synopsis: >-
   The Party follows the Colony's explanation outward with the Cult's roadwarden, tracking the supposed route by which the Veiled enter from the Duskwood and Candlestone approaches. The expedition encounters genuine but entirely traceable Golarion dangers. Nothing mnemonic originates in the forest; whatever strange resonance exists travels outward with people and objects from the Colony rather than inward from the wilderness.
 part: part.act-1
-chapter: session-3-investigations
+chapter: incursion-investigations
 order: 3
 route: Cult
 leadsTo:
@@ -20,9 +20,6 @@ links:
 status: draft
 readiness:
   status: compiled
-inventory:
-  - id: inventory.act-one-duskwood-kit
-    note: Essential table functions; paper and labelled tokens suffice. See the Act I component inventory.
 provenance:
   - doc: Campaign Outline
     heading: Session 3 — Dusk > Cult Route — Duskwood
@@ -36,9 +33,20 @@ provenance:
 
 ## GM Preparation and Approach
 
-**Pack:** [M4 ravine and mechanism](/docs/act-1/components/#m4--duskwood-ravine), two Vemerak markers, six kobolds, Tarn, and the gate profile. Open the complete published Vemerak abilities through its reference entry before the session. Check the actual Party against the full staged roster; stopping the second release is a major reduction in pressure, not a decorative objective.
+**Pack:** the components below and the gate profile. Open the complete published Vemerak abilities through its reference entry before play. Check the actual Party against the full staged roster; stopping the second release is a major reduction in pressure, not a decorative objective.
 
 Tarn wants a usable road and living travellers. He knows the forest is dangerous and sincerely expects field evidence to help. He will revise his account when the evidence warrants it. Neither his sincerity nor the real monsters establish the Order's explanation of mnemonic events.
+
+### Table Components
+
+**Required play materials:**
+
+- The :ref[Duskwood Ravine]{#map.duskwood-ravine} map on a 5-foot grid (140 × 100 feet), drawn or printed, with ridges, climbing routes, both cave mouths and the gatewrights' route to the lever marked.
+- PC tokens; a token for Tarn; two Huge Vemerak markers (the second placed only when the gate opens); four ridge harrier and two gatewright markers.
+- Mechanism markers for the gate (closed or open), lever, latch, lifting cable and counterweight, labelled so players can tell cutting the cable from breaking the latch.
+- Initiative and ordinary condition markers.
+
+**Optional presentation:** terrain with real elevation, sculpted Vemerak miniatures, a printed or model gate mechanism.
 
 ### Before the Road
 

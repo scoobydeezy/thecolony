@@ -81,9 +81,13 @@ The campaign's supernatural danger in one place (user, 2026-11-19). Authored pag
 
 | Chapter | Arrangement | Items |
 |---|---|---|
-| Arrival and the first Incursion | sequence | The Calling → The House of Abiding → Bad Maps → Prisoners |
-| Session 3 investigations | alternatives (by Source state and the party's choices) | A Life (Witnesses) · Containment (EGRESS) · Duskwood (Cult) |
+| Arrival | sequence | The Calling → The House of Abiding → Bad Maps → Prisoners |
+| Incursion Investigations | alternatives (by Source state and the party's choices) | A Life (Witnesses) · Containment (EGRESS) · Duskwood (Cult) |
 | Act I climax | sequence | An Opportunity → The Reading |
+
+Act I's only supporting page is Preparing Act I. **All three acts follow the same convention (2026-12-01):** each encounter owns its table components in a **Table Components** subsection of its GM Preparation (The Burden: a section of its own, by phase), split into required play materials (map, miniatures or tokens, boards, trackers) and optional presentation. Narrative scenes that need nothing say so; the Thin Place and Totality list their cards. Live campaign state lives in the application or the GM's own notes, so no act has a component-inventory or campaign-record page, and there are no per-scene kit inventory entries. Act III's Narrative Payoffs and Continuity guidance lives in Preparing Act III.
+
+**Before Play (2026-12-01):** a scene's Before Play section is a preparation checklist: only what the GM needs to have ready (handouts, evidence, characters to review, materials). Characterization belongs in character entries, mechanics in encounters, and advice on presenting evidence in the part of the scene where that evidence appears. The Calling is the first scene converted.
 
 ### Part V — Act II: The Cost
 
