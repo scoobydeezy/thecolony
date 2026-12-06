@@ -10,7 +10,7 @@ import { visit, SKIP } from 'unist-util-visit';
 import { BLOCKS, TEXT_DIRECTIVES, LEAF_DIRECTIVES, directiveId, parseMarkdownBody } from './markup.mjs';
 export { BLOCKS, TEXT_DIRECTIVES, LEAF_DIRECTIVES, directiveId, parseMarkdownBody };
 import { loadRegistry, entityUrl, ENTITY_TYPES, loadParts, partChapters, sectionOf } from './registry.mjs';
-import { statText } from './veiled.mjs';
+import { statText, sourceStatsHast } from './veiled.mjs';
 import { statblockHast } from './statblock.mjs';
 import { h } from './hast.mjs';
 import { BASE } from './target.mjs';
@@ -148,7 +148,12 @@ export default function remarkColony({ target = 'gm' } = {}) {
           url ? { type: 'link', url, children: [{ type: 'text', value: title }] } : { type: 'text', value: title },
           ...(entity.data.version ? [{ type: 'text', value: ` (v${entity.data.version})` }] : []),
         ]);
-        node.children = [head, ...(entity.type === 'creature' ? [hastNode(statblockHast(entity.view))] : []), ...body.children];
+        // A creature brings its stat block and a Source its statistics, as on their own pages. A section of a
+        // Source (::embed{... section="..."}) is just that passage; its values are cited with :stat.
+        const generated = entity.type === 'creature' ? [hastNode(statblockHast(entity.view))]
+          : entity.type === 'source' && !part ? [hastNode(sourceStatsHast(entity.view))]
+          : [];
+        node.children = [head, ...generated, ...body.children];
         node.data = { hName: 'div', hProperties: { className: ['rp-embed', `rp-embed-${entity.type}`], 'data-ref': id } };
         return;
       }

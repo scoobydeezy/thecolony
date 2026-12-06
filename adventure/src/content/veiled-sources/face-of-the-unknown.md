@@ -10,19 +10,6 @@ provenance:
     heading: Projected Ward — Face of the Unknown
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.face-of-the-unknown key=class} |
-| Source Level | :stat{#source.face-of-the-unknown key=source-level} |
-| Source DC / Ward AC | :stat{#source.face-of-the-unknown key=source-dc} |
-| Ward HP | :stat{#source.face-of-the-unknown key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.face-of-the-unknown key=backlash} |
-| Minimum active Bulk | :stat{#source.face-of-the-unknown key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.face-of-the-unknown key=stability-threshold} |
-| Rupture radius | :stat{#source.face-of-the-unknown key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel:** the contemplative mask at Pilgrim’s Rest. **Resonance:** Form. **Reconstruction:** :ref[The Shape of Someone]{#creature.shape-of-someone}. Repeated projections have accumulated real Weight; no singular forgotten person lies behind them.

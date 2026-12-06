@@ -10,19 +10,6 @@ provenance:
     heading: Veiled House — Source 9
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.veiled-house key=class} |
-| Source Level | :stat{#source.veiled-house key=source-level} |
-| Source DC / Ward AC | :stat{#source.veiled-house key=source-dc} |
-| Ward HP | :stat{#source.veiled-house key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.veiled-house key=backlash} |
-| Minimum active Bulk | :stat{#source.veiled-house key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.veiled-house key=stability-threshold} |
-| Rupture radius | :stat{#source.veiled-house key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel:** the whole house. **Resonance:** Pattern. **Reconstruction:** a Wound resolved through Context, manifesting :ref[the House Keeper]{#creature.house-keeper}. The table above gives the opening Class V state.

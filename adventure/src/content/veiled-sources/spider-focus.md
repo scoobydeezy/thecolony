@@ -10,19 +10,6 @@ provenance:
     heading: Source Topology and Encounter Truth
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.spider-focus key=class} |
-| Source Level | :stat{#source.spider-focus key=source-level} |
-| Source DC / Ward AC | :stat{#source.spider-focus key=source-dc} |
-| Ward HP | :stat{#source.spider-focus key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.spider-focus key=backlash} |
-| Minimum active Bulk | :stat{#source.spider-focus key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.spider-focus key=stability-threshold} |
-| Rupture radius | :stat{#source.spider-focus key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 - **Original active reference Source:** a worn eight-stranded Nana Anadi devotional Focus, held by the Spider until each apparent Window; physically placed on the test plinth between performances.

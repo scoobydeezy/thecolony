@@ -24,32 +24,15 @@ design: >-
   existing prose.
 ---
 
-## Source Statistics
+## Resonance
 
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.evin-cloth-toy key=class} |
-| Source Level | :stat{#source.evin-cloth-toy key=source-level} |
-| Source DC / Ward AC | :stat{#source.evin-cloth-toy key=source-dc} |
-| Ward HP | :stat{#source.evin-cloth-toy key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.evin-cloth-toy key=backlash} |
-| Minimum active Bulk | :stat{#source.evin-cloth-toy key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.evin-cloth-toy key=stability-threshold} |
-| Rupture / Spill radius | :stat{#source.evin-cloth-toy key=rupture-radius} |
+**Resonance:** Relationship. 
 
-Ward, Backlash and Mnemonic Weight follow :ref[Active Sources]{#rule.sources section="Active Sources"}. They are absent during :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}. Source Level measures this Weight, not the mundane cloth object's level.
-
-## Bad Maps Profile
-
-**Vessel:** a Tiny cloth toy. **Resonance:** Relationship. **Reconstruction:** :ref[Baby]{#creature.evin-baby}, an Echo.
-
-**First Incursion Trigger:** Gressa physically holds the toy. Proximity alone does not trigger the first manifestation.
+**Incursion Trigger:** Gressa physically holds the toy.
 
 **Reconstruction Condition:** after the first manifestation, Gressa is within 30 feet of the current Source vessel. Her unconsciousness or death does not, by itself, break that relationship.
 
-Breaking the condition prevents a future reconstruction; it does not remove an active Baby. Baby's Tantrum governs its response while manifested. After Dispersal, use :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"} if the condition holds; otherwise the unresolved Source is dormant.
-
-## Transfer into Gressa
+## Rupture
 
 Use :ref[Rupture]{#rule.transfer-rupture-and-scars section="Rupture"} when the toy Ruptures. If Gressa is within the Spill radius, her relationship is the strongest compatible Recognition. The full Weight transfers to her and the toy ceases to be a Source. If there is no compatible recipient, the Weight becomes a :ref[Scar]{#rule.transfer-rupture-and-scars section="Scars"}.
 
@@ -61,11 +44,13 @@ Transfer preserves Class, Source Level, current Pressure, restored Identity and 
 
 ## Later Profiles
 
-At :ref[A Life]{#encounter.a-life}, placing the intact toy within 5 feet of the carved hobby horse triggers **Infant Evin**, a different reconstruction. Its Reconstruction Condition is at least one other unresolved Evin fragment Source within 30 feet. Use that encounter's Infant profile, not the Giant Baby block.
+At :ref[A Life]{#encounter.a-life}, placing the intact toy within **30 feet** of the :ref[Carved Hobby Horse]{#source.evin-hobby-horse} following inspection triggers **Infant Evin**, a different reconstruction; it manifests first. Its Reconstruction Condition is at least one other unresolved Evin fragment Source within 30 feet. Use that encounter's Infant profile, not the Giant Baby block.
+
+For the Infant manifestation only, a Dispersal's Stabilization Window uses a Reconstruction Threshold of **4** (see :ref[Infant Evin]{#creature.evin-infant}). That exception does not change the toy's Class II statistics: its normal Threshold 12 still applies everywhere else, including when it leads the network supporting :ref[Keeper Evin]{#creature.evin-keeper}.
 
 At :ref[Containment]{#encounter.containment}, scheduled medication given to Gressa before her assigned orderly administers it first triggers a **Caretaker / Pattern** reconstruction. Its condition is continued care substantially reproducing Evin's recurring caretaker Patterns. The existing Relationship suppression does not suppress this new Pattern profile. These routes develop the missing truth; recognizing mother and child alone cannot Restore the whole life during Bad Maps.
 
-## Routed into the EGRESS Cell
+### Routed into the EGRESS Cell
 
 The cell is a new vessel for this same Weight, not another Source. It is fixed, has Capacity II, and uses an engineered care-loop scaffold. After routing, the Caretaker’s Reconstruction Condition is that the scaffold remains powered and active. Transfer preserves the Source’s statistics and current state.
 

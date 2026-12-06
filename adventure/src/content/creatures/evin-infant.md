@@ -18,7 +18,7 @@ senses:
 languages: []
 skills: {}
 ac: 27
-hp: 40
+hp: 10
 saves:
   fort: 16
   ref: 14
@@ -67,15 +67,21 @@ While a creature carries the Infant, it is **clumsy 1, off-guard, and encumbered
 
 ### Comfort Baby ◆ *(manipulate)*
 **Requirements:** You are carrying Infant Evin; you do not have **You're Not Mommy**.  
-**Effect:** You soothe the Infant. The current cry immediately stops, and the Infant cannot use Inconsolable Scream **until the start of its next turn**. You immediately gain **You're Not Mommy** for **1 minute**. This action always succeeds if its requirements are met. The suppression does not follow the carrier and does not require continuous carrying afterward; once the Infant's next turn begins it can cry again unless Comforted anew.
+**Effect:** You soothe the Infant. Its current cry immediately stops, and it cannot use Inconsolable Scream until the start of its next turn. You immediately gain **You're Not Mommy** for the **remainder of the A Life encounter**, including any subsequent Infant reconstructions. The action succeeds automatically if its requirements are met. The suppression does not follow the carrier and does not require continuous carrying; after the Infant's next turn begins, it can cry again unless another eligible creature Comforts it.
 
-**GM note:** the whole point is passing the baby among the Party while choosing who accepts the three carrier penalties. The condition token communicates the one-minute cooldown without requiring the GM to announce it as a detached rule before it matters.
+**GM note:** the whole point is passing the baby among the Party while choosing who accepts the three carrier penalties. Each creature can Comfort the Infant only once per encounter, so the number of people who haven't yet done so is the real limit. The condition token communicates this without requiring the GM to announce it as a detached rule before it matters.
 
-### Fleeting Dispersal
-Infant Evin does not use the normal Class-based Stabilization Window. If it is Dispersed while its Reconstruction Condition remains true, it reconstructs at the **end of the next participant's turn**. If the Reconstruction Condition is broken before then, it does not reconstruct. Any carried Infant ceases to occupy the carrier's hands when Dispersed, and carrier penalties end.
+### Brief Stabilization Window
+Infant Evin uses the ordinary :ref[Dispersal and Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"} rules, with one encounter-specific pressure threshold. While its Reconstruction Condition remains true, Dispersal opens a Window at **0 Reconstruction Pressure**. For **this Infant manifestation only**, treat the Cloth Toy's Reconstruction Threshold as **4** instead of its normal Class II value of 12.
 
-## You’re Not Mommy
+After every action, reaction, or free action taken by any participant, add **1d2 Pressure** unless the action's sole effect is ordinary movement. Apply the governing timing rules for multi-action activities and resolve each action before its Pressure contribution. When Pressure **exceeds 4** and the Reconstruction Condition still holds, the Infant reconstructs at full HP. If the condition is false, the Infant cannot reconstruct until it becomes true again.
 
-**YOU'RE NOT MOMMY** *(custom condition; duration 1 minute)*
+This exception does **not** alter the Cloth Toy's underlying Class II statistics or **Keeper Evin's** normal Threshold **12**. An Infant Dispersal ends its current carrier's holding penalties immediately.
 
-A creature gains **You're Not Mommy** immediately after it successfully uses **Comfort Baby**. While it has this condition, it cannot use Comfort Baby again. It may still carry, pass, or otherwise interact with Infant Evin. The condition ends automatically after 1 minute; no saving throw or extra removal procedure is necessary. Give the player a physical named condition token and say the creature has learned this particular person's consolation is no longer enough. This is a cooldown indicator, not an additional numerical penalty.
+## Encounter-specific condition — You're Not Mommy
+
+**YOU'RE NOT MOMMY** *(encounter-specific condition; lasts until A Life ends or full Coherence occurs)*
+
+A creature gains **You're Not Mommy** immediately after it successfully uses **Comfort Baby**. While it has this condition, it cannot use Comfort Baby again during the A Life encounter. It may still carry, pass, or otherwise interact with Infant Evin. No round countdown is tracked. Remove the token when full Coherence occurs or the encounter ends.
+
+This marks that the infant has exhausted that particular person's reassurance, not a numerical penalty.

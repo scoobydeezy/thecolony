@@ -10,19 +10,6 @@ provenance:
     heading: The Twelve Case Profiles
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.egress-mother key=class} |
-| Source Level | :stat{#source.egress-mother key=source-level} |
-| Source DC / Ward AC | :stat{#source.egress-mother key=source-dc} |
-| Ward HP | :stat{#source.egress-mother key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.egress-mother key=backlash} |
-| Minimum active Bulk | :stat{#source.egress-mother key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.egress-mother key=stability-threshold} |
-| Rupture radius | :stat{#source.egress-mother key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel, Resonance and Reconstruction Condition:** A worn birthing basin at the reservoir edge; Echo / Relationship. Separation of the fry from their Mother recognizes incomplete birth.

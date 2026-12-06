@@ -10,19 +10,6 @@ provenance:
     heading: Extraction Tunnel — Source 11
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.extraction-tunnel key=class} |
-| Source Level | :stat{#source.extraction-tunnel key=source-level} |
-| Source DC / Ward AC | :stat{#source.extraction-tunnel key=source-dc} |
-| Ward HP | :stat{#source.extraction-tunnel key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.extraction-tunnel key=backlash} |
-| Minimum active Bulk | :stat{#source.extraction-tunnel key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.extraction-tunnel key=stability-threshold} |
-| Rupture radius | :stat{#source.extraction-tunnel key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **Vessel:** the historical tunnel and reopened Ritual Chamber breach. **Resonance:** Choice. **Reconstruction:** one Wound manifesting six remembered rescuers.

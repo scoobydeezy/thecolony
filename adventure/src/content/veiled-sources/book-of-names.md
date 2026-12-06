@@ -38,19 +38,6 @@ design: >-
 
 This entry is the Book's **Veiled Source** profile: its Class, Source statistics and the physical rules of the object. The Book as a faction-controlled, app-tracked Asset (its controller, condition and Keystone role) is :ref[Book of Names]{#asset.book-of-names}.
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.book-of-names key=class} |
-| Source Level | :stat{#source.book-of-names key=source-level} |
-| Source DC / Ward AC | :stat{#source.book-of-names key=source-dc} |
-| Ward HP | :stat{#source.book-of-names key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.book-of-names key=backlash} |
-| Minimum active Bulk | :stat{#source.book-of-names key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.book-of-names key=stability-threshold} |
-| Rupture radius | :stat{#source.book-of-names key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 ## The Same Book Throughout

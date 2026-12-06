@@ -10,19 +10,6 @@ provenance:
     heading: Carved Hobby Horse — Source 11
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.evin-hobby-horse key=class} |
-| Source Level | :stat{#source.evin-hobby-horse key=source-level} |
-| Source DC / Ward AC | :stat{#source.evin-hobby-horse key=source-dc} |
-| Ward HP | :stat{#source.evin-hobby-horse key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.evin-hobby-horse key=backlash} |
-| Minimum active Bulk | :stat{#source.evin-hobby-horse key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.evin-hobby-horse key=stability-threshold} |
-| Rupture radius | :stat{#source.evin-hobby-horse key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}.
 
 **UNIQUE, VEILED SOURCE, RELATIONSHIP RESONANCE**
@@ -33,7 +20,7 @@ Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal
 
 **Resonance:** Relationship  
 **Associated Incursion:** Child Evin  
-**Incursion Trigger:** The Cloth Toy is placed within 5 feet of the hobby horse during Hall processing.  
+**Incursion Trigger:** The Cloth Toy comes within **30 feet** during Hall processing. **Child Evin's first appearance is delayed** until after the Party has had a meaningful chance to respond to the Infant, at the GM's discretion within a few rounds or short minutes. This is staging of the first manifestation only, **not** a second Reconstruction Pressure clock. If the Sources are separated before the Child manifests, do not manifest it.  
 **Reconstruction Condition:** At least one other unresolved Evin fragment Source remains within 30 feet.
 
 Associated reconstruction: :ref{#creature.evin-child}. See :ref[A Life]{#encounter.a-life} for the connected network and Restoration.

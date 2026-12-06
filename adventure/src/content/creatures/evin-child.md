@@ -46,14 +46,14 @@ provenance:
 ---
 
 ### Goblin-Horse
-The Child's missing Identity makes the remembered hobby-horse game literal: a goblin torso atop an absurd, equine lower body. It plays, gallops, giggles, knocks things over, and expects everyone to join in. The physical **E.P.**-marked hobby horse is still the Source; the creature is its false interpretation, not the object transformed into a body.
+The incomplete memory of a child's hobby-horse game has produced an absurd **small goblin-taur silhouette**: a goblin child's oversized head and upper body above four short legs. It is an uninterrupted black void, not a visible wooden horse, with no grain, painted tack, or recognizable carved details to identify the physical hobby horse. The **E.P.**-marked wooden hobby horse remains a separate Source. The Child gallops, giggles, and expects everyone else to play.
 
 ### Hide and Seek — Game State
 The Child has exactly two game states, **Child Hides** and **Child Counts**. Start in **Child Hides**. Only one state runs at a time. Becoming Dispersed interrupts its current game; on reconstruction, begin again in Child Hides unless the fourth Source has already produced full Coherence.
 
 ### Ready or Not! ◆◆ *(auditory, mental, concentrate)*
 **Requirement:** The game state is **Child Hides** and the Child is not already hidden for the current game.  
-**Effect:** The Child giggles and hides in ordinary battlefield clutter. For this ability, it may attempt to Hide even when the GM is not tracking a specific hiding square or cover object. Roll **1d20 + Stealth +26** openly; **the total is the child's rolled Stealth DC for this Hide phase**. This is the encounter's one explicit procedural departure from PF2e's normal Stealth DC calculation. PCs use ordinary Seek actions and Perception checks against the rolled DC. A successful Seek finds the Child; do not require guessing a special preselected hiding place.
+**Effect:** The Child giggles and attempts to **Hide** among actual shelving, cabinets, galleries, or other available cover or concealment. The GM rolls a **secret Stealth check at +26** against each observing creature's **Perception DC**, following the ordinary PF2e Hide rules. When a PC attempts **Seek**, the GM makes the usual secret Perception check against the Child's fixed **Stealth DC 36**. Use the real terrain but do not require a player to identify one exact five-foot hiding square to declare a reasonable Seek area. An observer against whom the Hide check fails can see the Child and counts as having found it; resolve **Found You!** without requiring that character to spend an unnecessary Seek action.
 
 On the **first** Ready or Not! of the encounter, creatures that can hear the giggling become **fascinated** with the Child, following the condition's normal ending rules (including ending upon hostile action against themselves or their allies). Later uses do not automatically reapply fascinated. The giggling gives the party a cue that the Child is hiding; it does not waive the Seek check.
 
@@ -72,10 +72,10 @@ If **no PC finds the Child before the start of its next turn**, resolve **Nobody
 The Child's game-state effect is supernatural and need not share line of sight with the victims. The effects of sickened follow ordinary rules for reducing that condition. **Tuning:** assess whether applying Sickened even on Success is too harsh only after testing against the party's actual saves.
 
 ### Found You! *(free action; no separate roll)*
-**Trigger:** A PC succeeds at Seek to find the Child during Child Hides.  
+**Trigger:** During Child Hides, a PC finds the Child through a successful Seek, or by observing it after a failed Hide check.  
 **Effect:** The Hide phase ends immediately. The Child excitedly bounds into the next phase, **Child Counts**. The current hide's missed-search consequence is canceled.
 
-**First discovery only:** In its burst of movement, the Child disturbs and brings the archived **E.P. bow** within 5 feet of the active fragment Source network. That real bow's **Incursion Trigger** is satisfied; **Adult Evin manifests immediately, hostile**. The matching E.P. marks on hobby horse and bow are materially discoverable evidence. This event is not optional flavor and does not require the GM to move a random item on a later turn.
+**First discovery only:** The Child leaps out and collides with an unsecured rack or display containing the dormant **E.P. bow**. If that physical disturbance actually moves the bow **within 30 feet** of any Source in the active Evin fragment network, the bow's Incursion Trigger is satisfied and **Adult Evin manifests immediately**. Stage the bow near enough for the movement to be physically possible (see :ref[A Life]{#encounter.a-life section="Production Layout"}'s production layout). If the Party has secured the bow or otherwise prevented it from entering range, **do not** manifest the Adult yet. The matching E.P. marks remain discoverable evidence, not an automatic Celia announcement.
 
 ### Your Turn to Hide! *(free action; auditory, mental)*
 **Trigger:** Found You! completes.  

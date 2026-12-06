@@ -37,10 +37,6 @@ design: >-
   damage remain review items, not implied approvals from successful content validation.
 ---
 
-## The False Conclusion
-
-The bond between :ref[Gressa]{#npc.gressa-peakwalker} and :ref[Evin]{#npc.evin-peakwalker} is real. The Echo treats her surviving infant memories as the whole of his life. It is neither Evin returned nor a malicious impostor: it is a dangerous incomplete reconstruction seeking its mother.
-
 ## Abilities
 
 ### Scramble to Mother ◆◆

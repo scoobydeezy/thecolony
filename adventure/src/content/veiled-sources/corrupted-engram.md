@@ -10,19 +10,6 @@ provenance:
     heading: Corrupted Engram — Source 14
 ---
 
-## Source Statistics
-
-| Statistic | Value |
-|---|---|
-| Class | :stat{#source.corrupted-engram key=class} |
-| Source Level | :stat{#source.corrupted-engram key=source-level} |
-| Source DC / Ward AC | :stat{#source.corrupted-engram key=source-dc} |
-| Ward HP | :stat{#source.corrupted-engram key=ward-hp} |
-| Mnemonic Backlash | :stat{#source.corrupted-engram key=backlash} |
-| Minimum active Bulk | :stat{#source.corrupted-engram key=active-bulk-minimum} |
-| Stability Threshold | :stat{#source.corrupted-engram key=stability-threshold} |
-| Rupture radius | :stat{#source.corrupted-engram key=rupture-radius} |
-
 Use :ref[Active Sources]{#rule.sources section="Active Sources"}, :ref[Dispersal]{#rule.dispersal-and-stabilization section="Dispersal"}, and :ref[The Stabilization Window]{#rule.dispersal-and-stabilization section="The Stabilization Window"}. What a corrupted (OCC) Engram is, and why authentic Memory constrains it, is :ref[Engrams, Frames, and Proxies]{#rule.engrams-frames-and-proxies}.
 
 **Vessel:** selected OCC record mounted in the Vault Core; immovable while secured. **Resonance:** Pattern. **Reconstruction:** :ref[Corrupted Engram Occlusion]{#creature.corrupted-engram-occlusion}.

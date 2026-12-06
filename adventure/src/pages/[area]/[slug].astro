@@ -7,7 +7,7 @@ import { getCollection, render } from 'astro:content';
 import { toHtml } from 'hast-util-to-html';
 import { ENTITY_TYPES, loadRegistry, entityUrl, PART, partDir } from '../../lib/registry.mjs';
 import { statblockHast } from '../../lib/statblock.mjs';
-import { veiledDerived } from '../../lib/veiled.mjs';
+import { sourceStatsHast } from '../../lib/veiled.mjs';
 import { isDesigner, BASE } from '../../lib/target.mjs';
 import { hasPlayerBlocks } from '../../lib/player-handout.mjs';
 import Ref from '../../components/Ref.astro';
@@ -44,7 +44,8 @@ const link = (id) => {
   const e = reg.byId.get(id);
   return e ? { href: entityUrl(e), name: e.view.fullName ?? e.view.name } : { href: null, name: `${id} (missing)` };   // §12: flagged, not dropped
 };
-const derived = type === 'source' ? veiledDerived(d) : null;
+// A Source's statistics, shared with ::embed (src/lib/veiled.mjs).
+const sourceStatsHtml = type === 'source' ? toHtml(sourceStatsHast(d)) : '';
 // Factions, Assets and locations: plain-text prose fields, split into paragraphs.
 const paras = (t) => String(t ?? '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
 const FACTION_FIELDS = [
@@ -107,6 +108,7 @@ const onThread = type === 'thread'
 const hasConnections = narrative && (ledFrom.length > 0 || d.leadsTo?.length > 0);
 const headings = [
   ...(narrative && d.synopsis ? [{ depth: 2, slug: 'synopsis', text: 'Synopsis' }] : []),
+  ...(sourceStatsHtml ? [{ depth: 2, slug: 'source-statistics', text: 'Source Statistics' }] : []),
   ...bodyHeadings.filter((h) => h.depth <= 3),
   ...(hasConnections ? [{ depth: 2, slug: 'connections', text: 'Connections' }] : []),
   ...(narrative ? (d.variants ?? []).map((v) => ({ depth: 2, slug: `if-${v.key}`, text: ifPaths(v.when) })) : []),
@@ -223,22 +225,11 @@ const headings = [
     </>
   )}
 
-  {derived && (
-    <div class="rp-table-wrap">
-      <table>
-        <tbody>
-          <tr><th>Class</th><td>{derived.classLabel}</td></tr>
-          <tr><th>Source Level</th><td>{derived.sourceLevel}</td></tr>
-          <tr><th>Source DC</th><td>{derived.sourceDC}</td></tr>
-          <tr><th>Mnemonic Backlash</th><td>{derived.backlash}</td></tr>
-          <tr><th>Stability Threshold</th><td>{derived.stabilityThreshold}</td></tr>
-          <tr><th>Ward HP</th><td>{derived.wardHP}</td></tr>
-          <tr><th>Active Bulk Minimum</th><td>{derived.activeBulkMinimum}</td></tr>
-          <tr><th>Rupture Radius</th><td>{derived.ruptureRadius}</td></tr>
-        </tbody>
-      </table>
-      <p class="rp-muted">Derived from Class and Source Level using the Veiled Class formulas.</p>
-    </div>
+  {sourceStatsHtml && (
+    <>
+      <h2 id="source-statistics">Source Statistics</h2>
+      <Fragment set:html={sourceStatsHtml} />
+    </>
   )}
 
   {type === 'rule' && d.appliesTo?.length > 0 && (
@@ -265,7 +256,8 @@ const headings = [
     </>
   )}
 
-  {Content && <Content />}
+  {/* The body, marked so the editor's preview (§16) can show an unsaved version of it in place. */}
+  {entry.filePath?.endsWith('.md') && <div data-rp-body>{Content && <Content />}</div>}
 
   {narrative && (ledFrom.length > 0 || d.leadsTo?.length > 0) && (
     <>

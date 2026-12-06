@@ -930,7 +930,7 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       confirmed: true
@@ -948,7 +948,7 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       confirmed: true
@@ -966,7 +966,7 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       citedBy:
@@ -986,7 +986,7 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       citedBy:
@@ -1006,7 +1006,7 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       citedBy:
@@ -1026,7 +1026,7 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       citedBy:
@@ -1046,14 +1046,14 @@ documents:
         - source.evin-cloth-toy
         - source.evin-hobby-horse
         - source.evin-bow
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       basis: name
       status: in-progress
       citedBy:
         - source.evin-bow
         - source.evin-cloth-toy
         - source.evin-hobby-horse
-        - source.evin-shaving-case
+        - source.evin-medicine-case
       concepts:
         - encounter.bad-maps
       confirmed: true

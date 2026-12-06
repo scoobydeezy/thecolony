@@ -3,6 +3,11 @@
 // unless the Colony API answers, so a copy of the book opened without the app shows no editing controls.
 //   Edit / Delete   the page's source file (a docs page's own file, or rpSource for a generated page)
 //   New             on an index page (rpNew: the entry type), or on a book page (a new page in its folder)
+//
+// Once the title scrolls out of view, a compact copy of it and the toolbar stays under the top bar
+// (.rp-stickybar). It is a separate fixed bar, not the title made sticky: Starlight puts the title in a
+// panel of its own, and shrinking an in-flow header would move the page under the reader.
+// The status line (.rp-status) is where the editor reports a save and the rebuild after it.
 import fs from 'node:fs';
 import Default from '@astrojs/starlight/components/PageTitle.astro';
 
@@ -15,13 +20,29 @@ const source = data.rpSource ?? own ?? '';
 // A book page in a chapter folder can add a sibling page there.
 const docsDir = own?.startsWith('docs/') && own.split('/').length === 3 ? own.split('/')[1] : '';
 const newType = data.rpNew ?? (docsDir ? 'docs' : '');
+const title = data.title;
 ---
 
-<Default />
-<div class="rp-editbar" data-source={source} data-new-type={newType} data-new-dir={docsDir} hidden>
-  {source && <button type="button" data-action="edit">Edit</button>}
-  {newType && <button type="button" data-action="new">New {newType === 'docs' ? 'page' : ''}</button>}
-  {source && <button type="button" data-action="delete" class="rp-danger">Delete</button>}
+<div class="rp-titlebar">
+  <Default />
+  <div class="rp-editbar" data-source={source} data-new-type={newType} data-new-dir={docsDir} hidden>
+    {source && <button type="button" data-action="edit">Edit</button>}
+    {newType && <button type="button" data-action="new">New {newType === 'docs' ? 'page' : ''}</button>}
+    {source && <button type="button" data-action="delete" class="rp-danger">Delete</button>}
+  </div>
+  <div class="rp-status" role="status" aria-live="polite" hidden></div>
+</div>
+
+<div class="rp-stickybar" aria-hidden="true" inert>
+  <div class="rp-stickybar-inner">
+    <a class="rp-stickybar-title" href="#_top">{title}</a>
+    <span class="rp-stickybar-status" hidden></span>
+    <div class="rp-editbar rp-editbar-compact" hidden>
+      {source && <button type="button" data-action="edit">Edit</button>}
+      {newType && <button type="button" data-action="new">New {newType === 'docs' ? 'page' : ''}</button>}
+      {source && <button type="button" data-action="delete" class="rp-danger">Delete</button>}
+    </div>
+  </div>
 </div>
 
 <script>
@@ -29,7 +50,7 @@ const newType = data.rpNew ?? (docsDir ? 'docs' : '');
   initToolbar();
 </script>
 
-<style>
+<style is:global>
   .rp-editbar {
     display: flex;
     gap: 0.4rem;
@@ -47,11 +68,175 @@ const newType = data.rpNew ?? (docsDir ? 'docs' : '');
     font-size: var(--sl-text-sm);
     cursor: pointer;
   }
-  .rp-editbar button:hover {
+  .rp-editbar button:hover:not(:disabled) {
     border-color: var(--sl-color-accent);
   }
-  .rp-editbar .rp-danger:hover {
+  .rp-editbar .rp-danger:hover:not(:disabled) {
     border-color: var(--sl-color-red, #d33);
     color: var(--sl-color-red-high, #f88);
+  }
+  .rp-editbar button:disabled {
+    opacity: 0.5;
+    cursor: progress;
+  }
+
+  /* The status line: a save, the rebuild after it, and a failed build's errors. */
+  .rp-status {
+    margin: 0 0 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-inline-start-width: 4px;
+    border-radius: 0.4rem;
+    background: var(--sl-color-gray-6);
+    font-size: var(--sl-text-sm);
+  }
+  .rp-status[hidden] {
+    display: none;
+  }
+  .rp-status p {
+    margin: 0;
+  }
+  .rp-status p + p,
+  .rp-status ul {
+    margin-top: 0.35rem;
+  }
+  .rp-status ul {
+    padding-inline-start: 1.25rem;
+    font-family: var(--__sl-font-mono, monospace);
+    font-size: var(--sl-text-xs);
+  }
+  .rp-status button {
+    margin-top: 0.4rem;
+    padding: 0.15rem 0.6rem;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.4rem;
+    background: var(--sl-color-gray-5);
+    color: var(--sl-color-white);
+    font-size: var(--sl-text-xs);
+    cursor: pointer;
+  }
+  .rp-status[data-state='building'] {
+    border-inline-start-color: var(--sl-color-accent);
+  }
+  .rp-status[data-state='failed'] {
+    border-inline-start-color: var(--sl-color-red, #d33);
+    color: var(--sl-color-red-high, #f88);
+  }
+  .rp-status[data-state='done'] {
+    border-inline-start-color: var(--sl-color-green, #3a3);
+  }
+  .rp-status[data-state='building'] > p:first-child::before,
+  .rp-stickybar-status[data-state='building']::before {
+    content: '';
+    display: inline-block;
+    width: 0.7em;
+    height: 0.7em;
+    margin-inline-end: 0.45em;
+    border: 2px solid currentColor;
+    border-inline-end-color: transparent;
+    border-radius: 50%;
+    vertical-align: -0.05em;
+    animation: rp-spin 0.8s linear infinite;
+  }
+  @keyframes rp-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* The compact bar under the top bar, over the content column only (left/width set by toolbar.js). */
+  .rp-stickybar {
+    position: fixed;
+    top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+    left: var(--rp-stickybar-left, 0);
+    width: var(--rp-stickybar-width, 100%);
+    z-index: 3; /* under the mobile "On this page" menu (4) and the nav (10) */
+    margin: 0; /* not Starlight's spacing between the title panel's children */
+    padding: 0.45rem var(--sl-content-pad-x);
+    background: var(--sl-color-bg);
+    border-bottom: 1px solid var(--sl-color-hairline-shade);
+    box-shadow: var(--sl-shadow-sm);
+    transform: translateY(-110%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.15s ease, opacity 0.15s ease, visibility 0s linear 0.15s;
+  }
+  .rp-stickybar.rp-shown {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .rp-stickybar-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    max-width: var(--sl-content-width);
+    margin-inline: var(--sl-content-margin-inline, auto);
+  }
+  @media (max-width: 72rem) {
+    .rp-stickybar-inner {
+      margin-inline: 0;
+    }
+  }
+  .rp-stickybar-title {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: var(--sl-text-lg);
+    font-weight: 600;
+    color: var(--sl-color-white);
+    text-decoration: none;
+  }
+  .rp-stickybar-status {
+    flex: none;
+    font-size: var(--sl-text-xs);
+    color: var(--sl-color-gray-2);
+  }
+  .rp-stickybar-status[hidden] {
+    display: none;
+  }
+  .rp-stickybar-status[data-state='failed'] {
+    color: var(--sl-color-red-high, #f88);
+  }
+  .rp-editbar.rp-editbar-compact {
+    flex: none;
+    margin: 0;
+  }
+  .rp-editbar.rp-editbar-compact[hidden] {
+    display: none;
+  }
+  /* Anchored headings land below the compact bar, not under it. */
+  :root:root:has(.rp-stickybar) {
+    scroll-padding-top: calc(1.5rem + var(--sl-nav-height) + var(--sl-mobile-toc-height) + var(--rp-stickybar-h, 3rem));
+  }
+
+  /* After a save, until the rebuilt page loads: the sidebar may be out of date (a renamed or new page). */
+  [data-rp-stale] {
+    opacity: 0.5;
+    transition: opacity 0.2s;
+    pointer-events: none;
+  }
+  .sidebar-content[data-rp-stale]::before {
+    content: 'Updating…';
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: var(--sl-text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--sl-color-gray-3);
+  }
+
+  /* The editor's body region on an entry page: space its first block as if the wrapper weren't there. */
+  .sl-markdown-content [data-rp-body]:empty {
+    display: none;
+  }
+  .sl-markdown-content [data-rp-body]:has(> :is(h1, h2, h3, h4, h5, h6):first-child) {
+    margin-top: 0;
+  }
+  .sl-markdown-content * + [data-rp-body] > :is(h1, h2, h3, h4, h5, h6):first-child {
+    margin-top: 1.5em;
   }
 </style>

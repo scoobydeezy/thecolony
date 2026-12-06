@@ -167,6 +167,8 @@ The thing that has appeared is not Evin Peakwalker restored to life. It is a fal
 
 Choose an unoccupied space large enough for the Huge manifestation on the actual map. Keep Gressa and the toy as separate positions, even if she dropped the toy when its active Bulk increased.
 
+# Encounter
+
 ## Running the Emergency
 
 | Keep in view | What matters |
@@ -195,19 +197,21 @@ Choose two or three concrete problems suited to the site: an obstructed exit, a 
 
 Show what changes when the Party intervenes. Someone gets out; a passage clears; Gressa is separated from the toy; Baby's behavior changes. The Party should learn how the situation works from consequences it can see.
 
-## The Opposition
+## Creatures
 
 ::embed{#creature.evin-baby}
 
-### Encounter Tactics
+## Sources
+
+::embed{#source.evin-cloth-toy}
+
+## Rules
+
+### Tactics
 
 Baby uses **Scramble to Mother** to close on Gressa, striking those who obstruct its path. Its other abilities make the space between them dangerous. If that connection is broken while the Incursion is active, apply its **Tantrum**: a tactically useful separation makes the current manifestation more dangerous before it can be Dispersed.
 
 Let the Party discover the relationship through behavior rather than a required knowledge check. Do not treat a successful Strike as a solution to the underlying Weight.
-
-## The Source
-
-::embed{#source.evin-cloth-toy}
 
 ### What the Party Can Do
 

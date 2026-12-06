@@ -283,7 +283,7 @@ SEREVAN: “Ah. There you are. Come in, please.”
 
 He turns to Kelda with a small, warm smile.
 
-SEREVAN: “Captain Varruk. Thank you for bringing our guests. And for your report. Thorough as ever.”
+SEREVAN: “Captain Varruk. The Light Remains. Thank you for bringing our guests. And for your report. Thorough as ever.”
 
 Kelda inclines her head with unmistakable respect.
 
@@ -491,9 +491,15 @@ SEREVAN: “Thank you for suffering through our caution. Now, I have no intentio
 He inclines his head.
 
 SEREVAN: “You are free to continue your inquiries. I shall see that the introductions I've offered are sent—and that Maelyn knows to expect you, should you choose to stay at Pilgrim's Rest. Where you go from there is, of course, your decision.”
+
+Serevan considers you one last moment.
+
+SEREVAN: "Until the Veil is Lifted."
+
+KELDA: "The Light Remains."
 :::
 
-Kelda or another officer sees the Party out. Serevan has acknowledged its ability and offered practical introductions and hospitality without recruiting it, guaranteeing access to another faction's restricted facilities, or surrendering the Order's authority. He hopes the Party will look outward toward the Duskwood, but he has also given it a chance to examine genuine containment work.
+Kelda sees the Party out. Serevan has acknowledged its ability and offered practical introductions and hospitality without recruiting it, guaranteeing access to another faction's restricted facilities, or surrendering the Order's authority. He hopes the Party will look outward toward the Duskwood, but he has also given it a chance to examine genuine containment work.
 
 ## The Investigation Opens
 

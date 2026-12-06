@@ -8,7 +8,7 @@ Node 24 (`nvm use` reads `../.nvmrc`). Astro 7.4 needs Node 22.23.4 or later.
 
 | | |
 |---|---|
-| `npm run serve` | **With the app.** Builds the GM book, serves it on port 4321 (proxied by `ng serve` at http://localhost:4200/docs/) and rebuilds on every save. Search works. |
+| `npm run serve` | **With the app.** Builds the GM book, serves it on port 4321 (proxied by `ng serve` at http://localhost:4200/docs/) and rebuilds on every save (into `dist-next.nosync/`, then copied into `dist/` when it passes, so the served book is never half-built). Also serves the editor's live preview (`/docs/__preview`). Search works. |
 | `npm run dev` | **Writing.** Live-reload GM book on its own port, http://localhost:4322/docs/. No search, and "← Colony" goes to `localhost:4200`. |
 | `npm run dev:designer` | Designer book (source docs, notes, migration status) at http://localhost:4323/docs/ |
 | `npm run build` | GM build to `dist/`, then link validation and privacy scan. Fails on any problem. |
