@@ -36,7 +36,7 @@ provenance:
 **Objective:** locate Sundara’s actual grave and sound its whistle. **Board:** the cemetery prototype below; four individual Sundara slots plus the Troop. **Information:** individual Dispersals flare the nearest grave; Troop damage gives no probe. **Finish:** a truthful Name boundary ends the mass false Sundaras, while Old Town’s larger Weight remains.
 
 
-## GM Preparation and the Returning District
+## Before Play
 
 Use the exact 24-by-30 cemetery prototype below, with the private grave-number key and chosen true grave fixed before play. Only add the six calibration Anchors if earned in Act II; preserve their actual Names and positions.
 
@@ -52,6 +52,8 @@ Use the exact 24-by-30 cemetery prototype below, with the private grave-number k
 
 **Optional presentation:** printed cemetery art, a recorded sound for the whistle (no player has to blow a shared prop).
 
+## The Returning District
+
 :::read-aloud
 The missing part of the wall is back. Its broken stone ends against an unbroken black surface, with no mortar joints and no reflected light. Beyond it, the bell keeps ringing. Figures move between the graves. Tom calls out, “Sunny,” and more than one head turns.
 :::
@@ -64,7 +66,9 @@ At the correct grave, reveal the swallow, the recess and the damaged inscription
 
 **Record:** previous distinct grave tested, temporary flares, individual return slots, Troop state, whistle custody, genuine Name recovery, survivors, and the single capped Shattered front result. Carry any unresolved Wound and network losses forward independently.
 
-## Mechanical Reference
+# Encounter
+
+## Running the Cemetery
 
 Use :ref[Veiled Sundara]{#creature.veiled-sundara} and :ref[the Shambler Troop]{#creature.veiled-shambler-troop}. Earlier Named graves are legitimate calibration points, not retroactive rewards for an unplayed route.
 
@@ -208,19 +212,21 @@ If Tom is harmed, forcibly removed, or killed **before** Restoration, do not arb
 
 Record direct intervention, supported delegation, or the unattended deadline as the route to this **single** outcome. Do not automatically award Stable for a visit or reduce the score because other unrelated factions lost Assets. The same crisis can still change other NPCs, locations, and projects as separate events, without creating another Shattered Asset-status roll.
 
-### GM Truth / Remaining Tuning
+### GM Notes
+
+#### GM Truth / Remaining Tuning
 
 **Settled:** original Sources burned, Scar/Wound persistence, Tom as current dominant living Source, mass false-Sundara reconstruction, 24×30 cemetery / 71 markers, two-layer Troop + four individuals, nearest-stone Dispersal feedback, Model E graded readings, "Sunny" luring, six earlier Named Anchors if earned, whistle and Name ending, no automatic full Old Town cure.
 
 **Pending physical playtest:** final fence edges/gates, exact individual and Troop stats at party level, four emergence-point squares and timing adjustments, weathering/well obstruction placement, resonance DC and observation distance, battlefield approach scenes, and which champion/faction operations are live that night. The correct grave and calibration IDs above are **fixed for this paper layout**, but can be re-keyed *before* printing final components; never retcon a grave in response to a player deduction.
 
-### Systems Exercised
+#### Systems Exercised
 
 **Environmental Scars mature into Wounds; multiple original Sources and Rupture; dominant living Source; false mass Chorus of one Name; Troop as area pressure; combat-generated information; deterministic graded spatial deduction; player-driven tactical luring; prior Anchored graves as calibration; Stabilization without universal Anchoring.**
 
-## Grave Resonance and Calling
+### Grave Resonance and Calling
 
-## Grave Resonance — Trigger and Investigation
+#### Grave Resonance — Trigger and Investigation
 
 **Trigger:** An *individual* Sundara is reduced to 0 HP and **Disperses**. The **single nearest grave** to its last occupied square resonates (the corpses of real townspeople are not being consumed). Use Manhattan coordinate distance purely for this **investigation measurement**, not PF2e movement or attack range. With equal distance, use the lowest numbered grave. Number the 71 stones north-to-south, west-to-east. An NPC/non-PC dispersal can also cause a flare; only a player's observed or investigated flare becomes an actionable reading. **Troop segment losses and Troop Dispersal never produce 4–16 grave tests.**
 
@@ -243,21 +249,21 @@ Record direct intervention, supported delegation, or the unattended deadline as 
 
 **Skip redundant GM work:** An incidental kill produces a visible reaction but **not automatically a die roll or a clue report**. If ten bodies are Dispersed beside one stone, the GM only resolves a measurement when somebody deliberately interprets a flare. A repeated test is valid but the underlying spatial truth never changes.
 
-## Calling Sunny ◆ — Focus Recognition
+#### Calling Sunny ◆ — Focus Recognition
 
 **One action; auditory; encounter-specific.** The creature loudly calls "Sunny!" with the deliberate intent of drawing the reconstructions' attention. Treat this as a one-action focus of the Wound's Name-Recognition rather than a new general Diplomacy or Intimidation action. **All four individuals and the Troop within 60 feet that can hear it** prioritize the caller as a target until the end of their next turn. The first effective call in a round sets target priority; further calls that round do not oscillate the attention. Ordinary short conversation is still free/narrative, but **the mechanical lure consumes the one action**.
 
 A called Sundara still uses ordinary PF2e movement and attacks, and may attack a creature actively blocking its route. Calling does not teleport it, require it to approach a particular grave, override fences, or render it harmless. The attraction is to the **misrecognized Name and speaker**, not to an investigator's declared grave. Tom's initial call provides the **diegetic tutorial**. The party can choose its position and attack timing to make the **nearest grave** at death informative.
 
-## Terrain and Rest
+### Terrain and Rest
 
-## Wrought-Iron Fence / Optional Local Wound Reference
+#### Wrought-Iron Fence / Optional Local Wound Reference
 
 **Fence:** edge terrain, normally blocks passage across that edge; lattice does not categorically block vision, but grants cover when appropriate. Ordinary creature Athletics, object damage, Climb, Fly, teleportation, and line-of-effect rules work as usual. Broad gaps accommodate four-segment Troop geometry; narrow breaks can serve as individual shortcuts. **Final segment HP/Hardness and exact edge coordinates remain to be designed** with the physical map. Do not silently assume the Troop can flow through barred walls simply because it is a supernatural reconstruction.
 
 **Bottomless well:** optional localized Wound, large obvious hole in the floor. Its fatal drop or other danger must be telegraphed with actual terrain coordinates and appropriate falling/forced movement counterplay. It is **not** Sundara's grave, not a resonance source, and not a shortcut to full Old Town Resolution. Use only if it improves the battlefield rather than adding a fourth mandatory puzzle.
 
-## Ending — Source and Rest
+#### Ending — Source and Rest
 
 **Whistle:** Any creature may **Interact ◆** to bring the recovered ceramic swallow whistle to its mouth and sound it (or adjudicate routine item handling already established in the scene). If the sound can be heard by Tom and the active mass (run it as a scene-wide Pattern Recognition when sounded within the cemetery), every active Sundara and the Troop immediately stop attacking. Tom walks to the true grave, sees the damaged `SUNDA—` carving, and recognizes the complete Name, **Sundara**. No final roleplay-success threshold, Diplomacy roll, or separate Recall Knowledge gate. If Tom is unavailable or cannot hear, re-establish an actual audible/Recognition pathway rather than firing the effect remotely through arbitrary walls.
 
@@ -265,7 +271,7 @@ A called Sundara still uses ordinary PF2e movement and attacks, and may attack a
 
 **Serious failure:** If Tom's Source is actually destroyed, use the general Rupture and uncontrolled Spill rules from the Veiled rules, including plausible new Scars and more severe Wound behavior. Do not hand-wave this into success because the zombie bodies disappear.
 
-## Quick GM Track
+### Quick GM Track
 
 - [ ] Initial accidental **Perception tell** delivered at the first observed individual Dispersal.
 - [ ] Current **Troop HP / segments**, four independent Sundara slots and next reconstruction opportunities.

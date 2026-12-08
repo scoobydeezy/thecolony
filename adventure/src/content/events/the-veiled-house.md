@@ -25,9 +25,11 @@ provenance:
     heading: Manor Route 5 — Witnesses > The Veiled House → Witness Me > The Veiled House
 ---
 
-## GM Preparation and Custodial Warning
+## Before Play
 
 No map, miniatures or props are needed; :ref[Witness Me]{#encounter.witness-me} lists its own components if play continues into it. Put the warning before the temptation. If Celia accompanies the Party, use her actual knowledge; otherwise an available custodian can state the recorded caution without inheriting her biography or all her expertise.
+
+## Entering the House
 
 :::read-aloud
 The house has been cared for without being made comfortable. Marks show where things once stood. At one doorway a round iron fitting remains in place, its worn mounting surrounded by the traces of repeated inspection. The instruction beside it is short: do not move it.
@@ -108,6 +110,6 @@ Permit ordinary observation and questions. The Witnesses can describe their empi
 
 The caretaker’s former opposition to the Witnesses is a discovery in the records. It does not make modern Celia omniscient about the correct arrangement.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[Witness Me]{#encounter.witness-me} owns the changed topology, room records and Context submission. Removing the Knocker opens the Wound; replacing it alone does not undo the full maze.

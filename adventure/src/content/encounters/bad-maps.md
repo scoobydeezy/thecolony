@@ -61,7 +61,7 @@ Kivren believes the return will force a hidden wound into the open. They anticip
 
 Kivren can recognize the Party in the streets and choose a moment when Gressa will be nearby. Gressa lives in Abiding Way, but she has ordinary reasons to move through the city: buying or selling something, collecting supplies, visiting a neighbor, or dealing with a practical obligation. Choose a reason that fits the location and the people already in play.
 
-### Where to Begin
+#### Where to Begin
 
 | Where the Party goes | How the encounter enters play |
 |---|---|
@@ -71,7 +71,7 @@ Kivren can recognize the Party in the streets and choose a moment when Gressa wi
 
 **Use the first plausible opportunity after the House of Abiding**, or soon after leaving the Clearing House if the Party never follows the Calling.
 
-## Before the Danger
+### Before the Danger
 
 Let the Party meet Gressa as a person before she becomes the center of an emergency. She is a tiny, frail, elderly goblin who has plainly spent years in poverty. Her clothes have been patched so often that little of the original fabric remains, and her hands are thin and unsteady. Yet she can still count a merchant's change at a glance. What unsettles people is not simply her age or her circumstances, but the way her attention keeps slipping back to a baby nobody else believes exists.
 
@@ -111,7 +111,7 @@ If Vara is present, she can ask Gressa or another resident about an incorrect la
 **Keep this opening brief and responsive.** Gressa should be memorable and visibly troubled, not a comic spectacle or a diagnosis for the players to solve. Her poverty is real; so is her competence, and so is the grief no one around her knows how to acknowledge. Don't require a conversation, a map puzzle, or a clue before Kivren acts.
 :::
 
-## Kivren Returns the Toy
+### Kivren Returns the Toy
 
 Kivren approaches Gressa with a small, carefully wrapped bundle. They are a tengu with a pale patch around one eye—an appearance the Party may remember later. Their manner is watchful but eager; once Gressa recognizes the object, Kivren becomes almost unable to look away.
 
@@ -133,7 +133,7 @@ Kivren can say they believe the toy belonged to Gressa's family and ask if she r
 
 If the handoff is prevented, **the Incursion does not begin**. The dangerous object, Gressa's reaction, and Kivren's attempted operation remain meaningful leads. Kivren may try again under credible circumstances, but don't undo a successful intervention by declaring that Gressa touched it anyway.
 
-### When Gressa Takes the Toy
+#### When Gressa Takes the Toy
 
 Once contact actually occurs, use the Incursion Trigger from :ref[the cloth toy]{#source.evin-cloth-toy}.
 
@@ -191,29 +191,29 @@ The scene's moving parts are people with their own purposes:
 - **Uldren**, if present, keeps Vara in sight, directs people away from danger, and calls for help. His immediate priority is protecting her without abandoning others.
 - **Kelda and the Order** protect civilians, help control the Source, and investigate what happened. They need not be present at the start to prove their competence.
 
-### Civilian Stakes
+#### Civilian Stakes
 
 Choose two or three concrete problems suited to the site: an obstructed exit, a fallen stall, someone helping a slower neighbor, or people caught between the manifestation and Gressa. They are reasons to act, not mandatory skill challenges. Use the actual map, ordinary PF2e actions, and the creature's behavior to establish their danger.
 
 Show what changes when the Party intervenes. Someone gets out; a passage clears; Gressa is separated from the toy; Baby's behavior changes. The Party should learn how the situation works from consequences it can see.
 
-## Creatures
+### Creatures
 
 ::embed{#creature.evin-baby}
 
-## Sources
+### Sources
 
 ::embed{#source.evin-cloth-toy}
 
-## Rules
+### Rules
 
-### Tactics
+#### Tactics
 
 Baby uses **Scramble to Mother** to close on Gressa, striking those who obstruct its path. Its other abilities make the space between them dangerous. If that connection is broken while the Incursion is active, apply its **Tantrum**: a tactically useful separation makes the current manifestation more dangerous before it can be Dispersed.
 
 Let the Party discover the relationship through behavior rather than a required knowledge check. Do not treat a successful Strike as a solution to the underlying Weight.
 
-### What the Party Can Do
+#### What the Party Can Do
 
 - **Protect people.** Move Gressa or bystanders to safety, open escape routes, and keep the manifestation from reaching her.
 - **Follow the evidence.** The toy, Gressa's response, and Baby's single-minded movement all point toward a surviving relationship.
@@ -224,7 +224,7 @@ Let the Party discover the relationship through behavior rather than a required 
 
 Full Identity Restoration is not expected here. The Party can recognize that a mother-child relationship survived; it cannot yet recover the complete life that makes the enormous-infant reconstruction false. Protecting people and containing unresolved Weight are real successes.
 
-## Dispersal and the Stabilization Window
+### Dispersal and the Stabilization Window
 
 ::embed{#rule.dispersal-and-stabilization section="Dispersal"}
 
@@ -282,7 +282,7 @@ Give the Party room to respond. Kelda will explain that the Order needs to estab
 
 If the Party has already exposed or captured Kivren, presented compelling evidence of what caused the danger, or prevented the handoff entirely, use Kelda's judgment rather than forcing the arrest reveal. She may request formal statements, escort the Party for questioning, or secure the toy without detaining everyone. Adapt :ref[Prisoners]{#event.prisoners} to the relationship actually established, rather than manufacturing an arrest to reach the next page.
 
-### Securing the Source
+#### Securing the Source
 
 ::embed{#rule.containment section="Containment"}
 

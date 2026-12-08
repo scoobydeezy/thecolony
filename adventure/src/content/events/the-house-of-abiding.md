@@ -40,7 +40,9 @@ provenance:
 - **Appointment:** An EGRESS representative is expected at the House for Vara's routine pre-Reading assessment. No new encounter or named NPC is required.
 - **Materials:** No tactical map or miniatures are needed. A folded map and pencil are useful optional props.
 
-## A House Full of People
+## Arrival and Introductions
+
+### A House Full of People
 
 The Calling bells are still ringing as the Party reaches the :ref[House of Abiding]{#location.house-of-abiding}. Neighbors crowd the hill with flowers, ribbons, food, and good wishes. The celebration is sincere; inside the House, it has also created a great deal of work. Gifts must be received, visitors accommodated, rooms prepared, and the newly Called Keeper settled in.
 
@@ -66,7 +68,7 @@ Vara has stopped to help. She knows that at least one old well is now a bakery a
 
 Let the volunteer's problem remain ordinary. The Party may help with directions, compare the map to the volunteer's instructions, or simply watch Vara work through it. No check is required to recognize the obvious discrepancy. Once they have a workable route, the volunteer can make the delivery. **The bread gets delivered**; this small act of help matters in its own right.
 
-## Meeting Vara
+### Meeting Vara
 
 Vara notices the newcomers almost immediately. They look like people who have been somewhere beyond the Colony, and that is enough to make them interesting to her.
 
@@ -86,7 +88,7 @@ Give the Party room to answer. Vara is curious, socially fearless, and intereste
 
 Before the conversation gets very far, Uldren notices who she is speaking to.
 
-### A Protective Introduction
+#### A Protective Introduction
 
 :::read-aloud
 The grey-haired man has spotted Vara. He descends the steps, his expression composed but suddenly intent, and comes to a stop squarely between her and your group. His voice is impeccably courteous.
@@ -148,7 +150,7 @@ ULDREN: “I have no doubt. But you also have appointments to keep.”
 
 Let an interested Party ask more as the conversation unfolds. Uldren can explain the celebration and the public responsibilities of a Keeper without volunteering the Reading's hidden consequences. His brevity should feel like an overworked steward minding his schedule, not a suspicious refusal to answer ordinary questions.
 
-### A Household That Knows Her
+#### A Household That Knows Her
 
 Uldren has been searching for Vara because she has missed a meal and several people are waiting to congratulate her. He checks the volunteer’s directions and sees the delivery on its way, then quietly makes space for Vara to finish talking without allowing the household’s obligations to disappear.
 
@@ -176,7 +178,7 @@ He takes a wrapped roll from his satchel and offers it to her without another wo
 
 Uldren's care should be evident in his competence. He keeps Vara fed, accommodates her interests, and protects her dignity amid the celebration. He is also responsible for the arrangements surrounding her Reading. The Party need not understand that contradiction yet.
 
-## A Conversation About Maps
+### A Conversation About Maps
 
 Let Vara react to what the Party shares, rather than running through a fixed list of questions. She may ask how a traveler knew a road was safe, sketch a route incorrectly and laugh when corrected, or ask a PC what the strangest thing they encountered was.
 
@@ -196,7 +198,7 @@ Treat this as a genuine interest, not a rehearsed statement of the campaign's ph
 
 If a player offers a travel story, hold on to a specific detail Vara reacted to—a place, nickname, embarrassing detour, or clever correction. It can become a natural callback at the Reading **only if the table actually shared it**.
 
-### If They Ask About the Calling
+#### If They Ask About the Calling
 
 Vara is excited and uneasy in uneven measures. She has dreamed of other lives and recognized places she has never visited. Everyone keeps congratulating her, arranging her rooms, and telling her how important she will be. She understands that the Colony is counting on her, but does not yet understand the full consequences of the Reading.
 
@@ -338,7 +340,7 @@ If the Party's proposed plan is plainly unsafe, let Uldren say what would make i
 Do not turn Uldren into a secret dice gate. The Party must have a fair chance to secure his agreement through an appropriate plan; an imaginative alternative that genuinely includes Vara can count. If a disagreement is with **Uldren**, rather than a refusal by the **Party**, do not automatically treat it as the Party denying Vara agency.
 :::
 
-## Leaving the House
+### Leaving the House
 
 If the Party advocates for Vara and makes a workable plan, Uldren takes a few minutes to gather supplies and settle the appointment. Their departure follows naturally from the map and the conversation they have just shared.
 

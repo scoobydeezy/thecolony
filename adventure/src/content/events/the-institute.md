@@ -48,9 +48,11 @@ provenance:
     heading: Manor Route 3 — EGRESS Institute > The Institute → Playing for Keeps > Branch Texture
 ---
 
-## GM Preparation and Demonstration
+## Before Play
 
 Check prior EGRESS visits and Gressa's actual state. Prepare the :ref[Vault comparison catalog]{#handout.vault-comparison-catalog} and the five-record GM key in Playing for Keeps. Keep that key behind the screen. No map, miniatures or props are needed. The catalog's Names are recorded labels, not restored relationships.
+
+## At the Entrance
 
 :::read-aloud
 A figure at the entrance turns with exact, economical movements. Beyond it, a technician checks a label against a second label before opening a case. The interruption is dealt with by authorization, entered and acknowledged, before anyone calls it a welcome.
@@ -114,6 +116,6 @@ EGRESS still possesses Vara's pre-Reading Engram under her recorded identity eve
 Vara can encounter both her own pre-Reading Engram and Marek's record as ordinary candidates inside the comparison set. Their presence can make the route intensely personal without requiring either one to be the hidden subject.
 :::
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[Playing for Keeps]{#encounter.playing-for-keeps} owns the Vault experiment, roster, deduction and emergency. Declining the experiment leaves other routes available and does not trigger it secretly behind the Party’s backs.

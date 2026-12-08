@@ -57,7 +57,7 @@ provenance:
 **Objective:** identify the subject by exact comparison results, Disperse the stalker, and reintegrate authentic Memory through the Core. **Board:** six sectors and one Core; eighteen candidate Engrams; one of five OCC records selected by the Party. **Track:** open routes, Closure Capacity, loaded/validated candidate, hidden stalker position, and Source Pressure during Dispersal.
 
 
-## GM Preparation and Experiment Brief
+## Before Play
 
 Prepare a public Vault board and an identical GM board. The public board shows the Core, sectors, terminals and known corridor states; the GM copy tracks the unseen Occlusion. Print the :ref[comparison catalog]{#handout.vault-comparison-catalog}. Select the hidden subject solely from the chosen OCC record's fixed GM key. Do not choose a different answer to reward or defeat a deduction.
 
@@ -75,6 +75,8 @@ Prepare a public Vault board and an identical GM board. The public board shows t
 
 Use :ref[the Vault map brief]{#map.engram-vault-board} to construct its topology. For a first grid drawing, make each outer sector a 20-foot square and each corridor section 30 feet long, with bends where needed to preserve the connections. Mark length along every connection; crossings without a junction do not connect. PCs use those actual lengths and ordinary movement, while Stalk uses the authored route sections. Confirm these staging distances against the Party before play.
 
+## The Experiment Brief
+
 Give the players an idle demonstration of the terminal controls before activating the experiment. They can choose positions; no narration assigns six PCs to six sectors. Explain that loading a candidate projects it, that only one channel can run, and where the ordinary exit is. Keep the hidden subject and the coming failure secret, not the controls their characters can inspect.
 
 :::read-aloud
@@ -87,7 +89,9 @@ At a Smash, give the exact count and show the capacity loss. At validation, desc
 
 **Record:** chosen OCC, each candidate tested and Smash count, sector capacities, closure requests, failed reseal route, active/validated terminal, sighted locations, hidden location, participant conditions, and Core reintegration. Afterward retain damage, record Engram/Frame access terms, and distinguish authentic Memory from a restored person. Use the app for actual Asset or personnel changes; the deduction grid remains a scene worksheet.
 
-## Reference at the Table
+# Encounter
+
+## Running the Experiment
 
 Use :ref[the corrupted Engram]{#source.corrupted-engram} and :ref[the stalking Occlusion]{#creature.corrupted-engram-occlusion}. The boards, candidate table and comparison procedure belong here.
 
@@ -390,22 +394,24 @@ EGRESS may also offer voluntary baseline recordings to Darkwing. A later Proxy c
 
 More importantly, Darkwing now understands the Vault's logo-topology, comparison channels, corridor isolation, and corrupted-Engram failure mode. That knowledge can matter directly during **The Breach**.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 **Memory, authentic Engrams, corrupted Engrams, Frames and Proxies, Engrams as Sources, comparison as possible Recognition, non-diagnostic candidate-imposed Forms, hidden movement, EGRESS-logo routing topology, Memory-domain sectors, cooperative corridor closure, sector Overload, degrading Closure Capacity, deterministic Mastermind clues, fleeing / frightened / dazzled / off-guard / stupefied / grabbed condition pressure, normal Veiled Dispersal inside an objective encounter.**
 
-## Vault Actions and State
+### Vault Actions and State
 
-## Vault DC
+#### Vault DC
 Unless another rule specifies otherwise, technical emergency checks against the Engram Vault use **DC 32**.
 
 This DC is intentionally lower than the Occlusion's Ability DC. The Vault is difficult equipment being operated under emergency conditions, not an offensive ability of the Creature 14 Incursion.
 
-## PC Movement
+#### PC Movement
 Darkwing uses **ordinary Pathfinder movement** through the mapped Vault. There is no special player-facing Traverse Corridor action.
 
 The route-link abstraction belongs only to **Stalk**, allowing the hidden Occlusion to move predictably on the GM topology board while PC Speed, Stride, Step, difficult terrain, mobility abilities, and positioning continue to function normally.
 
-## Corridor State
+#### Corridor State
 Every outer sector has five numbered routes and begins with **Closure Capacity 5**.
 
 A sector can request CLOSED on a number of routes up to its current Closure Capacity. All other routes are requested OPEN.
@@ -417,7 +423,7 @@ A sector can request CLOSED on a number of routes up to its current Closure Capa
 
 At the beginning of Vault Lockdown, every sector has Capacity 5 and requests CLOSED on all five routes.
 
-## Reconfigure Containment ◆
+#### Reconfigure Containment ◆
 **CONCENTRATE, MANIPULATE**
 
 **Requirement:** You are adjacent to and able to operate the terminal in your current outer sector; that sector is not currently Overloaded by an active comparison cycle.
@@ -428,7 +434,7 @@ Resolve shared-corridor AND gates immediately.
 
 No check is required.
 
-## Sector Overload
+#### Sector Overload
 Whenever a character begins either **Load Engram** or **Hot-Load Engram**, that sector immediately becomes **Overloaded**.
 
 While Overloaded:
@@ -444,7 +450,7 @@ A failed Hot-Load specifies its own Overload duration.
 
 The sector remembers its pre-Overload closure configuration. When Overload ends, it attempts to restore that configuration subject to current Closure Capacity and any immediate Smash failures.
 
-## Load Engram ◆◆
+#### Load Engram ◆◆
 **CONCENTRATE, MANIPULATE**
 
 **Requirements:** You are adjacent to a sector terminal; no comparison terminal is currently active; choose one of that sector's three candidate Engrams.
@@ -455,7 +461,7 @@ At the end of the activity, the chosen candidate becomes the Vault's sole **acti
 
 The candidate cannot be voluntarily unloaded or replaced until the comparison cycle ends.
 
-## Hot-Load Engram ◆
+#### Hot-Load Engram ◆
 **CONCENTRATE, MANIPULATE**
 
 **Requirements:** As **Load Engram**.
@@ -469,7 +475,7 @@ The sector immediately **Overloads**, then you attempt **Crafting, Occultism, or
 
 A failed Hot-Load does **not** occupy the Vault's global comparison channel. Another sector can attempt to load a candidate while the failed sector remains Overloaded.
 
-## Emergency Egress ↻
+#### Emergency Egress ↻
 **FORCED, MOVE**
 
 **Trigger:** The Corrupted Engram Occlusion **enters your Vault sector** or **first manifests in your sector**.
@@ -497,7 +503,7 @@ A creature without a reaction available does not attempt Emergency Egress and re
 
 A creature that deliberately enters a sector already occupied by the Occlusion does **not** trigger Emergency Egress merely for approaching it.
 
-## Smash
+#### Smash
 A **Smash** is both an exact comparison clue and physical damage to the sector's redundant containment infrastructure.
 
 For each Smash:
@@ -513,7 +519,7 @@ A later **Reconfigure Containment** can assign the sector's surviving Closure Ca
 
 The simplest randomization is to use five numbered corridor tokens and draw from the eligible set. If using dice, any fair method that selects among the currently eligible routes is sufficient.
 
-## Correct Comparison — Validated Engram
+#### Correct Comparison — Validated Engram
 A **3 / 3** comparison produces **0 Smashes** and marks that authentic candidate Engram **Validated**.
 
 Validation means Darkwing has **Recovered** the authentic Memory belonging to the subject underneath the corrupted reconstruction. It does not yet Restore that Memory to the Source.
@@ -529,7 +535,7 @@ When validation occurs:
 
 This creates a predictable post-solution lure without leaking identity information beforehand.
 
-## Reintegrate Memory ◆◆
+#### Reintegrate Memory ◆◆
 **CONCENTRATE, MANIPULATE**
 
 **Requirements:**
@@ -547,7 +553,7 @@ The action **Restores Memory** before Reconstruction Pressure from this two-acti
 
 The corrupted recording is not erased. It remains an accurate record that an Occlusion once experienced itself as the subject. What changes is EGRESS's ability to mistake that recorded experience for the subject's complete identity.
 
-## Core Lockdown
+#### Core Lockdown
 Vault Lockdown secures the Corrupted Engram's physical housing but does not make the Core inaccessible forever.
 
 Outer-sector corridor controls still determine whether a sector's spoke into the Core is OPEN. Characters can therefore return physically to the Core by ordinary Pathfinder movement once they create a route.
@@ -556,7 +562,7 @@ The Source vessel itself remains mechanically locked into its housing until the 
 
 ---
 
-## GM Safety Valve — Emergency Power Reroute ◆◆
+#### GM Safety Valve — Emergency Power Reroute ◆◆
 **CONCENTRATE, MANIPULATE**
 
 This action is **not part of the initial player-facing procedure**. Introduce it only if containment attrition is making the Vault collapse faster than the encounter remains playable, most naturally when a sector reaches **Closure Capacity 1**.
@@ -578,7 +584,7 @@ The action represents rerouting auxiliary power and bypassing damaged redundancy
 
 ---
 
-## Playing for Keeps — Running Notes
+### Playing for Keeps — Running Notes
 
 - **Hook:** Darkwing's Manor map contains **`#-9.#3/#-OCC/R#22-3`**; EGRESS finds five matching corrupted records, and Darkwing chooses which one to test.
 - **Novel experiment:** EGRESS has not previously loaded an OCC Engram into the full Core comparison lattice. Orlo knows the suffix and proceeds deliberately because the Institute believes the containment and measurement are sufficient.
@@ -600,12 +606,14 @@ The action represents rerouting auxiliary power and bypassing damaged redundancy
 - **No special anti-combat rule:** if Darkwing needs breathing room, killing the current reconstruction is exactly what Dispersal is for.
 - **Orlo is not required:** after Lockdown, the encounter must remain solvable without an EGRESS expert explaining the rules. Orlo may survive, become separated, be incapacitated, or die without creating a mechanical softlock.
 
-## If the Party Leaves or Refuses the Experiment
+## If the Party Does Not Intervene
 
 No full-power comparison means no authored Incursion. EGRESS can still discuss its research and the damaged reference. If the Party escapes after activation, preserve damage, the selected record and any validated evidence; staff can contain the emergency without being awarded Memory Restoration offscreen. Access to the Vault remains a matter of actual relationships and resources.
 
 :::design
-## First-Pass Tuning Notes
+## GM Notes
+
+### First-Pass Tuning Notes
 
 The Occlusion is intentionally built as a **Creature 14** rather than Creature 15. For a six-character level-12 Darkwing party (the expected level is 12 or 13, possibly higher), the Vault's isolation and objective pressure already increase the danger of individual contact. The creature should strongly threaten one isolated PC while remaining practical for several PCs to Disperse when they successfully converge on it.
 

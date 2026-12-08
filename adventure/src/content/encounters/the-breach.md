@@ -38,7 +38,7 @@ provenance:
 **Objective:** respond to the containment emergency while preserving EGRESS’s capacity. **Run:** three campus spotlights, then Mother/brood plumbing and Sheep observation as the situation permits. **Track:** two return controls, circulation settling, barriers, suppression, observers, and actual escaped Sources. **No twelve-prisoner combat queue.**
 
 
-## GM Preparation and Operational Brief
+## Before Play
 
 Prepare the selected campus profiles and the components below. Check whether Evin's unresolved Weight actually occupies Cell 11. Put the Sheep observation rule and beam hazard beside the diagram before play; this danger must be legible before anyone becomes the sole watcher.
 
@@ -54,6 +54,8 @@ Prepare the selected campus profiles and the components below. Check whether Evi
 
 **Optional presentation:** a Dragon standee for its departure, sculpted Incursion miniatures, printed facility art.
 
+## The Dragon Departs
+
 :::read-aloud
 The roof tears open. A vast black shape rises through it and leaves, carrying its darkness against the fixed eclipse. Below, a Frame backs toward an exit with a wounded researcher behind it. The alarms continue. Whatever held the building together is still trying to operate.
 :::
@@ -66,7 +68,9 @@ Announce impending opaque closure in time for a real Sheep watch handoff. Put th
 
 **Record:** separate campus outcomes; two controls; settling, barrier and calibration rounds; Sheep observer and hazard state; retained, moved or escaped Sources; staff and Frames; and the Engram Vault's capped front result. In the app, record damage to Containment separately from the Vault. Do not make saving the reservoir automatically repair the Vault or Restore every prisoner.
 
-## Mechanical Reference
+# Encounter
+
+## Running the Breach
 
 - :ref[Caretaker]{#creature.evin-caretaker} and :ref[Bed]{#creature.caretaker-bed} only if the unresolved Weight was routed here; otherwise :ref[Embrace]{#creature.the-embrace}.
 - :ref[Glassblower]{#creature.the-glassblower}, :ref[Stitcher]{#creature.the-stitcher}, optional :ref[Bellringer]{#creature.the-bellringer}, :ref[Guards]{#creature.containment-guard}, :ref[Mother]{#creature.the-mother}, and allied :ref[Frames]{#creature.egress-security-frame}.
@@ -203,17 +207,19 @@ These are the **prepared baseline triage consequences**, determined by where the
 
 Write that one front result, stance, and actual surviving people and containment consequences into the Act III state before *The Burden*. Its prepared direct/delegated/unattended baselines are conditional on actual actions; other crises have their own outcome definitions.
 
-### Systems Exercised
+### GM Notes
+
+#### Systems Exercised
 **Classified Occlusion population, Frames vs Incursions, cell-bound Reconstruction, EGRESS's use of `-OCC` Engram signatures, Relationship Restoration within a distributed Incursion, persistent brood/Anchor, regulated Scar Boundary versus lethal Horizon, engineered containment rather than resolution, lethal observation, Source conservation, simultaneous Act III faction operations.**
 
-### Open Design / Staging Notes
+#### Open Design / Staging Notes
 - The Dragon's eventual destination and possible distant telepathic call are intentionally not answered here; no later-campaign consequences are imposed as present facts.
 - The exact research experiment that produced the central Scar remains unrecovered EGRESS history; the site has an explicitly measured Source Level/Class and present Boundary/Horizon rules.
 - The Breach's dramatic sequence is an expected route through an **active crisis**, not a script that overrides clever counterplay or live faction goals. The three campus spotlight Incursions can be interleaved with Frame assistance and evacuation rather than forced into three exhaustive fights.
 
-## Cell-Bound Return
+### Cell-Bound Return
 
-### Cell-Bound Reconstruction — Facility Exception
+#### Cell-Bound Reconstruction — Facility Exception
 An unresolved Incursion that has been **Dispersed away from its assigned cell** reconstructs **in that original cell** instead of at its previous body's position **only if**:
 
 1. its actual Source vessel remains within the cell's recorded containment focus;
@@ -224,10 +230,10 @@ Use the Source's ordinary **Class-based Stabilization Window** and Reconstructio
 
 **Exceptions:** The Dragon's Source actually travels with it. The Mother's distribution and Restoration are defined separately. The Nurse/Bed remain one Incursion and use their existing joint Dispersal rules. If any Source has genuinely moved, apply the normal Source rules rather than forcing a respawn in its former cell.
 
-### Classified Sources, Not Automatically Resolved
+#### Classified Sources, Not Automatically Resolved
 EGRESS maintains an authentic **Source vessel and measured profile** in each occupied cell. The facility has been using a captured Incursion's genuine subjective Memory to produce **`-OCC` Engrams**; those corrupted records can key a known signature or help compare against authentic Engrams without constituting truthful Identity Restoration themselves. Each active prisoner remains a separate Source except where a case explicitly defines a shared/distributed Source. There is no free transfer of prisoners' Weight into the central Scar merely because the bodies encounter its Boundary.
 
-### Registered Source Index
+#### Registered Source Index
 
 - :ref[Waiting Woman’s Bench]{#source.egress-waiting-woman}
 - :ref[Bellringer’s Handbell]{#source.egress-bellringer}
@@ -242,9 +248,9 @@ EGRESS maintains an authentic **Source vessel and measured profile** in each occ
 - :ref[The Dragon’s Scale]{#source.egress-dragon}
 - Cell 11 uses :ref[the same transferred Evin Weight]{#source.evin-cloth-toy}; never add a second copy.
 
-## Background Effects
+### Background Effects
 
-## Background / Optional Containment Effects
+#### Background / Optional Containment Effects
 
 These are **not extra compulsory fights**. They provide a small runnable consequence when the Party approaches an otherwise offscreen resident. The GM may use level-appropriate creature statistics if a player insists on fighting rather than bypassing or containing one.
 
@@ -254,23 +260,23 @@ These are **not extra compulsory fights**. They provide a small runnable consequ
 - **Cell 11 — Nightmare Nurse.** Use the existing **Evin Peakwalker Reconstruction (Caretaker / Nightmare Nurse) — Creature 13** and the **Bed — Creature 10**, their joint rules, and the original Class II Source values. If that unresolved Weight was never actually routed here, there is no Nurse to fight, and the cell is empty.
 - **Cell 12 — Dragon.** A Creature 15 or higher, visually a full black dragon; **do not run combat** as the default campus scene. Its carried original scale-Source travels with it, so the cell's Reconstruction geometry cannot recall it. Its further behavior/destination is deliberately unauthored.
 
-## Return to Service
+### Return to Service
 
-## Reinitialization and Recapture
+### Reinitialization and Recapture
 
-### Phased Return to Service
+#### Phased Return to Service
 At the conclusion of the **full round of returning fry**, the motherhood Restoration and hydraulic circuit stabilize. EGRESS's **perimeter field barriers then energize and seal**, including an **opaque Sheep cell boundary**. Inform players at least one full intervening round in advance that opaque shutters and cell barriers will activate; this is visible on warning lamps and announced by staff or instruments. A successful intervention can delay or alter closure.
 
 **After one further full round**, the stored signature-specific suppression calibrations finish coming online in the intact cells. Until then, an Incursion already present may remain active but trapped by the barrier; it is not automatically teleported, killed, or Stabilized. Cells whose physical boundary is actually destroyed need ordinary repair or Frame perimeter security before they qualify as successfully recaptured.
 
 **Sheep exception:** Cell 04's boundary becomes **opaque when fields first seal**, but its own signature suppression does not complete until the **next round**. The intervening period **requires uninterrupted living/Frame observation** through a still-open aperture, an already-positioned inside watcher, or another actual visible line. The instantaneous loss of the last watcher is lethal; the beam hazard and the expected loss of an outside sightline make the risk a clear tactical problem, not an unannounced cinematic execution.
 
-### Recapture Operation
+#### Recapture Operation
 After barriers and appropriate suppression are functional, Frames and PCs can **Disperse** a loose Incursion and let its Source reconstruct or remain suppressed inside the original cell under **Cell-Bound Reconstruction**. This is containment, **not** truthful Resolution. Use local or faction-established Frame capabilities to adjudicate ordinary recapture elsewhere; do not simulate a dozen independent turns when PCs are not there.
 
-## Running the Facility
+### Running the Facility
 
-## GM Operational Reference
+#### GM Operational Reference
 
 **Default spotlight lineup:** (1) Nightmare Nurse/Bed **if unresolved and routed here**, otherwise Embrace; (2) Glassblower; (3) Stitcher, or Bellringer as deliberate substitute. The three are separate exterior engagements, interleaved with Frame battles and evacuation, not one twelve-creature initiative.
 

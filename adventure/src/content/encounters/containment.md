@@ -142,7 +142,7 @@ RECEPTION FRAME: “Is there anything *else* I can help you with?”
 
 She knows the campus directory and approved public information; she is **not a source for confidential patient records, Keeper research, the Engram Vault, or the origins of the Proxies**. She does not know about Serevan's appointment or independently direct the Party to Occ-Con unless they **specifically ask about containment**. Her answer about the Order remains a polished endorsement of the partnership, not a general appointment-routing instruction. If the Party independently visits other campus areas, provide ordinary public access and real staff rather than steering it forcibly toward containment.
 
-### If the Party Can't Find Its Way
+#### If the Party Can't Find Its Way
 
 Nix has been expecting the party and has been watching the arrivals log for a likely match. If the Party spends an extended time at the flagship without finding the relevant directions—or keeps asking unproductive questions after indicating it has business at the Institute—Nix can recognize them and use the flagship's announcement system.
 
@@ -252,7 +252,7 @@ If the Party has already been admitted through legitimate means, adapt Nix's arr
 
 **If the Party asks why the Frames sound so human:** Nix may explain that a **Frame** is the mechanical body and a **Proxy** is a Frame expressing a loaded experiential record. **NIX: “We select Engrams based on the required skills needed for a task, but other memories can sometimes leak through.”** 
 
-### Through the Restricted Wing
+#### Through the Restricted Wing
 
 :::read-aloud
 Nix leads you beyond the gate into a series of bright, immaculate workspaces. There are no grand lecture galleries here. Instead, instrument rooms open onto narrow observation bays; cabinets of carefully indexed materials stand behind glass; and thick doors carry precise designations beside controls that Nix pauses to operate.
@@ -352,6 +352,8 @@ NURSE: “Shhh.”
 | **Restoration** | The truth is a grown child who cared for Gressa—not a professional nurse. Restoration ends coercive care; it does **not** require the Nurse to gain human anatomy. |
 | **Controlled routing** | A compatible **Class II** receiver can free Gressa while leaving Weight unresolved. **She cannot consent while unconscious.** Wait for her to recover, or record any transfer undertaken without her consent as such. |
 
+### Encounter Setup
+
 **The situation as initiative becomes possible:** The second dose has been administered by the Nurse, Gressa is unconscious inside the tuned boundary, and **Dr. Fil is dead** on the ward floor (or held by the Nurse, as described). The new Pattern has not been classified, and the receiving cell is not ready for it. Place the Nurse, Bed, surviving staff, Veyra, Nix, and any visiting PCs according to the map. The Party may act immediately; the Nurse need not charge them unless they interfere with its idea of care. The death has already happened in the opening and does not repeat.
 
 The encounter is a conflict between distinct purposes:
@@ -364,7 +366,7 @@ The encounter is a conflict between distinct purposes:
 - **The Bed** defends the Nurse and holds **one** patient. It has its own tactical presence, but is not a second Echo or Source.
 - **Vara and Uldren**, if present, respond to immediate danger. Uldren keeps Vara safe; neither supplies the solution merely by attending.
 
-### After the Nurse Appears
+#### After the Nurse Appears
 
 The medication discrepancy, successful second dose, Dr. Fil's death, and the Nurse's reveal **have already happened in the observation-ward read-aloud**. Do not repeat them. Give the Party the immediate choice to intervene, retreat, question Veyra, or study the creature. The opened bottle Dr. Fil carried is still unused; the syringe that dosed Gressa belongs to the manifestation. Gressa remains unconscious, breathing steadily behind the tuned lattice.
 
@@ -372,29 +374,29 @@ The Nurse does not follow her killing with a triumphant attack. She treats it as
 
 **Veyra** loses her composure for a genuine instant at the death, then begins directing staff to isolate the ward and measure the unfamiliar signature. **Nix** focuses on keeping everyone outside the immediate danger and establishing what their instruments actually prove. Neither reduces Dr. Fil's death to a joke or an opportunity for an easy combat trigger. His loss remains a consequence of the Institute's inability to anticipate an unclassified reconstruction.
 
-### Stakes in the Ward
+#### Stakes in the Ward
 
 Keep the room physically intelligible. The tuned lattice boundary is protecting the ward against the known reconstruction, not keeping every new effect from appearing. Staff need exits; Gressa needs a safe path; charts and apparatus need time to be secured. The Nurse's four hand slots, the Bed's one patient and their separate reactions make the core tactical choices visible. Show how intervention changes the situation rather than adding unrelated hazards or a compulsory second puzzle.
 
-## Creatures
+### Creatures
 
 ::embed{#creature.evin-caretaker}
 
 ::embed{#creature.caretaker-bed}
 
-## Sources
+### Sources
 
 The original :ref[Cloth Toy]{#source.evin-cloth-toy} profile establishes the transferred Weight's history and Class. **The toy Ruptured; Gressa is the current living Source.** Do not place an intact cloth toy on this encounter map or imply the Bed is another Source.
 
 ::embed{#source.evin-cloth-toy}
 
-## Rules
+### Rules
 
 ::embed{#rule.containment section="Tuned Suppression"}
 
 ::embed{#rule.containment section="Controlled Routing"}
 
-### Tactics
+#### Tactics
 
 **The Nurse:** It moves with the composure of someone following a routine of medication, household provision, and appointments, even after killing Dr. Fil. Its care is already coercive and lethal; interference gives it new targets, not a new moral character. It uses its lower hands to maintain up to **four** distinct hand-held patients, prepares sedatives for resisting patients, and uses **Visiting Hours Are Over!** to push nonpatients away. A successful ordinary Escape breaks that particular hold even while other held patients remain grabbed. The creature's printed actions own the free-maintenance behavior; do not invent extra hands or patients.
 
@@ -404,7 +406,7 @@ The original :ref[Cloth Toy]{#source.evin-cloth-toy} profile establishes the tra
 
 **Dispersal:** If the Bed is Dispersed it releases its occupant and the Nurse loses that shield and interception until it can reconstruct. If the Nurse Disperses the Bed Disperses with it. **They are one Echo / Pattern Incursion, and the Bed does not receive its own independent Stabilization Window or Source.** Consult the creature entries and governing Dispersal/containment rules for the actual reconstruction state.
 
-### What the Party Can Do
+#### What the Party Can Do
 
 - **Protect Gressa and staff.** Arrange safe movement and access, interrupt coercion without endangering the patient, or call for the orderly to clear the work area.
 - **Free patients.** Escape the Nurse's individual hand Grapples, free a restrained patient from the Bed, or target the Bed while accepting its plainly stated risks.
@@ -414,13 +416,13 @@ The original :ref[Cloth Toy]{#source.evin-cloth-toy} profile establishes the tra
 - **Press for truth rather than a label.** Recognize the grown child's Pattern and the missing Relationship, rather than accepting a classification that leaves coercive care intact.
 - **Make consent a real choice.** Gressa cannot answer while sedated. The Party can require EGRESS to wait until she recovers and can decide, or confront an Institute willing to transfer Weight without asking. Neither route makes silence into permission.
 
-## Classification, Evidence and Restoration
+### Classification, Evidence and Restoration
 
 **Pattern, not resemblance.** The twelve-foot Nurse is an absurdly literal conclusion about the Pattern **someone cared for Gressa**. Its exaggerated cap, apron, instruments, medicines and upright Bed are not evidence that Evin was a professional nurse. The real facts are medication, household supplies, rent, appointments and the continuous work of looking after someone vulnerable.
 
 **First secure the ward.** As the prior sedation begins to wear off, the chart reveals that the next dose was recorded before Dr. Fil could give it. The Nurse administers that dose and kills him; Gressa remains unconscious. The discrepancy is evidence of another Pattern already acting inside a supposedly controlled space. The tuned lattice is still working against the known Baby signature. EGRESS can use its instrumentation to classify the new **Echo / Pattern** profile, creating the possibility of tuned suppression and a receiving cell. That classification is not the same as understanding the life behind it. If the Party disperses or otherwise controls the Nurse, give it breathing room to examine the evidence; do not make an instant knowledge check stand in for documentary investigation.
 
-### Getting the Records Without Abandoning a Fight
+#### Getting the Records Without Abandoning a Fight
 
 The broader Pattern comes from the **Claims Registry**, not an unexplained knowledge roll. If the Party arranged evidence before visiting, Perrik's copies can arrive with the group. Otherwise Veyra can dispatch a real messenger once the ward is secure enough to spare a staff member. Do not produce a researched dossier in the space of one six-second combat round.
 
@@ -430,7 +432,7 @@ The records show **four recurring obligations**: medication purchases, household
 
 Classification and Restoration must remain distinguishable. A sufficiently classified profile may let EGRESS route the burden away while leaving the Nurse unresolved. Restoring the truthful Pattern may stabilize it, but does not by itself supply an Anchor or settle the Weight into Rest.
 
-## Controlled Routing and Consent
+### Controlled Routing and Consent
 
 Once Class, Pattern topology, a compatible **Class II** receiving cell and safe working conditions are established, routing can be completed as a supervised procedure **outside initiative**. Do not add an unannounced minigame or failure sequence. The receiver begins **unready**, and the GM marks it ready only when the actual requirements have been met. If the Party insists on attempting transfer during active interference, it must first secure Gressa and the apparatus.
 
@@ -462,11 +464,13 @@ EGRESS may eventually demonstrate genuine success: Gressa can return to ordinary
 
 **Record:** Gressa's unconscious condition; whether routing was deferred or performed without her consent; the receiver and its custodian if used; whether Pattern was classified or truthfully Restored; **Dr. Fil's death** and any further casualties; what the Party saw in secured areas; and its relationship with EGRESS. Gressa eventually leaving without Weight does not establish that Weight has reached Rest.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 
 **Tuned signature-specific suppression; living Source; alternate reconstruction profiles; Pattern; Echo with independent non-Source satellite; multiple Grapples and free maintenance; independent reactions and conditional patient damage; Claims Registry evidence; classification versus Restoration; consent; Class/Capacity-compatible routing; Containment versus Anchoring.**
 
-### Tuning and Playtest Watch
+#### Tuning and Playtest Watch
 
 The linked Nurse and Bed values, sedative, repulsion, interception and patient-damage fractions are intentionally aggressive. Playtest them **together**; the Nurse's former solo XP is not a safe estimate for the pair. Keep routing as a supervised procedure rather than inventing an initiative-based transfer challenge.
 

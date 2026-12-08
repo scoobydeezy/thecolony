@@ -46,9 +46,11 @@ provenance:
 ---
 
 
-## GM Preparation and Street-Level Opening
+## Before Play
 
 Choose one location or working relationship the players actually know, one visible emergency on their route, and one destination they can reach. Carry forward the Confluence's custody and the Observer's branch timing. Do not replay the eclipse's onset as a new event. No map, miniatures or props are needed.
+
+## The Light Thins
 
 :::read-aloud
 The light has been thinning while people work. Now someone stops with a shutter half closed. Farther down the street, two neighbors try to agree where a doorway used to be. A handcart keeps moving between them, its owner asking them to make room.
@@ -80,6 +82,6 @@ No new Keeper reads. The Party’s living reconstruction reconnects Vara with th
 
 The old cancellation behavior is gone because memory now has relationships outside the single closed chain. Do not erase those relationships to force the old rules to work one last time.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[Totality]{#event.totality} fixes the eclipse and opens the simultaneous fronts. Keep the branches’ personal consequences distinct even as their civic emergency converges.

@@ -97,7 +97,9 @@ If the players are doing everything *except* finding their way to the Clearing H
 He should feel completely unremarkable at this stage, only noticeable in retrospect as someone who's been watching the party all along.
 :::
 
-## At the Clearing House
+## The Clearing House
+
+### At the Clearing House
 
 The :ref[Clearing House]{#location.clearing-house}, in the Keeper District, handles the Colony's commercial records and continuing obligations. From the street it is an ordinary working office. Goods are being delivered, clerks are answering questions, and the Aspis Administrator, Perrik Tallow, is hard at work reconciling accounts.
 
@@ -115,7 +117,7 @@ A small goblin in an ink-stained coat appears from behind a tower of accounts. H
 One of the clerks rolls their eyes and indicates the only chair without papers on it and goes to fetch more stools.
 :::
 
-## The Mail for Pépé Sylvya
+### The Mail for Pépé Sylvya
 
 Perrik has a box of ordinary correspondence addressed to **Pépé Sylvya**: invoices, account statements, requests for guarantees, and returned letters. The writing is legible. The transactions are real. But Perrik cannot find a single person who remembers the addressee.
 
@@ -141,7 +143,7 @@ He looks from one of you to another.
 “I can account for almost everything. Except the people. I can't find the people. Please tell me that strikes you as a problem.”
 :::
 
-## The Bells
+### The Bells
 
 **Read this immediately after Perrik's final question.** Don't stop to work through the evidence table or wait for the Party to begin a full interrogation. They should scarcely have time to decide what to make of his story before something much louder claims the room's attention. If the players interrupted Perrik earlier, honor the interruption; let the bells break into the ensuing exchange instead of forcing him to finish every line.
 
@@ -169,7 +171,7 @@ Perrik does not wait to finish his accounting presentation. He and all of the cl
 Perrik knows the public understanding of the Reading: a Called Keeper is celebrated, a ceremony follows, and people believe it protects the Colony. He does **not** know that the Reading erases the Keeper or that it explains his impossible accounts. His relief reflects the nervousness he has observed in the city, not secret knowledge of the ritual's mechanics.
 :::
 
-### A Working Office, Even on the Way Out
+#### A Working Office, Even on the Way Out
 
 As Perrik reaches the door, a clerk catches him with a shipment waiting on an unresolved guarantee. His frantic momentum stops immediately.
 
@@ -179,7 +181,7 @@ He identifies the correct form without searching, gestures to the right ledger, 
 
 The Consortium's practical help and its financial leverage are both real. Perrik will explain the arrangement plainly if questioned. The comedy is in his presentation, not his competence.
 
-## Responses to Questions the Party may Ask
+### Responses to Questions the Party may Ask
 
 Perrik can keep answering questions during the walk, if the players pursue him, or on a return visit. Perrik may answer from memory as he moves; documents can be examined properly back at the Clearing House.
 
@@ -200,7 +202,7 @@ Perrik recognizes the potential threat and opportunity; he is **inferring** Aspi
 **“Why have there been so many administrators?”**  
 “You think I'm the first person corporate sent to try to fix this? This place goes through administrators like a dragon through peasants. Everyone arrives with a tidy little plan, but I'll tell you right now, the notes they leave behind get stranger and stranger. The administrator here before me? She was convinced there were mole people tunneling under the hills and taking people away. No offense to mole people.” He glances back toward the Clearing House. “At first I thought this assignment was a punishment. Now I know that it was.”
 
-## If the Party Remains Behind
+### If the Party Remains Behind
 
 The mail and ledgers remain available. Perrik can answer questions as he walks toward the House of Abiding, but a careful examination of the office's records is more naturally conducted if the Party stays behind or returns later. This is an open lead, not a compulsory investigation to complete before meeting Vara.
 
@@ -208,7 +210,7 @@ The mail and ledgers remain available. Perrik can answer questions as he walks t
 Pépé Sylvya was real. His written name survives, but the memories that would identify him do not. **Do not reveal his former office, Keeper history, or personal relationships in this scene.** Perrik has found the shape of an absence, not its explanation.
 :::
 
-### What the Records Show
+#### What the Records Show
 
 Perrik has more evidence than the Party needs to hear in one conversation. Use whichever records the characters ask about. A simple transaction can be checked without a roll: its arithmetic is correct, but a human participant is absent from living memory.
 

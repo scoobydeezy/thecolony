@@ -34,7 +34,7 @@ provenance:
 **Objective:** recognize and Name all six distinct lives. **Board:** one permanent Shell per PC (normally six), each with Head, Arms and Back fragments; Recognition Locks belong to configurations. **Track:** which lives are Named, current fragments, and Dispersal returns. **Limit:** this resolves the acute Chorus; Sundara’s grave, whistle and Name remain for Sunny.
 
 
-## GM Preparation and Arrival
+## Before Play
 
 Use the cemetery drawing and grave key in Sunny as the shared physical board, keeping its later solution hidden. Before play assign the six life kernels to six ordinary graves; use the later calibration positions if no positions have already been established. They must not include Sundara's grave. The player board shows many ordinary markers, with no six highlighted answers.
 
@@ -49,6 +49,8 @@ Use the cemetery drawing and grave key in Sunny as the shared physical board, ke
 
 **Optional presentation:** Shell miniatures with swappable parts, printed cemetery art.
 
+## Arrival
+
 :::read-aloud
 The newer wall leaves the ruins on its far side. Among them, someone has cleared a path barely wide enough for a barrow. An old groundskeeper works a stone back into its bed, tests it with one hand, and looks up. “Mind that corner, Sunny. It's loose.”
 :::
@@ -59,7 +61,9 @@ On manifestation, describe mismatched parts and demonstrate one fixed bodily tel
 
 **Run and record:** use a configuration row per Shell, including current fragments, lock, HP and return state. Keep the mechanical tell and skill matrix open. After Naming, put the new Name on its grave and leave it there. Preserve partial progress on retreat. At closure, Tom resumes a particular task rather than announcing that the whole district is healed. Record the six Names, actual grave positions, any unfinished lives, and what the Party learned about the source-burning disaster.
 
-## Mechanical Reference
+# Encounter
+
+## Running the Chorus
 
 Use :ref[Old Town Corpus and fragment packages]{#creature.old-town-corpus}. The six historical personal names printed there are working labels, never required answers.
 
@@ -116,14 +120,16 @@ The larger spill remains unresolved. Tom remains its dominant false attractor. T
 
 Darkwing leaves knowing both that the official Duskwood story is false and that Old Town's catastrophe is still, in an important sense, happening.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 **Chorus, Corpora, repeatable Shell tells, fragment-dependent Recognition DC, skill-relevance tiers, configuration-based Recognition Lock, player-authored Names, Named Boundaries, graves as restored Anchors, distributed Source fields, Resonance cascade, partial relief without full Resolution.**
 
 The complete action, six tell scripts, skill matrix, DCs, false-Recognition consequences, fragment-slot abilities, and randomized swap procedure belong in *the mechanical reference entries linked on this page*.
 
-## Recognition and Fragment Procedure
+### Recognition and Fragment Procedure
 
-### Recognize a Life ◆◆
+#### Recognize a Life ◆◆
 **CONCENTRATE, SECRET** — Encounter-specific two-action Recall Knowledge activity.
 
 **Requirements:** Choose one **currently manifested, unnamed Corpus** whose fixed Shell tell you have observed. It is not **Recognition Locked**. A Corpus can be targeted even if its current head, arms, or back belongs to someone else. The Grave field is accessible as a whole: the PC does not need to stand beside, select, or individually search a particular marker.
@@ -166,7 +172,7 @@ These DC tiers are a deliberate encounter-specific adjustment for a six-PC level
 
 **Last life:** All six must be Named. After five Named Boundaries, all surviving interchangeable Fragments belong to the last unnamed Shell and its mismatch modifier is **+0**. Use the same check if Darkwing still needs Recognition; the encounter does not end automatically at four or five Names. If Darkwing has already established the last connection through the other five, applying that truth and authoring its Name needs no redundant roll.
 
-### Fragment Redistribution
+#### Fragment Redistribution
 When an **unnamed** Corpus Disperses, resolve the following immediately:
 
 1. Roll **1d6 for its Head**. Swap that Head with the Head currently occupying the corresponding numbered Corpus.
@@ -186,7 +192,7 @@ No Fragment enters an abstract off-board pool.
 
 **Recognition Lock interaction:** After the three swaps, remove any Recognition Lock tokens from unnamed Shells whose Head, Arms, or Back **actually changed**. The Dispersed Shell can be Recognition Locked while absent; it remains ineligible to be targeted until it reconstructs, and a real piece change clears its token even during Dispersal.
 
-### Named Boundary
+#### Named Boundary
 When **Recognize a Life** succeeds, the party has truthfully connected that Shell to its particular grave and the life it represents. The player or party now **authors the personal Name**, because its original inscription is illegible. Speaking or otherwise presenting that authored Name immediately Restores the **Name** path; **there is no second action or skill check**. Existing printed personal names are GM working labels only, never required guess strings. A direct, fully evidenced connection already established through play likewise needs no redundant recognition roll.
 
 Resolve the Named Boundary immediately:
@@ -201,9 +207,9 @@ Resolve the Named Boundary immediately:
 
 A Named Boundary does not require the assembled true configuration to be tactically weaker than the scrambled one. Some true configurations are intentionally excellent combat packages. The hostility ends because the life has become truthfully bounded, not because understanding has weakened it.
 
-## Preparing the Six Bodies
+### Preparing the Six Bodies
 
-## True Configurations
+#### True Configurations
 These are mechanical fragment-owner labels, **not** player-facing historical Names. When a player authors a Name, keep the row's Shell number and piece assignment unchanged and record the new Name beside that row. The correct assemblies are:
 
 | Corpus | Shell | Head | Arms | Back |
@@ -217,7 +223,7 @@ These are mechanical fragment-owner labels, **not** player-facing historical Nam
 
 These true configurations are **not** intended to be uniformly weak. Ketha's Spear + Shield and Szik's Star-Staff + Lattice are deliberately strong coherent combinations.
 
-## Starting Scramble
+#### Starting Scramble
 Do not begin the encounter with correctly assembled lives.
 
 Before play, assign the eighteen migratory Fragments so that:
@@ -233,7 +239,7 @@ The **opening scramble may be curated** for readability and first-round drama.
 
 After the first Corpus Disperses, do not curate subsequent migrations. Resolve Fragment Redistribution by the dice and allow the Chorus to produce whatever combinations result.
 
-## Deliberately Uneven Combinations
+#### Deliberately Uneven Combinations
 Examples of desirable emergent configurations include:
 
 * **Star-Staff + Courier Rig** — mobile artillery that can use a two-action burst and immediately Step.
@@ -247,7 +253,7 @@ Examples of desirable emergent configurations include:
 
 Do not treat silly configurations as mechanical failures. They are evidence that genuine Fragments are being assembled without a stable Name boundary.
 
-## Readability Principle
+#### Readability Principle
 At any moment, a Corpus should be readable as four questions:
 
 > **Shell — Which underlying life am I tracking?**  
@@ -257,7 +263,7 @@ At any moment, a Corpus should be readable as four questions:
 
 A player should be able to watch a Corpus Disperse, see a Fragment physically change bodies, and immediately understand why the next creature now possesses that capability.
 
-## If the Party Leaves
+## If the Party Does Not Intervene
 
 Keep every Named Boundary already earned. Do not erase Names to reset the board. Tom remains at the cemetery; the surviving unresolved field can quiet again when the immediate confrontation ends, without resolving Old Town. The later Sunny encounter remains available.
 

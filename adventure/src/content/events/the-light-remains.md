@@ -21,9 +21,11 @@ provenance:
 ---
 
 
-## GM Preparation and Closing Images
+## Before Play
 
 Read the agreed proposal back in plain language before beginning. Correct any misunderstanding of destinations, consent or losses now. Prepare one image for its implementation, one personal callback, and one ordinary change in the Colony. Use the table's actual answer, not every possible ending listed below. No map, miniatures or props are needed.
+
+## Taking Their Places
 
 :::read-aloud
 There is work to do. People take the places they agreed to take. Someone checks a name; someone asks a question before accepting what is offered. The Book is here among them. This time, the arrangements around it are the ones you have made.
@@ -284,6 +286,6 @@ It should also preserve the question that answer was built to address:
 
 The light remains.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 Close with ordinary consequences made relevant by this table’s choices. The Observer’s Results pending is an open future, not a verdict or a sequel threat that invalidates the ending.

@@ -39,9 +39,11 @@ provenance:
     heading: Session 8 — The Confluence
 ---
 
-## GM Preparation and Assembly
+## Before Play
 
 Use what the application and your own notes hold from Act II to select the actual collision. No map, miniatures or props are needed. Write one immediate demand, one concrete action already underway, and one thing each participating faction will not willingly surrender. Bring two or three spokespeople into focus; other institutions can act through orders, staff, or absences. Do not conjure every faction leader into one room regardless of campaign state.
+
+## The Assembly
 
 :::read-aloud
 Someone has covered the ordinary business on the Assembly's table with new papers. A messenger waits for a signature before leaving. Another has returned without the person they were sent to fetch. Outside, work is already being done in the names of decisions the room has not yet agreed to make.
@@ -97,6 +99,6 @@ Record who has custody of people, evidence and Keystones; which goals changed; w
 The stopped-path rejected Reading follows the latest explicit user ruling recovered from Campaign Narrative Outline. It overrides the older export’s suggestion that the Book accepts a portion. User ruling, 2026-11-19: the second Reading happens while the Party is in the Assembly with the factions, and they do not interrupt it.
 :::
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[The Observer]{#event.the-observer} holds the complete reveal and ends Act II on both paths.

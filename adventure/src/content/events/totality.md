@@ -65,7 +65,7 @@ The Party’s distributed reconstruction of Vara has reopened the closed inherit
 **Objective:** coordinate responses to simultaneous emergencies. **Board:** the whole Colony. **Clocks:** actual operations and each encounter’s stated progression. **State:** five fronts, each with one outcome; Aspis and Kelda are independent relationship-led contributions.
 
 
-## GM Preparation and First Reports
+## Before Play
 
 Put five front cards on the table, initially recording only information available to the Party. Behind the screen, note each relevant Asset's current condition, the operation and champion actually present, the announced deadline, and the consequence if no response arrives. Track the five fronts together rather than as five independent pressure tracks.
 
@@ -77,6 +77,8 @@ Put five front cards on the table, initially recording only information availabl
 - A delegate roster, so the same people are not committed to incompatible operations.
 
 **Optional presentation:** a printed Colony overview map for placing the front cards.
+
+## First Reports
 
 :::read-aloud
 The shadow stops. For a few breaths the city seems to be waiting for the next thing to happen. Then a bell sounds from Old Town. Another warning comes from the direction of the Institute. Nearer at hand, someone calls for help by name.
@@ -120,6 +122,6 @@ Once Finale Pressure reaches 5, finish the current scene and begin :ref[The Burd
 Citywide deadline lengths are not settled. Announced fictional thresholds are the policy, not a synchronized numerical clock.
 :::
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 Darkwing can respond, delegate, negotiate or pursue another materially relevant action. The five fronts are concrete adventures, not a mandatory completion list.

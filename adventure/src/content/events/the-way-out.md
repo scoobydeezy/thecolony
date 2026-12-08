@@ -27,9 +27,11 @@ provenance:
     heading: Manor Route 4 — Dawn Assembly > The Way Out → Revolutionaries > The Historical Operation
 ---
 
-## GM Preparation and Quiet Evidence
+## Before Play
 
 No map, miniatures or props are needed; :ref[Revolutionaries]{#encounter.revolutionaries} lists its own components if play continues into it. Do not expose the completed stand-down instruction before its evidence supports it. Confirm Miriel's availability and the encounter's target priority.
+
+## The Passage
 
 :::read-aloud
 The passage was made for people who expected to use it. A brace has been fitted around a difficult patch of stone. The narrow places have been worked smooth where equipment would catch. Near the far end, the old masonry gives way to a different repair.
@@ -114,6 +116,6 @@ Miriel has inherited both sides of that history without knowing it:
 
 The breach and a compatible target trigger the encounter, not mere arrival on the island. Determine the target from the Reading path and present characters using the encounter’s instructions. Miriel’s inheritance supplies a personal stake, not authority to decide what the target must want.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[Revolutionaries]{#encounter.revolutionaries} begins when the old extraction conditions are reenacted. Its final lesson is that a rescue can reach someone and still have to accept their refusal.

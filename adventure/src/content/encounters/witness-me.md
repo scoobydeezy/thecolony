@@ -32,7 +32,7 @@ provenance:
 **Objective:** reconstruct the house’s last correct Context, then submit the whole arrangement at the Hearth. **Board:** repeated Hearth thresholds, waypoint rooms and six Context slots. **Track:** tested arrangement, five scored relationships, slate state and whether the Keeper is manifested. **Finish:** a correct submission restores the Wound; an incorrect submission sets the next manifestation’s Class.
 
 
-## GM Preparation and Room Handling
+## Before Play
 
 Prepare the components below, labelling the sixteen Hearth variants conspicuously.
 
@@ -48,6 +48,8 @@ Prepare the components below, labelling the sixteen Hearth variants conspicuousl
 
 **Optional presentation:** dressed room tiles for the Hearth variants, physical object miniatures. A repeated room keeps its established variant, objects, and exits; the draw procedure discovers a fixed topology rather than revising it to create drama.
 
+## The House Shifts
+
 Before rupture, draw the actual Parlor-to-South connection in view. If the knocker is removed:
 
 :::read-aloud
@@ -62,7 +64,9 @@ When the arrangement is correct, let the settled rooms provide confirmation befo
 
 **Record:** every reciprocal edge and local orientation, discovered rooms, object custody, submitted arrangements and wrong-count only, current Class, active manifestation, Keeper's response, and any knocker gift. Preserve the graph on a break or retreat. The Storage cache is ordinary treasure to allocate for the actual Party, not an additional puzzle reward already priced here.
 
-## Reference at the Table
+# Encounter
+
+## Running the House
 
 Use :ref[the Veiled House Source]{#source.veiled-house} and :ref[the House Keeper]{#creature.house-keeper}. Context is recovered locally; there is no Context Keystone.
 
@@ -257,14 +261,14 @@ Each puzzle waypoint contains its Context object and enough ordinary architectur
 
 The object itself does **not** identify the correct Hearth threshold.
 
-### Kitchen
+#### Kitchen
 **Object:** service bell.
 
 **Reliable evidence:** the historical Kitchen doorway carries door-swing scrape marks that match the warped arcs at the **North** Hearth threshold.
 
 **Red herring:** a cellar hatch makes **Down** feel natural.
 
-### Study
+#### Study
 **Object:** framed picture.
 
 **Reliable evidence:** the **East** Hearth doorway sits unusually far to the right of its wall, while the Study's historical entrance sits correspondingly far to the left of the matching wall.
@@ -273,28 +277,28 @@ The object itself does **not** identify the correct Hearth threshold.
 
 The Study also contains the surviving writings that reveal the forgotten Keeper's hostility toward the early Witness movement and the Order reports showing that removal of household objects worsened the site.
 
-### Garden Room
+#### Garden Room
 **Object:** freestanding hat stand.
 
 **Reliable evidence:** a dark-wood repair in the historical doorway jamb matches the repaired **West** Hearth jamb in material, height, and nail pattern.
 
 **Red herring:** the room's sunken floor and drainage channel suggest **Down**.
 
-### Bedroom
+#### Bedroom
 **Object:** pair of slippers.
 
 **Reliable evidence:** a balcony and visible exterior roofline establish that the room historically sat above the principal floor, supporting **Up**.
 
 **Red herring:** a descending service route elsewhere in the room can make **Down** superficially plausible.
 
-### Storage
+#### Storage
 **Object:** household key board.
 
 **Reliable evidence:** no windows, rough foundation stone, cool damp air, and unfinished joists establish a below-grade room, supporting **Down**.
 
 **Red herring:** trunks, seasonal blankets, rolled carpets, and old furniture make the contents feel attic-like.
 
-### Parlor
+#### Parlor
 The actual Parlor is the maze's exit waypoint.
 
 Its front door always opens normally to the outside.
@@ -305,7 +309,7 @@ Darkwing may leave the house if it wants.
 
 The route remains unresolved until the Wound is Stabilized.
 
-### Secret Storage Cache
+#### Secret Storage Cache
 The Storage room contains evidence of a physically bricked-up chamber behind one wall.
 
 This chamber is **not** represented in the topology deck.
@@ -404,16 +408,18 @@ The Greater Insistent Door Knocker no longer needs to remain in place as the sol
 
 The stabilized Keeper may offer it to Darkwing as thanks.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 **Context restoration, fixed procedural topology, local direction versus historical adjacency, location-Sources, Ward focus, true evidence reproduced in false placement, holistic reconstruction testing, Class as wrong-Context count, and institutional preservation learning from controlled opposition.**
 
-## Set the Hearth
+### Set the Hearth
 
 Darkwing can make a Context submission in **any Hearth copy**.
 
 The procedure cannot be completed while a House Keeper Incursion is active.
 
-### Requirements
+#### Requirements
 - the **Greater Insistent Door Knocker** is placed in the witnessed Parlor / South Context slot;
 - Darkwing has arranged any recovered puzzle objects among the other five Context slots in that same Hearth;
 - the slate is quiescent and has asked whether everything is where it belongs.
@@ -424,7 +430,7 @@ If the Knocker is not in its known Parlor slot, the slate does not score the arr
 
 The Parlor relationship is a given, not one of the five scored unknowns.
 
-### Commit the Arrangement
+#### Commit the Arrangement
 A creature writes a deliberate affirmative response on the slate: *yes*, *it is*, *everything is in place*, or equivalent.
 
 No skill check is required.
@@ -441,7 +447,7 @@ An absent object counts as incorrect.
 
 An object in the wrong Context slot counts as incorrect.
 
-### Failed Submission
+#### Failed Submission
 Count the five incorrect relationships.
 
 If the result is **1–5**:
@@ -458,7 +464,7 @@ While it remains active, the slate rejects all further submissions.
 
 After the House Keeper is Dispersed, the rejected Context claim no longer satisfies the Reconstruction Condition. The slate clears and Darkwing may revise the arrangement before trying again.
 
-### Correct Submission
+#### Correct Submission
 If all five scored relationships are correct, Context is Restored.
 
 No hostile Incursion manifests.
@@ -474,7 +480,7 @@ The stabilized Keeper is no longer a combatant and does not require a creature s
 
 The Greater Insistent Door Knocker is now safe to remove without reopening the Wound because the Parlor relationship is no longer carried only by that object's physical placement.
 
-## Stabilized House Keeper
+### Stabilized House Keeper
 When Context is Restored, the same Wound resolves into the coherent forgotten Keeper who once lived in the house.
 
 They were a committed Order of Theia institutionalist who believed the early Witness movement threatened the Colony's ability to contain mnemonic danger.

@@ -29,9 +29,11 @@ provenance:
     heading: Manor Route 1 — The Shattered > The Broken Bell → Old Town > The Broken Bell
 ---
 
-## GM Preparation and First Contact
+## Before Play
 
 Check Kivren's actual survival, custody, and recognizability after Bad Maps. Bring the Party's account of Gressa and the toy. No map, miniatures or props are needed. Read :ref[Kivren]{#npc.kivren-quozot}, :ref[Damaris]{#npc.damaris-holt}, and :ref[Tavia]{#npc.tavia-rusk} separately: their shared faction does not give them identical intentions.
+
+## First Contact
 
 :::read-aloud
 Someone is wiping a table while an argument continues over the last clean cup. The room beyond the tavern is quieter. A sheaf of papers has been squared against the table's edge; the person sitting beside it checks the order of the pages before looking up.
@@ -61,6 +63,6 @@ Kivren acknowledges using the Party as witnesses. Let Darkwing confront the actu
 
 The claim they can substantiate is that Old Town deserves direct examination. Do not give away Tom’s whole history or Sundara’s grave before the investigation. The later bell alarm remains a separate physical event; an unresolved map question about the original bell’s location is not evidence of a second named bell.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[Old Town]{#encounter.old-town} can follow now or later. Refusal leaves the evidence available; it does not force the Party into an ambush or settle the Shattered’s methods as correct.

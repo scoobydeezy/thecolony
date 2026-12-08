@@ -37,7 +37,7 @@ provenance:
 **Objective:** make welcome compatible with a guest’s real authority to leave. **Situation:** an open, ordinary inn; a neighborhood happily unavailable. **Track:** each affected guest’s At Home / Deeply At Home state and meaningful changes of circumstance. **Recovery:** Maelyn’s offering ceremony supplies an internal opportunity even if everyone critically fails. **No combat or maze is required.**
 
 
-## GM Preparation and Welcome
+## Before Play
 
 Prepare the components below. Reuse people, objects, food or rooms the Party actually encountered at the Rest. Choose each affected guest's real outside obligation before play; the Wound makes that obligation feel less urgent rather than erasing it.
 
@@ -50,6 +50,8 @@ Prepare the components below. Reuse people, objects, food or rooms the Party act
 - An Offering Chest marker, offering and refusal cards, and one private influence-state note per PC. A card can stand in for a PC's personal object.
 
 **Optional presentation:** printed inn art, a physical chest.
+
+## Welcome
 
 :::read-aloud
 The door stands open. Inside, someone moves along a bench to make room. Cups are being passed from hand to hand. A shape too tall for its chair bends carefully around the table, listening to a story. Maelyn sees you and reaches for another place setting.
@@ -67,7 +69,9 @@ Run the Offering Chest ceremony even if everyone failed the entry save. Invite a
 
 **Record:** each influence state and distinct recovery trigger; whose departure was chosen, permitted, or forced; what Maelyn understood; offers accepted or refused; and functional Cult availability. A completed truthful act can end the Wound without the preferred speech. Record the one front result and preserve any individual guests' separate unresolved circumstances.
 
-## Mechanical Reference
+# Encounter
+
+## Running the Sanctuary
 
 Use :ref[The Welcome That Never Ends]{#hazard.welcome-that-never-ends} for its DC, recovery results and counteraction. The rules below explain the situation and the actual limits on agency.
 
@@ -204,10 +208,12 @@ These are prepared triage outcomes, not immunity from direct player decisions. A
 
 **GM outcome flags:** (1) Did the Wound achieve truthful Stabilization? (2) Which PCs and significant guests remain influenced or have departed? (3) Did Maelyn recognize her blind spot and exercise Choice? (4) Cult front = Pilgrim's Rest condition = +2/+1/+0 Finale Pressure; (5) Cult Insight and Relationship entering *The Burden*; (6) any genuine Veiled guests/Anchors whose circumstances changed independently.
 
-### Systems Exercised
+### GM Notes
+
+#### Systems Exercised
 **Supplied mnemonic Weight; location-Source → Wound under Totality; false Context applied equally to living people and Veiled; emotion and meaningful Choice; genuine desire versus unconstrained consent; existing Cult practice as internal counterexample; truthful release without a compulsory NPC speech or combat; physical rescue versus environment-wide Restoration; five concurrent Act III crises and selective intervention.**
 
-### Remaining Mechanical Implementation
+#### Remaining Mechanical Implementation
 Place the hard Welcome DC, hazard level/traits, repeated-departure save details, counteract/suppression options, and any special recovery-save adjustments in the mechanical reference entries linked on this page or the campaign's applicable hazard-rules source when the Party's level and resources are fixed. This encounter is deliberately complete **without** an additional clock, maze, numeric puzzle, or custom combatant.
 
 ## Front Handoff

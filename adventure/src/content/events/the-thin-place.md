@@ -29,7 +29,7 @@ provenance:
     heading: Manor Route 2 — Cult of the Unknown > The Thin Place → The Shape of Someone > Darkwing's Rite
 ---
 
-## GM Preparation and Hospitality
+## Before Play
 
 Prepare the components below from the Shape's mechanical entry. Do not pretend unavailable earlier artwork has been reproduced. Keep the demonstration's ordinary object separate from the central Face.
 
@@ -42,6 +42,8 @@ Prepare the components below from the Shape's mechanical entry. Do not pretend u
 - A Face marker (a plain mask card works) and a separate marker for the demonstration object.
 
 **Optional presentation:** illustrated artwork for the twelve Forms, a reflective blank mask for the Face.
+
+## Hospitality
 
 :::read-aloud
 There is clay drying beside a bowl of water, and charcoal dust on a folded cloth. A rough little carving stands beside a painting someone has worked on for years. At the center of the room rests a smooth, blank face. Maelyn makes room at the table before asking what brought you here.
@@ -124,6 +126,6 @@ Offer each participant an artwork and ask what stands out or what it reveals. Pr
 
 The mask began as a mundane contemplative object. Generations of attention supplied real mnemonic Weight. The projecting was real even though the supposed external Someone was not established. Let the Party discover this through cause and effect in the rite instead of having Maelyn announce the solution.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[The Shape of Someone]{#encounter.the-shape-of-someone} begins if the rite coheres into a Composite. A refusal or early correct insight must be honored. The Cult’s later lesson in The Open Door concerns keeping, not repeating this same projection puzzle.

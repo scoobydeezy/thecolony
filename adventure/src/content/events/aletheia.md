@@ -28,9 +28,11 @@ provenance:
 ---
 
 
-## GM Preparation and the Woman After the Office
+## Before Play
 
 Set the combat counters aside, keeping injuries, commitments and custody in your notes. Bring the :ref[Carrying the Weight]{#handout.carrying-the-weight} handout and only the reunion prompts relevant to this Party. No other props are needed. Aletheia is a practical, attentive person, not an oracle delivering the ending.
+
+## The Woman After the Office
 
 :::read-aloud
 The black surface resolves into a woman. Her attention goes first to the people around her, then to the Book. She steadies it as if its pages might be damaged. When she speaks, she gives her name without ceremony.
@@ -209,6 +211,6 @@ Use :ref[Anchoring and Resolution]{#rule.anchoring-and-resolution}. Identify rea
 The separate Sundara fallback is connective material. It preserves her non-Keeper identity without retroactively resolving her front.
 :::
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[The Light Remains]{#event.the-light-remains} opens with The Final Reading. It implements the agreed answer without another boss phase or final success roll.

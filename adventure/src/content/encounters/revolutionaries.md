@@ -49,7 +49,7 @@ provenance:
 **Objective:** recognize that the target owns the decision, then voluntarily stop the tug. **Board:** two-wide Faceoff formations and a nine-space Progress Track (−4 to +4). **Track:** Front occupants, Line readiness, target Strain, and the six rescuers. **Important:** neither endpoint resolves the Wound.
 
 
-## GM Preparation and the Person in the Middle
+## Before Play
 
 Prepare the components below. Describe the damaged fourth maneuver diagram when the Party examines it; no separate evidence prop is needed. Assign each mirror a current PC's outward resemblance with one wrong anatomical detail. Use the existing squad statistics, never copies of PC abilities. Read Miriel and, if applicable, Vara before choosing their responses.
 
@@ -64,6 +64,8 @@ Prepare the components below. Describe the damaged fourth maneuver diagram when 
 
 **Optional presentation:** mirror miniatures that resemble the PCs, a printed tunnel backdrop.
 
+## The Person in the Middle
+
 :::read-aloud
 Six figures approach through the route you have reopened. One holds its shoulders the way one of you does. Another carries a familiar outline of equipment. Then it moves, and the resemblance fails: an elbow bends where no elbow should be. They make room for one another with practiced precision.
 :::
@@ -76,7 +78,9 @@ When the Party meets Restore Choice's requirements, the remembered Captain's com
 
 **Record:** target, their stated choice, Progress, Front readiness, shared reaction, Strain and current HP, mirror positions, whether a voluntary stop or Dispersal occurred, and what evidence revealed the historical refusal. Keep injury and damaged relationships afterward. Access to the Dawn Charter follows the actual agreement; it is not automatic ownership of a family inheritance.
 
-## Opposition and Source
+# Encounter
+
+## Running the Faceoff
 
 The :ref[tunnel]{#source.extraction-tunnel} supports six fixed roles: :ref[Captain]{#creature.rescue-captain}, :ref[Breaker]{#creature.rescue-breaker}, :ref[Binder]{#creature.rescue-binder}, :ref[Shield]{#creature.rescue-shield}, :ref[Skirmisher]{#creature.rescue-skirmisher}, and :ref[Rear Guard]{#creature.rescue-rear-guard}. Their appearances borrow the actual Party’s silhouettes; their statistics never copy PC sheets.
 
@@ -405,14 +409,16 @@ The most important revolutionary maneuver was not the one that reached the Keepe
 
 It was the one where the rescuers stepped aside.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 **Choice / Agency, Choice Resonance, Wound reconstruction, narrow-front formation combat, opposed Line Checks, PF2e control as objective play, packed-file Shove, reversible progress pressure, coercion from both directions, and Restoration through voluntary relinquishment of control.**
 
-## Formation Actions
+### Formation Actions
 
 **Faceoff positions:** Two columns × four ranks per side (Front, Support, Rear, Reserve). The target stands between the opposing Front ranks. The Party chooses its starting ranks; the remembered rescuers' starting arrangement is in the owning encounter.
 
-## Formation Traits
+#### Formation Traits
 **Formation** actions are encounter-specific movement options.
 
 Unless an action says otherwise:
@@ -428,7 +434,7 @@ A side with a **Formation Reaction (↻)** has one shared reaction token for tha
 
 ---
 
-## Relief ◆
+#### Relief ◆
 **FORMATION, MOVE**
 
 **Requirements:** You are directly behind a willing ally in the same column.
@@ -441,7 +447,7 @@ Neither creature changes columns.
 
 ---
 
-## Cross ◆
+#### Cross ◆
 **FORMATION, MOVE**
 
 **Requirements:** You are diagonally behind a willing ally in the opposite column.
@@ -454,7 +460,7 @@ Swap spaces with that ally.
 
 ---
 
-## Line ◆◆◆
+#### Line ◆◆◆
 **FORMATION, MOVE**
 
 **Requirements:** You occupy the rear-most occupied square of a continuous column of willing allies, and at least one ally occupies a square ahead of you in that column.
@@ -472,7 +478,7 @@ If any creature in the file cannot move, or if the destination rank for any part
 
 ---
 
-## Packed File — Shove in the Tunnel
+#### Packed File — Shove in the Tunnel
 The tunnel is too narrow for ordinary forced movement to function normally against a packed formation.
 
 When a creature is **Shoved directly backward away from the Line along its own column**, occupied allied squares can transmit the Shove through a continuous file.
@@ -489,7 +495,7 @@ On a successful Shove:
 
 This exception applies to **Shove** only. Reposition and other forced movement use their normal rules.
 
-## Progress, Strain and Restoration
+### Progress, Strain and Restoration
 
 Use a nine-space Progress Track.
 
@@ -517,7 +523,7 @@ When the Line Check moves the marker, the newly occupied row's effects begin on 
 
 ---
 
-## Line-Ready
+#### Line-Ready
 A creature is **Line-Ready** if it:
 
 - occupies one of its side's two Front spaces;
@@ -530,7 +536,7 @@ A grabbed creature is normally immobilized and therefore is not Line-Ready.
 
 ---
 
-## Line Check
+#### Line Check
 At the end of every round, after all creatures have acted, resolve one opposed Line Check.
 
 For each side:
@@ -558,7 +564,7 @@ A Line Check never moves the marker more than one space.
 
 ---
 
-## Tug Strain
+#### Tug Strain
 Whenever a Line Check moves the marker one space, the target takes:
 
 > **2d6 nonlethal bludgeoning damage**
@@ -575,7 +581,7 @@ The tug does **not** end merely because the person at its center can no longer o
 
 ---
 
-## Restore Choice — Drop the Rope
+#### Restore Choice — Drop the Rope
 At the end-of-round Line step, before resolving a Line Check, test the following condition:
 
 - the target has clearly told both sides to stop, refused extraction, or otherwise expressed that the contest must end;
@@ -599,7 +605,7 @@ That is the point.
 
 ---
 
-## Full Dispersal
+#### Full Dispersal
 The Party can reduce the six rescuers to 0 HP normally.
 
 When the last active rescuer Disperses, the whole Incursion is Dispersed and the Source begins its normal Stabilization Window if the Reconstruction Condition remains true.
@@ -608,7 +614,7 @@ During that window, the Party may still Restore Choice by relinquishing control 
 
 If Choice is not Restored before the Window ends, the full six-rescuer Incursion reconstructs at full HP and resumes the encounter.
 
-## Rewards
+### Rewards
 
 The historical choice reframes the :ref[Dawn Charter]{#asset.dawn-charter} as the sixth :ref[Identity Keystone]{#rule.recovering-identity section="Keystones and Other Evidence Tools"}, supporting Choice. A Keystone is earned through the outcome and access established in play; it does not replace the target’s actual agency.
 

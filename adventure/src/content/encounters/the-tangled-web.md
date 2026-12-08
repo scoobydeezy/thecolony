@@ -37,7 +37,7 @@ provenance:
 **Objective:** protect the Ledger and establish true provenance. **Puzzle:** the original Focus plus exactly three historical heirlooms; four staged performances advance the Spider’s new craft. **Truth:** 02 teacup, 03 thimble, 04 key. **Counterfeit:** apparent Dispersal is voluntary withdrawal; persistent webs betray it. **Actual foe:** a level-20 entity, not a routine fight.
 
 
-## GM Preparation and the First Performance
+## Before Play
 
 **Production layout:** use a 240-by-80-foot gallery crop with its long axis west–east. Place the testing plinth at the center and mark the 100-foot radius. Keep the unused candidates in the outermost 15 feet at either end, beyond that radius; use side passages if the actual Hall arrangement requires them. Celia's desk is at the eastern end. Stage two defenders on each side of the central manifestation and the neutral routines in distant alcoves. Keep routes to the holdings and desk open enough for the actual miniatures. This authored extension is a tactical schematic, not a change to the city's surveyed geography.
 
@@ -55,6 +55,8 @@ provenance:
 
 Prepare four Witness defender tokens, Celia, the Spider, four neutral manifestations, the separate devotional Focus, twelve candidate objects/cards, and the four existing player-only document exports. Keep the correct trio and craft progress off player cards. Use a measured gallery with holdings beyond the 100-foot test radius; Act I's small Hall crop is insufficient for this operation.
 
+## The First Performance
+
 :::read-aloud
 The defenders are watching the center of the gallery. Between the displays, an enormous black leg bends, then folds away. Celia has the Ledger open at her desk. She keeps one finger on a line while reaching for another page. “Oh, good. Come round this side, please. Twelve possibilities. I've checked them. I'd very much like another pair of eyes.”
 :::
@@ -67,7 +69,9 @@ Present the documents together, then help players navigate actual references whe
 
 **Record:** selected trio, whether all other candidates are excluded, valid submitted tests, craft progress, defender state, decoded conventions, Focus custody, the new object's existence and carrier, and the Ledger's actual front condition. Restoring the craftsperson or preserving the Ledger does not retroactively unmake an independently completed object.
 
-## Reference and Handouts
+# Encounter
+
+## Running the Archive
 
 Use :ref[Counterfeit Weaver]{#creature.counterfeit-weaver} and :ref[the devotional Focus]{#source.spider-focus}. Give players :ref[Celia’s field procedure]{#handout.celia-field-procedure}, :ref[the examination card]{#handout.spider-focus}, :ref[the Ledger records]{#handout.ledger}, and :ref[the Concordance]{#handout.material-concordance}. Earlier visits use only :ref[the display labels]{#handout.hall-display-labels}.
 
@@ -189,17 +193,19 @@ These are prepared consequences, subject to actual play (including a decision to
 
 **GM outcome flags:** (1) Witnesses front = Ledger finale capability = +2/+1/+0 Finale Pressure; (2) key Witness survivors and Insight/Relationship for stance; (3) correct original three identified? (4) genuine Coherence vs counterfeit defeat? (5) Spider's fourth object absent / incomplete / complete / removed; (6) Spider's future independent Source status *unresolved*. An early genuine Coherence and a post-fourth counterfeit victory should not be narrated as mechanically identical to a party capable of detecting the difference.
 
-### Systems Exercised
+### GM Notes
+
+#### Systems Exercised
 
 **True provenance versus inference; archival decoding; deliberately induced Resonance; Coherence without HP Dispersal; counterfeit Dispersal that violates learned timing; persistent manifestation webs; level-20 trickster agency; distinct original Source and newly created memory; the Witnesses' capacity vs alignment; prior A Life and Pilgrim's Rest investigations as optional leverage.**
 
-### Remaining Production/Tuning
+#### Remaining Production/Tuning
 
 Author a hand-designed physical gallery map and miniatures; calibrate the Spider's web-backlash against the real party level; choose the fourth object's actual wearer and appropriately powerful item statistics. The source catalogue, documentary clues, field-note protocol, four-performance procedure, and finale handoff are complete in *:ref[the Ledger records]{#handout.ledger}*, *:ref[the Material Concordance]{#handout.material-concordance}*, and the mechanical reference entries linked on this page.
 
-## Ledger Consultation
+### Ledger Consultation
 
-## Ledger Consultation — PF2e Procedure (Encounter-Specific)
+#### Ledger Consultation — PF2e Procedure (Encounter-Specific)
 
 The usual action is **Recall Knowledge ◆** using Society, Occultism, Crafting, or appropriate Lore. Use a **moderate level-based DC for the actual party level** for ordinary code reading, adjusted reasonably for highly technical references or a character with the exact Lore; the exact number is deliberately party-sensitive, not the Spider's DC 42. Reading visible text, using the supplied codebook, comparing two physical objects, or identifying an obvious reference does **not** require a check.
 
@@ -212,7 +218,7 @@ The usual action is **Recall Knowledge ◆** using Society, Occultism, Crafting,
 
 **Non-repeat rule:** A check may be attempted once per investigator per genuinely new topic/record; repeating the same skill on the same fully known line doesn't create new clues. A new document, physical comparison, different skill approach, or later independent corroboration permits a meaningful new investigation. With unlimited theatrical time between tests, don't allow mechanical roll-farming. The party can solve the puzzle by working through the actual handouts without rolling.
 
-## Background Neutral Incursions — Behavior Only
+### Background Neutral Incursions — Behavior Only
 
 - **Cobbler (06):** A frightening huge black artisan raises a crescent knife, then cuts soles for oversized footwear. No attacks unless meaningfully provoked; it may provide safe footwear aid.
 - **Feeder (07):** A hunched immense bearer of a long hooked utensil ladles food into bowls. Its Form resembles a weapon-bearer; it is feeding people, not hunting them.
@@ -221,9 +227,9 @@ The usual action is **Recall Knowledge ◆** using Society, Occultism, Crafting,
 
 Other holdings may sustain smaller manifestations; their Sources do not have to be among the twelve tested objects or possess complete three-object networks.
 
-## Sealed GM Evidence Key
+### Sealed GM Evidence Key
 
-### Actual four-object Source topology
+#### Actual four-object Source topology
 
 1. **Original devotional Focus** (`F-00`): oldest visible reference Source held by the Spider. Its old owner is not recorded, but its genuine devotional Weight is part of the incursion's active locus. It is **not** one of the twelve candidate heirlooms.
 2. **#02 blue teacup:** repeated personal use at Station W-3 (`DOC.217`), later moved through House of Abiding **Post-Reading** (`HAB.PR`).
@@ -232,7 +238,7 @@ Other holdings may sustain smaller manifestations; their Sources do not have to 
 
 Three different possession types—daily use, craft practice, and private access—support **one original personal life** more convincingly than intake, manufacture, or devotional symbols alone. **This is the only trio that causes genuine Coherence with the Focus**. The original person's full name is still unknown; for this encounter reconstructing their genuine Pattern/Relationship and recognizing their ordinary identity is sufficient to break the false divine Form, while full Anchoring requires normal proof and a viable destination. The Spider knows the answer and has been delaying its discovery.
 
-### True but misleading cross-links
+#### True but misleading cross-links
 
 - **01 mitten + 05 top** genuinely belong to a child; both have `ACC.058`.
 - **01 mitten + 10 handkerchief + 02 teacup** share eight-return repair features under `PAT.017`; this is a common craft technique, not a single personal Source.
@@ -243,7 +249,7 @@ Three different possession types—daily use, craft practice, and private access
 
 All these leads are *true*. Their limitations are available in the actual dossier. None of the original twelve records is forged by the Spider.
 
-### Five GM questions with fixed answers
+#### Five GM questions with fixed answers
 
 **Why can Celia not simply identify the trio?** She selected twelve plausible exhibits and was about to compare their referenced documents. Her injury interrupts the only fluent specialist; the other Witness defenders understand fighting/containment but not the Concordance's evidentiary distinctions. The party can follow the written trail rather than receiving an answer.
 
@@ -255,12 +261,15 @@ All these leads are *true*. Their limitations are available in the actual dossie
 
 **What if the party catches the trick?** Let them refuse removal, quarantine the item, attempt authentic Coherence, bargain with the Spider, or pursue other plausible options. Do not automatically rescue the Spider's plan by fiat. She remains a level-20 entity with independent agency, but prefers deception to killing everyone.
 
-### The eleven-record-field Concordance remains authoritative
+#### The eleven-record-field Concordance remains authoritative
 
 `I`, `N`, `M`, `S`, `K`, `C`, `U`, `P`, `E`, `X`, `Z` plus **Notes**. No conservation `T` line. `N: 1 of 2` and `N: 1 of 25` denote authentic sets whose missing companion objects need not appear in this encounter. `U: NOM` means **Nominal**, `HAB.PR` is House of Abiding **Post-Reading**, `HAB.Pre` **Pre-Reading**, `CULT.DON` the Offering Chest donation channel. Condition record syntax remains `BRK:CRK.HL1R` / `BRK:CHP2`, uses `EX` not `OUT`. Full glossary: :ref[the Material Concordance]{#handout.material-concordance}.
 
 :::design
-## Tuning and Safety
+
+## GM Notes
+
+### Tuning and Safety
 
 This is a level-20 foe regardless of party level. If the party is well below level 16, any straightforward hostile use of its high-level DCs and damage can be lethal; telegraph superiority and provide noncombat alternatives as established. The four faux cycles are **narrative pressure**, not a balanced level-20 combat encounter. Before tabletop play, tailor the fourth item to its actual recipient, verify the actual party composition and level, and test web backlashes as very dangerous *optional* interventions with clear warnings. Do not accidentally make touching Celia's web an unavoidable deathtrap or demand level-20 checks to solve a paper-provenance puzzle.
 The fourth object remains intentionally tailored to an actual PC. Do not guess a recipient or finalize its powers without a party roster. It can be quarantined as an unactivated new creation in this draft; completing the Hall encounter does not force adoption.

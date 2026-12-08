@@ -82,7 +82,7 @@ Along the aisles, archivists in simple robes move quietly between desks and shel
 The place has the hush of a library, the endless business of a warehouse, and the care of a sanctuary.
 :::
 
-### Looking Around
+#### Looking Around
 
 Let the Party inspect the Hall. When describing the kinds of objects that can be seen here, pick some from :ref[the twelve objects]{#handout.hall-display-labels} that will be used during the later :ref[Tangled Web]{#encounter.the-tangled-web} encounter. Give what each label supports; don't turn this ordinary introduction into the later Spider puzzle or emphasize its eventual three relevant objects.
 
@@ -120,7 +120,7 @@ CELIA: “Though one mustn't make assumptions. Do come along.”
 
 If the Party arrives without Serevan's introduction, replace her reference to His Prominence with **CELIA: “I understand you've come about an object recovered after the disturbance. Let's see what we can establish.”** She needn't question the Party all over again: Kelda's report can accompany the toy. If they request confidential records or secured access, she weighs the purpose and risk rather than treating Serevan's courtesy as blanket permission.
 
-### The Witnesses at Work
+#### The Witnesses at Work
 
 Give the Party an unhurried glimpse of ordinary procedure before the cloth toy's intake: a numbered record, a storage decision, a repair preserved because it tells a story. **Let Celia show how she thinks in sequences rather than snapshots.** She moves naturally from a present mark to the earlier alteration that caused it, then to the next change it made possible. She is interested in the human choices suggested by those traces without confusing inference with fact.
 
@@ -164,7 +164,7 @@ The exhibit demonstrates her method: **observable evidence → sequence of chang
 - **“Are you somehow seeing the past?”** CELIA: “No, I'm looking at the evidence. If I could see the past, I assure you I wouldn't spend quite so much time deciphering inventories.”
 - **“Can you explain what happened in the street?”** CELIA: “I can tell you it's not the first time I've seen something rather like it. Not a giant baby, mind, that was a first. But that does bring us back to why you are here, doesn't it?”
 
-### Vara and Uldren
+#### Vara and Uldren
 
 If Vara and Uldren are present, Vara will be bored to death with the shelves full of trash—until the Incursion gives her something to think about. **Uldren is as unflappable as Celia**, but for different reasons: when danger begins, he moves Vara behind cover, watches the approaches to her position, and otherwise stays out of the Party's fight. He neither panics nor solves the encounter. His dealings with Celia remain **professional and unremarkable**. A player may notice that they share the surname Harthwright, but don't point out the marriage or stage affectionate banter. Answer plainly if asked.
 
@@ -251,6 +251,8 @@ CELIA: “Oh. Much smaller this time.”
 | **Coherence** | **The Party chooses** whether to bring the medicine case into the 30-foot connected network. Coherence produces one ordinary goblin man; it is not Dispersal or automatic Restoration. |
 | **Other witnesses** | Uldren, if present, calmly shields Vara and stays out of the fight. Gressa is **not present**. |
 
+### Encounter Setup
+
 Establish where the Party, Celia, her assistants, the toy, hobby horse, bow, medicine case, and available exits actually are. Begin initiative when actions are contested. Do not force the infant's first Scream if someone prevents it, and do not bring the Child in merely because the GM has run out of patience with the first beat.
 
 **The people and reconstructions in the room each have their own purposes:**
@@ -263,13 +265,13 @@ Establish where the Party, Celia, her assistants, the toy, hobby horse, bow, med
 - **Vara**, if present, watches and eventually offers her map analogy once all three inaccurate representations have appeared. She may help according to her position and capabilities. No additional Trust is awarded here.
 - **Uldren**, if present, remains notably unflappable. He gets Vara behind cover, keeps himself between her and danger where possible, and otherwise does not engage. His connection to Celia remains unadvertised.
 
-### Stakes in the Archive
+#### Stakes in the Archive
 
 Choose a couple of pressures natural to this working floor: an archivist guiding visitors from a crowded aisle, a cart of fragile objects, a ladder obstructing a safe route, or staff unable to hear through the Infant's cry. These are opportunities for intervention, not mandatory challenges. Let harm and broken objects matter, but do not invent damage or automatically destroy the collection to prove the battle is serious.
 
 Show the consequences of every useful action. Comfort silences the infant temporarily. Dispersal opens a brief pressure-clock window. Separating the Sources prevents reconstruction when the condition is broken. Finding the Child changes its game and can shift the bow. Bringing the medicine case into the network changes the entire Incursion.
 
-## Creatures
+### Creatures
 
 ::embed{#creature.evin-infant}
 
@@ -279,7 +281,7 @@ Show the consequences of every useful action. Comfort silences the infant tempor
 
 ::embed{#creature.evin-keeper}
 
-## Sources
+### Sources
 
 ::embed{#source.evin-cloth-toy}
 
@@ -289,9 +291,9 @@ Show the consequences of every useful action. Comfort silences the infant tempor
 
 ::embed{#source.evin-medicine-case}
 
-## Rules
+### Rules
 
-### Tactics
+#### Tactics
 
 **Infant:** It reaches out to be held and uses **Inconsolable Scream** on its turn if not soothed. Carrying and passing it require Interact actions, with the printed carrier penalties. A creature that succeeds at **Comfort Baby** gains **You're Not Mommy** for the **rest of this encounter** and cannot Comfort again. With only **10 HP**, the Infant is easily Dispersed, but its short pressure-based Stabilization Window means the Party must use that opening.
 
@@ -301,7 +303,7 @@ Show the consequences of every useful action. Comfort silences the infant tempor
 
 **Celia:** She has already connected the **E.P.** initials in her private working hypothesis. She does not announce them, produce a complete timeline, or tell the Party whose life it is. If asked, she can supply the actual records and material evidence. She watches with the pleased concentration of an archivist finally getting useful observations from a stubborn collection. Vara's analogy earns real praise; Celia then requests the medicine case, not an automatic resolution.
 
-### What the Party Can Do
+#### What the Party Can Do
 
 - **Comfort, carry, or pass the Infant.** Balance its cry against action costs, carrier penalties, and a limited supply of people who haven't yet gained **You're Not Mommy**.
 - **Disperse it.** Its **10 HP** makes this easy. Start the short Window at 0 Pressure, then let the Party use that opening to move a Source or act on a hypothesis before reconstruction.
@@ -312,9 +314,9 @@ Show the consequences of every useful action. Comfort silences the infant tempor
 - **Choose greater Resonance.** Deliberately bring the medicine case within **30 feet** of the active network to test the hypothesis. This is not automatically safe and does not itself Restore Identity.
 - **Restore the Relationship.** Recognize that Gressa's baby grew up, lived a life, and later cared for his mother. Then decide how to respond to the recovered truth and where Anchored objects belong.
 
-## Staging the Incursion
+### Staging the Incursion
 
-### First Pressure: The Infant's Scream
+#### First Pressure: The Infant's Scream
 
 The infant has appeared at the end of the intake scene. Give the Party a beat to speak and react. If they take it into their arms or otherwise intervene before its first turn, honor that. When its actions or the Party's responses are contested, roll initiative and use the actual action economy. **Do not wait for a real-world minute** or impose an unavoidable scream to kick off combat.
 
@@ -326,7 +328,7 @@ Read the cry when the Infant actually uses **Inconsolable Scream**. Resolve its 
 
 Let this phase breathe: the infant wants to be held, the Party can comfort or pass it, and a damaging blow easily Disperses it. Its outline collapses and the cry stops. If the Reconstruction Condition remains true, start a **Stabilization Window at Pressure 0** with the Infant-only Threshold **4**. Roll **1d2 after each non-movement action, reaction, or free action** as usual; when Pressure exceeds 4, it reappears at full HP. If the Sources have been separated beyond 30 feet, it stays Dispersed until that condition becomes true again. Do not bring it back on an arbitrary turn boundary.
 
-### Second Pressure: The Child's Arrival
+#### Second Pressure: The Child's Arrival
 
 After the Party has made a meaningful attempt to respond to the Infant—perhaps after one Dispersal and reconstruction, or after multiple people have tried to soothe it—introduce the Child, provided the toy and hobby horse are still within **30 feet**. Use a short narrative beat or a few rounds rather than an independent hidden timer.
 
@@ -346,7 +348,7 @@ CELIA: “Ah. Two, then.”
 
 Begin the Child's game with the ordinary Hide and Seek procedure. There are plenty of real shelves and cabinets in the Hall to provide cover; the Child is not using an unexplained arbitrary rolled DC. Keep the Child's count and the Infant's carrier/Comfort tokens separate. Do not add another clock beyond the creature's existing actions.
 
-### Third Pressure: The Archer
+#### Third Pressure: The Archer
 
 When the Child is first found, it can bring the bow Source into contact with the active fragment network. This requires the **actual** bow to enter range; don't move it magically if the Party prevented that contact.
 
@@ -364,7 +366,7 @@ Four arms. Two bows. Every movement has the ease of someone who has practiced fo
 
 The **E.P.** mark on the real bow grip is physically discoverable. Reveal it when someone examines or can clearly see the grip, not because Celia announces it. The hobby horse bears matching initials. In the default setup, the bow begins **more than 30 feet** from the active network; the Child's collision must actually move it within **30 feet** to trigger the Adult. If the Party prevented that movement, the Adult does not manifest yet. Celia knows the initials already, but does not offer them as a shortcut. Do not make their discovery depend on a single successful check.
 
-### Vara's Bad Maps
+#### Vara's Bad Maps
 
 Give the Party a few turns to contend with the Infant, Child, and Adult, letting it observe their peculiar behavior. If the archer is Dispersed and returns under the ordinary rules, honor that as another opportunity to observe the pattern. **Do not force Vara's insight on the first turn after the Adult appears.**
 
@@ -414,7 +416,7 @@ GOBLIN MAN: “Who is taking care of my mother?”
 
 All active Child game markers, Returning Arrows, and infant-carrier effects end with the transition. The figure's concern makes the continuing mother–son Relationship available for recognition: the infant grew up, lived a full life, eventually cared for Gressa, and became a Keeper. He remains a reconstruction, not a recovered full biography. Give the Party space to talk rather than rushing straight to the Ledger or the Anchor.
 
-## Dispersal, Coherence, and Restoration
+### Dispersal, Coherence, and Restoration
 
 ::embed{#rule.dispersal-and-stabilization section="Dispersal"}
 
@@ -456,11 +458,13 @@ If pressed about the risk to others, her confidence becomes more revealing than 
 
 Record what was learned, unresolved Source states, any injuries and losses, whether the Party plans to tell Gressa, how Celia will keep the evidence, the Party's treatment of Vara if present, and which Hall exhibits it noticed. No automatic Keystone or additional Vara Trust is awarded. Allow a moment of ordinary quiet before Dawn's approach through :ref[An Opportunity]{#event.an-opportunity}.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 
 **Coherence, related/distributed Sources, deliberate Resonance, Identity Restoration during an active Incursion, hostility ending through Restoration, Source-to-Anchor transition, and the Ledger as evidence of Relationship.**
 
-### Tuning and Playtest Watch
+#### Tuning and Playtest Watch
 
 The Child's conditions, the Infant's Scream and brief threshold-4 Window, and the Adult's returning arrows create the encounter's combined pressure. Playtest the infant-only opening, delayed Child trigger, and encounter-long Comfort lockout so the first threat has time to land without making an unlucky opening round functionally unwinnable. The creature and Source references own the exact numerical implementation, including the encounter-local Window exception.
 

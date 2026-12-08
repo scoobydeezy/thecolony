@@ -102,7 +102,7 @@ Let the Party give its account without repeating it back to them as a list of ma
 
 **Kelda does not know the Reading's concealed cost.** She is an expert in the Order's emergency procedures and has seen those procedures save lives. She is not a spokesperson for Serevan's hidden knowledge.
 
-### If the Party Invokes UFO Authority
+#### If the Party Invokes UFO Authority
 
 If the Party presents credentials, says it is acting under United Free Opposition orders, or insists that its conflict with Aspis gives it authority to investigate or resist detention, Kelda draws a firm distinction between **the Party's mission** and **the Colony's jurisdiction**. She can acknowledge the credentials as genuine without recognizing a foreign command over her officers.
 
@@ -116,7 +116,7 @@ KELDA: “Now, I'll put who ye are in the report. It doesnae change what I need 
 
 She records the affiliation accurately and passes it to Serevan. Do not treat UFO credentials as incriminating, but do not let them automatically override the Order's authority or erase the Party's actual conduct.
 
-### If They Describe Kivren
+#### If They Describe Kivren
 
 If the Party reports **seeing someone return the cloth toy to Gressa** and can give a recognizable description—particularly the tengu with the eye patch—Kelda knows whom they mean.
 
@@ -140,7 +140,7 @@ KELDA: “Tell me exactly whit that beaked bastard's done. Ah'll have someone lo
 
 This identification is **conditional**. Do not have Kelda volunteer Kivren's name or faction affiliation if the Party only saw a monster, or never obtained a description of the person responsible. If Kivren was captured, she can identify them directly. If the description is uncertain, she treats the lead as a possibility to investigate, not established guilt.
 
-### What Kelda Does With the Report
+#### What Kelda Does With the Report
 
 Kelda concludes when she has a usable account. She checks that evidence and injured people are accounted for, then prepares to **take the report to His Prominence in person**. If the Party has earned her respect, show it in her accuracy: she records its rescues as carefully as its suspicious circumstances.
 
@@ -222,7 +222,9 @@ If the Party's first Inclusion decision locked Vara Trust at 0, she can still sh
 
 Uldren reminds Vara that the EGRESS representative has now been waiting all day, and they leave to return to the House of Abiding. 
 
-## From the Garrison to the Hall of Keepers
+## The Hall of Keepers
+
+### From the Garrison to the Hall of Keepers
 
 Some time afterwards, Kelda returns with orders to bring the Party to :ref[the Hall of Keepers]{#location.hall-of-keepers}. She has already relayed their account in full, including any evidence implicating Kivren, Gressa's condition, the Source's whereabouts, and the Party's actions.
 
@@ -244,7 +246,7 @@ This time, the wagon is not barred. The party is loaded onto what appears to be 
 
 Do not require a second confession or another witness statement to justify this meeting. If the Party avoided custody, an invitation or formal summons can bring it to the Hall under terms the players actually accept.
 
-### At His Prominence's Door
+#### At His Prominence's Door
 
 The Hall of Keepers is more than the Order's administrative center. It is the building in which the Colony's governing authority has been made visible: imposing in scale, precise in its ornament, and designed to endure rather than impress through luxury. Give the Party time to feel that authority as Kelda leads it toward Serevan's office.
 
@@ -270,7 +272,7 @@ She straightens her coat, knocks, and opens the door.
 
 If the Party jokes, protests, or refuses to perform deference, let Kelda react in character. This warning establishes her view of Serevan; it does not require the players to obey a scripted etiquette test.
 
-## An Audience with His Prominence
+### An Audience with His Prominence
 
 :ref[Serevan Ilvar]{#npc.serevan-ilvar} is a controlled, impeccably mannered elf with considerable authority—and a surprising capacity for **genuine gentleness**. After Kelda's warning, let the Party expect a cold tribunal and instead find someone who receives tired, shaken visitors as people. This warmth is not a disguise for cruelty. It coexists with his conviction that the Order must make certain decisions for everyone.
 
@@ -302,7 +304,7 @@ SEREVAN: “The Captain has told me what occurred. I understand you did what you
 
 This should **reverse the expectation Kelda created**, not expose her as a liar. She holds Serevan in awe; he has no need to demand that awe for himself. If the Party prevented the manifestation, or if someone died or was seriously injured, adapt his acknowledgment to Kelda's report. He does not praise rescues that never happened or ignore harm simply because the Order contained the danger.
 
-### The Order's Protection
+#### The Order's Protection
 
 Serevan is careful about what he says. The Duskwood is genuinely dangerous, and the Order genuinely protects people from supernatural emergencies. **He presents those truths together so the Party will suspect a connection**, but does not directly claim that the forest created the Incursion in *Bad Maps*. He knows the actual explanation and chooses not to offer it.
 
@@ -336,7 +338,7 @@ If the Party did not uncover Shattered involvement, **omit that accusation**. Se
 He does **not** willingly explain Fractured Objects, mnemonic Resonance, Forgotten identities, or the Reading's concealed cost. If challenged, he can distinguish what has been established from what remains publicly unknown, but he will not volunteer the missing explanation. Honor valid Sense Motive, investigation, and other abilities: the Party may notice that he is choosing his words very deliberately without receiving the whole secret from a successful check.
 :::
 
-## Questions for His Prominence
+### Questions for His Prominence
 
 The Party may ask about what happened. Serevan can address its concerns without treating the conversation as another factual debrief. These responses express his public position; they are conversational prompts, not a script to deliver in order.
 
@@ -405,7 +407,7 @@ SEREVAN: “Mistress Cairn is under Master Harthwright's care, and I can assure 
 He genuinely trusts Uldren. This does not promise the Reading will leave Vara unharmed.
 
 
-## Serevan's Invitations
+### Serevan's Invitations
 
 Serevan has more to offer than a warning. He sees capable outsiders who witnessed the emergency and are plainly interested in what caused it. By allowing them to observe the Colony's response, he hopes to demonstrate the Order's competence—and encourage the investigation in directions he considers useful. He also sees visitors who have had an exhausting first day and need somewhere to stay.
 
@@ -459,7 +461,7 @@ SEREVAN: “And the Shattered have proved willing to hide their movements. The f
 
 Let the Party respond, negotiate the terms of access, decline, or pursue another lead. Serevan is intentionally offering concrete paths rather than leaving capable witnesses without direction. The Party chooses which to follow, if any.
 
-### One Further Question
+#### One Further Question
 
 As the meeting draws toward a close, Serevan asks about other unexplained possessions. His question sounds like a prudent officer looking for another dangerous object. **It is not an invitation to explain their true significance.**
 
@@ -479,7 +481,7 @@ Vara's compass is a plausible answer to this question, though it has not behaved
 
 A prior lock at Trust 0 remains in effect if applicable.
 
-## Released from the Hall
+#### Released from the Hall
 
 Once the audience is finished, Serevan has no reason to continue holding cooperative witnesses whose account Kelda has already checked. If circumstances justify another arrangement—violence, evasion, a serious unresolved accusation—follow what actually happened rather than granting or imposing release by script.
 
@@ -515,7 +517,7 @@ Kelda sees the Party out. Serevan has acknowledged its ability and offered pract
 
 The invitations support the Party's next move; they do not establish a required order or force the characters to accept Serevan's theory.
 
-## At Pilgrim's Rest
+### At Pilgrim's Rest
 
 If the Party accepts Serevan's recommendation, run the **arrival at Pilgrim's Rest and introduction to Maelyn** from :ref[Duskwood]{#encounter.duskwood}, **even if the Party has no intention of investigating the forest**.
 
@@ -523,7 +525,7 @@ That page owns the location's introduction and hospitality; it is not necessary 
 
 Once the Party has settled in, return here for **Vara Wants to Go Again**.
 
-## Vara Wants to Go Again
+### Vara Wants to Go Again
 
 **Pilgrim's Rest is the preferred setting for this scene**, after the Party has had a chance to settle. Vara has finished the EGRESS representative's assessment at the House of Abiding, learned where the Party might be staying, and slipped out to find them without waiting for Uldren's permission. She is proud of this small success. Uldren, who has already noticed her absence, is only a short distance behind.
 

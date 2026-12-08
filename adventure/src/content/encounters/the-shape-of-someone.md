@@ -37,7 +37,7 @@ provenance:
 **Objective:** relinquish projections, then receive the Weight they actually created. **Board:** six selected art stations and Totems, central Face, PC Capture Strength, and active Form Claims. **Threshold:** three Releases flip all projections; the second phase is guided return, not another kill phase.
 
 
-## GM Preparation and Production Layout
+## Before Play
 
 Prepare twelve distinct Form prompts with matching tokens; use the owning creature's package names and abilities. Select the six used in the rite without changing what the participants said. Do not add powers because a miniature has an extra horn or limb.
 
@@ -56,6 +56,8 @@ Prepare twelve distinct Form prompts with matching tokens; use the owning creatu
 
 For a first tabletop layout, use an 80-foot square with the Face at its center. Place the six outer station centers roughly 30 feet from it, distributed evenly around the room. Mark each station's control zone as a 15-foot square and preserve open routes between them. The central interaction zone is a 15-foot square around the Face. These are authored staging dimensions, not a universal Source radius; check bases, movement and sightlines before play. The :ref[ritual-floor map brief]{#map.pilgrims-ritual-floor} records the drawing specification.
 
+## The Shape Takes Form
+
 :::read-aloud
 The first feature is recognizable because one of you just described it. Another joins it at the wrong angle. The blank face at the center has not changed, but the thing gathering around it has begun to look like the words spoken in this room.
 :::
@@ -68,7 +70,9 @@ At each Release, use the player's actual interpretation: the wings, reach, or pr
 
 If Tarn is there for that admission, let him stay beside her without finding a lesson to teach. **“Don't have to say anyfin' yet.”** He can gather the abandoned cups while she collects herself. His tenderness does not erase what happened or require her to accept his comfort.
 
-## Reference at the Table
+# Encounter
+
+## Running the Shape
 
 Use :ref[the Shape and twelve Form packages]{#creature.shape-of-someone} and :ref[the Face’s Source profile]{#source.face-of-the-unknown}.
 
@@ -288,14 +292,16 @@ If enough projections are relinquished before coherence—normally the same thre
 
 This is a mastery reward, not a hidden “correct” pre-combat sequence.
 
-### Systems Established
+### GM Notes
+
+#### Systems Established
 **Form, Composite reconstruction, Form Resonance, projection as battlefield state, Capture Strength, Source Ward as raid gate, Source → Anchor, supplied mnemonic Weight, Incursions without a singular Forgotten person beneath them, player authorship as both danger and Restoration.**
 
 The exact Face Source block, Shape statistics, Form-slot abilities, card packages, Capture actions, dropped-Totem handling, Formless movement algorithm, and phase-two Backlash belong in *the mechanical reference entries linked on this page*.
 
-## Station and Totem Procedures
+### Station and Totem Procedures
 
-## Encounter Board State
+#### Encounter Board State
 
 Place the **Face of the Unknown** in a central zone and six selected **Form Stations** around the battlefield. Each Form Station is represented by one artwork card and one matching **Form Totem**.
 
@@ -305,7 +311,7 @@ If the player's interpretation clearly supports one Claim, mark that Claim Reson
 
 Only the six selected artwork cards participate in a given encounter, even though twelve are available in the gallery.
 
-### Capture Strength
+#### Capture Strength
 
 Let **P** equal the number of participating PCs.
 
@@ -323,7 +329,7 @@ For the usual six-player table:
 
 A Station whose Totem is being carried or has been Released is not **Available** and cannot be controlled or used to suppress the Face's Ward during Phase One.
 
-### Form Totems
+#### Form Totems
 
 Each Available Form Station contains one matching **Form Totem**.
 
@@ -342,7 +348,7 @@ A carried Totem is a held object for encounter purposes. If its carrier drops it
 
 The Projected Ward and Backlash belong to :ref[the Face]{#source.face-of-the-unknown}.
 
-### Release Form ◆◆
+#### Release Form ◆◆
 
 **Requirements:** You are carrying an unreleased Form Totem; you are inside the Face's central zone; the Projected Ward is suppressed.
 
@@ -356,9 +362,9 @@ You relinquish the projection's claim to describe the Unknown and return the acc
 
 No check is required. Reaching the Face with the Totem while maintaining the raid state is the mechanical test.
 
-## Running the Formless Transition
+### Running the Formless Transition
 
-# Phase Transition — Three Released Forms
+#### Phase Transition — Three Released Forms
 
 Immediately after the **third Form Totem is Released**:
 
@@ -373,7 +379,7 @@ The first three Releases establish the governing truth strongly enough that real
 
 ---
 
-## Formless Shape — Phase Two
+### Formless Shape — Phase Two
 
 The Formless Shape is not a second damage boss. It is the accumulated Weight remaining after the asserted external Form has been disproven.
 
@@ -382,13 +388,13 @@ It has **no AC, HP, Strikes, or Claim abilities** and cannot be damaged or Dispe
 **Speed** 30 feet  
 **Capture Strength** none; it no longer contests Form Stations
 
-### Blank Stations
+#### Blank Stations
 
 After the phase transition, all six outer Stations become **Blank Stations**. They no longer contain Totems or Claims, but they can still be controlled using the same Capture Strength rules.
 
 Darkwing must control at least **two Blank Stations** simultaneously to suppress the Face's Projected Ward during Phase Two.
 
-### Seek Recognition
+#### Seek Recognition
 
 At the **end of each round**, determine the strongest concentration of Darkwing Recognition:
 
@@ -401,11 +407,11 @@ The Formless Shape then Strides up to its Speed by the shortest legal route towa
 
 It is not choosing tactically. It follows the strongest available concentration of Recognition.
 
-### Raw Weight
+#### Raw Weight
 
 A creature that enters the Formless Shape's space or begins its turn adjacent to it is subjected to the Face's Mnemonic Backlash (:stat{#source.face-of-the-unknown key=backlash}). A creature can be affected by Raw Weight only once per turn.
 
-### Receive the Unknown ◆◆
+#### Receive the Unknown ◆◆
 
 **Requirements:**
 
@@ -424,7 +430,9 @@ The Formless Shape collapses into the Face. The encounter ends. The Face becomes
 The Cult continues its ordinary rites. Do not count an unperformed rite as a failed raid or award control of the Face. Their unresolved belief in receiving an external Someone carries into The Open Door; that later encounter must supply its own necessary evidence.
 
 :::design
-# Shape of Someone — Tuning Notes
+## GM Notes
+
+### Shape of Someone — Tuning Notes
 
 * The Shape is intentionally **durable rather than maximally accurate or damaging**. Increase HP before increasing AC if six level-12 PCs can burn through it too easily.
 * **390 HP** is the first-pass target. A likely first tuning increase is **430 HP** if Projected Reconstruction is occurring too often or too cheaply.

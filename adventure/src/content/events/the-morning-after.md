@@ -48,9 +48,11 @@ provenance:
     heading: Session 5 — Dawn / The Morning After
 ---
 
-## GM Preparation and Performance
+## Before Play
 
 Carry forward the Reading's outcome before choosing an opening. No map, miniatures or props are needed. Have one actual possession, unfinished task, or shared habit from Act I ready; do not manufacture a close relationship the players never formed. Give the morning room to breathe before offering the Manor lead.
+
+## The Next Morning
 
 ::::branch{when=path.the-reading-is-stopped}
 :::read-aloud
@@ -88,6 +90,6 @@ Vara is Forgotten; the players remember what their characters cannot. Ask each p
 
 Let the Party attend to the people and consequences it actually left behind. Do not erase a prisoner, injury, broken agreement, or rescued person because the next act has started. Perrik’s records and Uldren’s refuge offer are independent ways to keep the Manor lead available.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[The Manor]{#event.the-manor} opens the investigations. Neither branch grants an immediate conscious restoration of Vara merely from seeing a familiar object.

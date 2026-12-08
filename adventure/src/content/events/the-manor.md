@@ -80,9 +80,11 @@ provenance:
     heading: The Observer - Silas Venn > The Manor
 ---
 
-## GM Preparation and Arrival
+## Before Play
 
 Prepare the :ref[Manor map annotations]{#handout.manor-map-annotations} and a private list of people and objects actually present. No miniatures or props are needed; exact city distances are unnecessary. Keep Marek's identity off the player face until recovered.
+
+## Arrival
 
 :::read-aloud
 The door opens onto a room that has been kept. There is no dust where a chair moves across the floor. Supplies have been put away within easy reach of a worktable. On it lies a map crowded with corrections. Some lines have been crossed out; others have been carefully preserved beside the newer ones.
@@ -179,6 +181,6 @@ The desired player realization is:
 
 The map can become the table’s evolving record of factions and evidence. It is not a mandatory final puzzle. Revisit Perrik’s earlier evidence board here if the successful Reading makes its missing connections meaningful; it should not have displaced the Keeper’s Calling.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 Follow any of the five Manor routes, revisit :ref[the Clearing House]{#location.clearing-house}, or act on another concrete lead. :ref[The Confluence]{#event.the-confluence} begins when faction investigation becomes implementation.

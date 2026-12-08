@@ -156,7 +156,7 @@ She winks as she says that, a smile again brightening her face as if sharing an 
 
 Maelyn's openness is sincere, **not proof that her conclusions are right**. She can be drawn to intense, unsettling experiences and sometimes mistakes a willing participant for someone ready to endure them. Neither her generosity nor that blind spot needs to become a crisis during the Party's first meal.
 
-### The Rooms Kept Ready
+#### The Rooms Kept Ready
 
 The staff never seems to scramble to find spare beds. **Every guest room they pass appears ready to receive someone**, whether or not a person is staying there: clean floors, made beds, folded linens, fresh water, and the small necessities a traveler might want. In a building this sprawling, the impression is striking. There seem to be rooms enough for dozens of additional arrivals, and all of them have been looked after. Readiness is a habit here. The rooms assigned to the Party are immediately available and especially well supplied, with hearth fires already lit, generous blankets, towels, writing materials, and food and water set out.
 
@@ -208,7 +208,7 @@ TARN: “My room's next to Maelyn's, down the passage behind the kitchens. Find 
 
 If the Party chooses the Hall of Remembrance or EGRESS instead, Tarn wishes them well and returns to his own duties. **Finding him is only necessary if they want his company on the Duskwood road.**
 
-### Availability and Purpose
+#### Availability and Purpose
 
 The Cult offers the Duskwood route through Tarn. It is available alongside the Source-dependent Hall and Institute investigations. The Party may enter the forest expecting to find where the Veiled come from; **Tarn does not share that expectation**. He has seen enough of the Cult’s rites and manifestations to know the resemblance is false. What the Party finds has physical causes: tracks, caves, predators, engineering and people with motives. The monsters’ occult powers do not make them Veiled. Tarn accompanies the Party to protect it and to give an honest account of whatever it finds, not to perform a scripted revelation.
 
@@ -250,7 +250,7 @@ If the Party directly asks whether the Duskwood could have produced the goblin b
 
 At departure, use the familiar **“The light remains”** if the Party has heard it in town. Here it accompanies a checked strap and an open route home. If the Party teases Tarn, a dry **TARN: “You finished? Good. Wiv me.”** is enough; his competence and care matter more than bluster.
 
-## The Ravine Approach
+### The Ravine Approach
 
 On the approach, give the Party a chance to read the terrain: tracks diverted toward a narrow route, cut timber where a natural fall might have been expected, and a high path with a view of the floor. These are opportunities to scout, bypass, or negotiate before entering the kill zone. Use the actual enemies' Stealth and ordinary exploration procedures when concealment matters; do not invalidate successful reconnaissance to force the opening volley.
 
@@ -280,6 +280,8 @@ Point out climbable approaches, cover, the retreat route and the visible release
 | **Tarn and companions** | Tarn protects the people he guides and has **no knowledge of this ambush**. If Vara and Uldren came, their presence and exposure are real; Uldren prioritizes Vara's safety. |
 | **Hidden commission** | Serevan paid for the ambush anonymously. One **preselected gatewright foreman** holds the unsigned note; no kobold can name the sender. Finding the paper requires ordinary, player-initiated searching, not a scripted revelation. |
 
+### Encounter Setup
+
 Once danger begins, establish where the Party, Tarn, any companions, kobolds, Vemerak, caves, gate controls, cover and escape routes actually are. Use ordinary exploration, detection and initiative procedures. The Party can scout the position, avoid the kill zone, interrupt the release or simply withdraw; none of those outcomes invalidates the encounter.
 
 **The actors have distinct purposes:**
@@ -290,11 +292,11 @@ Once danger begins, establish where the Party, Tarn, any companions, kobolds, Ve
 - **Vemeraks** are real, dangerous predators, not trained allies or Veiled reconstructions. Their attacks and movement follow the actual creatures' abilities, not a scripted result.
 - **Vara and Uldren**, if present, act according to where they really are. Uldren protects Vara; no one gains immunity because Serevan didn't anticipate their arrival.
 
-### Terrain Stakes
+#### Terrain Stakes
 
 Use the actual ravine: elevation, obstructed sight lines, climbable paths, timberwork, machinery and the visible opening to retreat. The primary stakes are whether the Party can escape the initial predator, interrupt the second release and keep its companions alive. Do not add an unrelated rockfall, close the exit by fiat, or turn finding the lever into an invisible skill gate. Let the terrain and machinery respond plainly to player actions.
 
-### The Ambush’s Secret Patron
+#### The Ambush’s Secret Patron
 
 :::secret
 **Serevan arranged the attack.** Before the expedition, he anonymously commissioned the Black Claw kobolds to prepare a violent encounter along the road Tarn would use. The instructions identified six visitors, the Dusk Road and an intended departure date. The kobolds could observe Tarn accompanying the Party, but Serevan did not explicitly name Tarn in the note. The kobolds supplied their own terrain, machinery and captured Vemeraks; those threats are entirely real.
@@ -316,7 +318,7 @@ Serevan believes Vara will remain under Uldren’s care during the expedition an
 If the Party never takes this road, the kobolds do not automatically attack it elsewhere. The commission does not compel the players to visit the Duskwood or make Tarn force the route.
 :::
 
-## Creatures
+### Creatures
 
 ::embed{#creature.vemerak}
 
@@ -326,19 +328,19 @@ If the Party never takes this road, the kobolds do not automatically attack it e
 
 Two Vemeraks are staged, **not** released together: the second appears only if its gate is actually opened. The full roster is deliberately dangerous. Preventing that release is a major, real reduction in pressure, and the kobolds' withdrawal is part of the encounter's actual action economy.
 
-## Hazard
+### Hazard
 
 ::embed{#hazard.black-claw-gate}
 
-### Gate Behavior
+#### Gate Behavior
 
 In this revision, the gate is **fail-open**. Its holding cable and counterweight keep the second Vemerak enclosed; the gatewrights' lever releases that hold. **Severing the cable or destroying the supporting mechanism opens the gate rather than sealing it.** A PC might instead brace, block or secure the gate; stop the gatewrights; interfere with the lever; or devise another plausible restraint. Use the hazard's actual checks and durability, but make sure its printed failure behavior matches this latest design before play.
 
 Show what characters can observe about the cable, counterweight and latch without giving them a narrated correct answer. If they examine the apparatus or test part of it, their conclusions can improve from that evidence. Do not reverse the mechanism's behavior after they've acted.
 
-## Rules
+### Rules
 
-### Tactics
+#### Tactics
 
 **Harriers:** Fire from the upper approaches, moving between cover and exposed shooting positions using their actual turns. When the second Vemerak is released, surviving harriers withdraw where they have an available exit. A harrier can take over gate operation only if it physically reaches the lever and can spend the required action.
 
@@ -350,7 +352,7 @@ Show what characters can observe about the cable, counterweight and latch withou
 
 **Tarn:** Acts decisively to protect his charges. He may call out a visible danger or help someone out of the ravine, but does not know about Serevan's commission and cannot narrate away the Party's decisions.
 
-### What the Party Can Do
+#### What the Party Can Do
 
 - **Scout or bypass.** Detect disturbed tracks, worked timber, exposed firing points and the gate before committing to the ravine; use an alternate route or retreat if the terrain permits.
 - **Control elevation and cover.** Climb, take cover, break line of sight and reposition to limit attacks from either the ridge or the Vemeraks.
@@ -361,13 +363,13 @@ Show what characters can observe about the cable, counterweight and latch withou
 
 There are **no mnemonic Sources or Veiled** in this encounter. Defeating the creatures or wrecking the apparatus creates ordinary physical consequences, not Dispersal Windows, Resonance Pressure or Identity Restoration.
 
-## Staging the Ambush
+### Staging the Ambush
 
-### First Gate and Opening Attack
+#### First Gate and Opening Attack
 
 The first gate opens as kobolds begin firing from elevated positions, **if the Party has not already disrupted their plan**. Establish the openings, shooters, escape routes and terrain they actually discovered. The kobolds are conducting an ambush, but success at scouting or taking a different path can defeat that plan. Tarn recognizes the man-made diversion and reacts to a real threat.
 
-### Second Gate: The 150-HP Turn
+#### Second Gate: The 150-HP Turn
 
 When the first Vemerak falls to **150 HP**, the kobolds signal the change:
 
@@ -388,11 +390,11 @@ Dead creatures remain dead. Disabled machinery stays disabled until someone repa
 
 The Duskwood really is dangerous. That reality is the basis for Serevan’s manipulation, not evidence that the Veiled originate there. The Party can learn this distinction with or without learning his involvement. Dawn can then make its approach through :ref[An Opportunity]{#event.an-opportunity}, subject to what the Party actually did.
 
-## Evidence After the Fight
+### Evidence After the Fight
 
 Let the Party examine ordinary evidence at its own initiative: tracks, tools, worked timber, the gate, the animals’ territory, the kobolds’ routes and whatever remains of the ambush. These support conclusions about the **physical** attack. There is **no planted crest, signed contract, convenient confession, or conspicuously important kobold** advertising Serevan’s role. The one unsigned note remains ordinary loot in the foreman’s belongings; it is not highlighted unless the Party actually finds it. Do not point the Party toward interrogating prisoners; if it thinks to take them, run the results honestly.
 
-### What the Captives Know
+#### What the Captives Know
 
 - **Any harrier or ordinary gatewright** can describe the construction, Vemerak containment, the planned release, and the instruction to target this group of travelers. These kobolds were told there was payment for the job. They know their foreman arranged it but **do not know Serevan’s name or the employer’s identity**. Do not let them magically know a conspiracy they were excluded from; equally, do not deny them what they genuinely saw.
 - **The designated gatewright foreman** received the anonymous commissioning note and can explain its delivery, the expectation of **six** targets, and the promised **200 gold**. He can describe his own planning, but he **did not meet Serevan** and does not know who commissioned the attack. The note is not a confession or a signature.
@@ -408,7 +410,7 @@ FOREMAN: “Two hundred gold to make sure you had a very bad day. Never saw the 
 
 The foreman’s testimony and the note establish a **paid, deliberately targeted ambush**, not Serevan’s identity. The date, route and exact number of visitors may create a suspicion worth testing. Officials can challenge a captured attacker’s claims. Do not force a cover-up, reveal the sender by GM narration, or engineer a public reckoning unless the Party pursues and substantiates it.
 
-### Tarn’s Answer
+#### Tarn’s Answer
 
 Tarn is not surprised that the forest failed to produce a Veiled. He has seen the Cult invite manifestations without needing the Duskwood and has no reason to pretend this expedition overturned his beliefs. He gives a plain account of the predators and machinery, and acknowledges the Party’s observations. **Do not have him deliver the negative conclusion like a revelation he has just discovered.**
 
@@ -422,7 +424,7 @@ TARN: “I know these woods. I know what we've seen at the Rest. Not the same th
 
 He need not volunteer every Cult rite, reveal Maelyn’s beliefs, or speculate about how the Reading works. But if the Party asks a clear question, he does not invent a comforting forest theory to satisfy Serevan. One expedition does not logically prove the absence of every strange thing in the forest; the evidence here is enough to distinguish this **engineered, physical attack** from the Incursion in the Colony.
 
-### If Serevan Is Implicated
+#### If Serevan Is Implicated
 
 :::gm-note
 **Tarn and Kelda did not authorize this.** If the Party uncovers the paid commission and tells Tarn, he is furious that a trusted guide and his charges were deliberately targeted. He does not reinterpret the ambush as harmless simply because it was politically useful. He can help the Party preserve a living witness and give an accurate account of the attack, but does not instantly become their political agent.

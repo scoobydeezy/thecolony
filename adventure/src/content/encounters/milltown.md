@@ -36,7 +36,7 @@ provenance:
 **Objective:** rescue six civilians from remembered floods and changing streets. **Board:** sixteen tiles, four fixed shelters, eighteen-card deck, three debris pieces and three autonomous barriers. **Turn order:** PCs, Floodwarden, Flood. **Score:** 5–6 rescued Stable; 3–4 Damaged; 0–2 Lost. **Escalation:** each rescued or lost civilian increases cards and triggers erosion.
 
 
-## GM Preparation and Rescue Faces
+## Before Play
 
 Assemble the exact sixteen-tile board, eighteen-card Flood Deck, nine-step Warden strip, three barriers and three debris pieces below. Test front/back orientation and the physical doorway/interior distinction on each shelter. Use the current hazard owners for PF2e values; older simulation assumptions are not a substitute.
 
@@ -53,6 +53,8 @@ Assemble the exact sixteen-tile board, eighteen-card Flood Deck, nine-step Warde
 
 Give civilian tokens A–F one ordinary identifying detail each: an apron, a bundled coat, a tool belt, a delivery satchel, a basket handle, a bright scarf. Use established residents where available. These details give players people to refer to without changing starting positions or inventing six new campaign biographies.
 
+## The Flood Arrives
+
 :::read-aloud
 “The river ward is holding,” the Floodwarden says. He has time to point before his feet leave the ground. He falls sideways across the street as if the air has become a current. A basket turns slowly beside him. There is no water.
 :::
@@ -63,7 +65,9 @@ Use short human responses between mechanical instructions: a rescued person poin
 
 **Record:** each civilian's current tile, carried state and face; shelter admission; debris re-entry; tile side and rotation; barriers and next instruction; deck/discard; immediate erosion; and next-turn card count. At closure, record people and the actual rescue score, then apply prior Asset damage to the Dawn front. The Assembly Hall need not be physically flooded to lose organized evacuation capacity.
 
-## Mechanical References
+# Encounter
+
+## Running the Flood
 
 Use :ref[Flood Without Water]{#hazard.milltown-flood} for checks and physical damage, and :ref[Floodwarden Barrier Routine]{#hazard.milltown-floodwarden} for the autonomous actor. The exact map, cards, token procedures and rescue score below remain authoritative for the board.
 
@@ -293,7 +297,9 @@ When all six civilian tokens have been resolved, grade **the Milltown evacuation
 
 The present River Foam's protective ward may still work after the encounter; the historical environmental Wound does **not** automatically resolve when six citizens have been evacuated. Rescuing people and ending the emergency response are not the same as Restoring all the district's historical Context or permanently Anchoring its Weight. A surviving Veiled Floodwarden can remain a dangerous but often protective unresolved Reconstruction.
 
-### Prototype Evidence, Reproducibility, and Open Print Decisions
+### GM Notes
+
+#### Prototype Evidence, Reproducibility, and Open Print Decisions
 
 **Source of authored board and cards:** *Milltown Flood Deck v1* (November 6, 2026), with the three explicit card revisions accepted immediately afterward. The v1 agent reported **2,000 Monte Carlo games per scenario** on its original card list: staged PCs 54% Stable / 45% Damaged / ~0% Destroyed, together-start PCs 31% Stable / 67% Damaged / 2% Destroyed; perfect rescues 16% versus 7%. The reported results **predate** the three accepted card edits, so they are **not new validation numbers** for the revised print deck. These figures describe a greedy agent, not real Pathfinder players.
 

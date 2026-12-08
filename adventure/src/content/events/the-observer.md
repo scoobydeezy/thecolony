@@ -29,9 +29,11 @@ provenance:
     heading: The Observer - Silas Venn > Relationship to the Party
 ---
 
-## GM Preparation and Reveal in Conversation
+## Before Play
 
 Recall the Manor map as the Party last left it, and the routes it actually pursued. Know which correction is in Marek's hand, the selected OCC record if tested, and an actual Party decision. No miniatures or props are needed. Read :ref[Silas's portrayal]{#npc.silas-venn}: he is precise, attentive, and personally implicated; he is not a cryptic judge.
+
+## The Man Beside the Map
 
 :::read-aloud
 The room is familiar. The man beside the map has moved his chair to leave space for you. A notebook lies open under his hand. He looks at the marks you added, then closes it.
@@ -81,6 +83,6 @@ Vara remains the living person established by play. Silas’s reveal occurs bene
 
 Silas appears human. His age, ultimate origin and any identity beyond the Observer remain unanswered. Do not plant deliberate clues identifying him as Shyka or another established deity. He studied the Colony; he did not manufacture it as a laboratory.
 
-## Possible Next Developments
+## Outcomes and Handoff
 
 :ref[Eclipse]{#event.eclipse} opens Act III with the eclipse already advancing on either path. Silas offers no prescribed solution.
