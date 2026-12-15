@@ -51,582 +51,631 @@ provenance:
   - doc: Encounters
     heading: 8. Playing for Keeps — EGRESS Engram Vault
 ---
+:::gm-note
+**At the table:** *Playing for Keeps* begins **underground**, immediately after :ref[The Institute]{#event.the-institute}. The party expects to examine **all five** matching `-OCC` records, one at a time. **Playback alone is safe.** An Incursion begins only if someone asks an **active OCC Engram to identify itself**—“Who are you?”, “Whose memories are these?”, or an equivalent question. If no one asks, Darkwing can hear all five without triggering lockdown. Once an identity question is asked, run this as **Guess Who meets Mastermind while a monster stalks the corridors**: players derive an identity from exact comparison results while surviving their own containment choices.
 
-## At the Table
+**Faction spotlight:** EGRESS Institute. **Veyra and Orlo know that directly questioning an OCC Engram’s identity in the full-strength Core has never been attempted.** They believe ordinary playback is safe and do not volunteer the risk.
 
-**Objective:** identify the subject by exact comparison results, Disperse the stalker, and reintegrate authentic Memory through the Core. **Board:** six sectors and one Core; eighteen candidate Engrams; one of five OCC records selected by the Party. **Track:** open routes, Closure Capacity, loaded/validated candidate, hidden stalker position, and Source Pressure during Dispersal.
+**Objective, if the Incursion occurs:** Identify one authentic subject (**3/3**), Disperse the Occlusion, and **Reintegrate Memory** at the Core during its Stabilization Window. Playing all five recordings without an identity question is a valid, noncombat outcome.
 
+**Board:** six sectors surrounding one central Core; eighteen authentic candidates. **Keep the complete Vault map hidden until the Party recognizes the EGRESS emblem as its floor plan.**
+
+**Track:** OCC records heard, which record (if any) received the identity question, and the Party's deductions. **After lockdown only:** corridor requests, Closure Capacity, active/Validated candidate, hidden stalker position, Smash results, and Source Pressure.
+
+**Finish:** If triggered, stabilize the corrupted Engram and pursue the evidence preserved in EGRESS’s records. The eighteen authentic candidates—including their recorded Names—are themselves consequential discoveries. Nix’s portable Engram reader is a potential Keystone reward. If no Incursion occurs, preserve all five playback observations and any legitimately negotiated research access; no Restoration occurs automatically.
+:::
 
 ## Before Play
 
-Prepare a public Vault board and an identical GM board. The public board shows the Core, sectors, terminals and known corridor states; the GM copy tracks the unseen Occlusion. Print the :ref[comparison catalog]{#handout.vault-comparison-catalog}. Select the hidden subject solely from the chosen OCC record's fixed GM key. Do not choose a different answer to reward or defeat a deduction.
+- **Continuity:** The surface archive in :ref[The Institute]{#event.the-institute} found five matches to the supplied `#-9.#3/#-OCC/R#22-3` lead.
+- **Secret answer:** Each of the five OCC records has one fixed authentic subject in the GM key below. The **record receiving the first direct identity question** determines the Incursion's fixed subject; selecting or playing a record does not. **The E-series OCC belongs to a PC’s forgotten sister, not Vara**; her authentic Engram remains available among the eighteen candidates.
+- **Maps — conceal the layout:** Prepare two copies of :ref[the Engram Vault Board]{#map.engram-vault-board}. **Keep the player board concealed.** Use the complete GM board from the start for positioning, corridor states, and the hidden Occlusion; describe or sketch only places and passages the PCs actually see. **Give the players the full map only when they recognize that the EGRESS emblem is the Vault floor plan.**
+- **Evidence:** The Party already knows the **five quarantined OCC choices** from *The Institute*. Each of the five playback entries below includes its own GM-only subject/profile and unreliable-memory context. Prepare all five read-aloud passages, but keep their secrets hidden. Keep :ref[the Vault comparison catalog]{#handout.vault-comparison-catalog} ready, but **introduce the eighteen authentic comparison candidates only after lockdown**, if it happens. Keep the hidden subject key behind the screen.
+- **Staging:** Six outer sectors **A–F** around a Core. For a first grid, make each sector about **20 feet square**, each corridor section about **30 feet** long; mark actual lengths, and never connect corridors that merely cross. PCs use ordinary mapped movement; the Occlusion's **Stalk** counts corridor sections.
 
 ### Table Components
 
-**Required play materials:**
+- A **concealed player Vault board** and a GM board; PC, staff, and (GM-only until sighted) Occlusion tokens. Have a way to show **local explored passages** before the full map reveal.
+- Six **Closure Capacity** tracks (start at **5**), five endpoint-request markers per sector, an active-channel marker, and a **Validated** marker.
+- Eighteen authentic candidate cards/rows, five OCC choices, comparison-result notes, and ordinary initiative/condition markers.
+- **Optional:** a glowing Engram prop, printed Vault art, an Occlusion miniature.
 
-- Two copies of the :ref[Engram Vault Board]{#map.engram-vault-board}: a public board showing the Core, sectors, terminals and known corridor states, and a GM board that tracks the hidden Occlusion.
-- PC tokens and markers for the available EGRESS staff; the Occlusion's marker stays on the GM board until sighted.
-- Six sector capacity tracks, six sets of five endpoint request markers, one active-channel marker and one validated marker.
-- Eighteen candidate cards or catalog rows, and the comparison catalog handout.
-- Initiative and ordinary condition markers.
+## How to Run This Encounter
 
-**Optional presentation:** printed Vault art, a sculpted Occlusion miniature.
+This scene begins as **a chance to hear five strange recordings**. It becomes an identity puzzle inside a containment emergency **only if Darkwing asks an active corrupted recording who it is**. The map, bulkheads, and authentic comparisons are emergency procedures, not routine playback.
 
-Use :ref[the Vault map brief]{#map.engram-vault-board} to construct its topology. For a first grid drawing, make each outer sector a 20-foot square and each corridor section 30 feet long, with bends where needed to preserve the connections. Mark length along every connection; crossings without a junction do not connect. PCs use those actual lengths and ordinary movement, while Stalk uses the authored route sections. Confirm these staging distances against the Party before play.
+1. **Choose a record and listen.** The Party selects any of the five OCC records, retrieves it, and plays it in the Core. Read the matching passage below. They can ask about its remembered experiences or switch to another record; **none of that starts combat**.
+2. **Let their curiosity decide the trigger.** An OCC recording struggles with the boundary of its remembered self. If someone directly asks the *active record* to identify itself, its name, or whose memories it contains, the Core supplies Recognition. **That record—not necessarily the first heard—becomes the encounter's fixed hidden subject.**
+3. **If no one asks, keep playing.** They may hear all five, make notes, and leave or negotiate further access. **No Incursion, Emergency Egress, lockdown, or eighteen-person comparison roster appears.** Don't make Orlo ask the question on their behalf.
+4. **If the question is asked, something answers.** The active OCC becomes a Source and manifests a void-black Occlusion. Anyone sharing the Core resolves **Emergency Egress**, then Orlo triggers lockdown.
+5. **Discover where they are.** The Party sees numbered passages and the familiar **EGRESS emblem above each terminal**, but not the complete Vault map. When someone recognizes the emblem as the floor plan, **reveal the player board**.
+6. **Containment becomes the battlefield.** Only now do bulkheads and two-ended CLOSED requests matter. Opening paths lets the Party reach terminals and allies—and lets the stalker reach them.
+7. **Compare authentic Engrams.** Orlo supplies eighteen candidates as an emergency measure. Each test temporarily opens a sector and draws the Occlusion toward it. **One Smash per wrong Age, Role, or Provenance** supplies exact evidence while damaging containment.
+8. **Identify, Disperse, Reintegrate.** A zero-Smash result Validates the authentic Memory. Darkwing must then Disperse the Occlusion and return to the Core to Reintegrate the genuine Memory before Reconstruction.
+9. **Follow the evidence.** The names and records in the eighteen-person catalog may confirm mysteries Darkwing is already investigating. A successful resolution gives the Party leverage to negotiate further archive access and possibly Nix’s portable Engram reader. A safe five-record visit also yields meaningful leads; it simply does not produce a Validation or Restoration.
 
-## The Experiment Brief
+**GM emphasis:** Before an identity question, everything remains a controlled archival visit; do not preview emergency procedures as a tutorial or manufacture a trigger. Orlo must **not ask the OCC who it is** on the Party's behalf. The approved Engram upstairs glitched when he asked it that question; the quarantined OCC in this full-strength Core can instead reconstruct. Do not require any particular magic wording—respond to an actual identity question directed at the active record, not incidental table talk. After lockdown, **make individual door states, terminal controls, and exact Smash results clear**, even while the overall layout remains undisclosed. Never invent or rearrange passages to preserve the surprise. Keep the Occlusion hidden until ordinary senses expose it; its candidate-imposed appearance must **never diagnose** the hidden answer. Orlo can explain equipment and observations but does not solve the deduction. Veyra protects staff and capability, and either researcher can be separated or incapacitated without softlocking the encounter.
 
-Give the players an idle demonstration of the terminal controls before activating the experiment. They can choose positions; no narration assigns six PCs to six sectors. Explain that loading a candidate projects it, that only one channel can run, and where the ordinary exit is. Keep the hidden subject and the coming failure secret, not the controls their characters can inspect.
+## Opening — Down into the Vault
+
+The above-ground building is a **surface archive and research facility**. The Engram Vault itself lies below.
 
 :::read-aloud
-The comparison begins. Something in the Core takes the outline of a person, then loses it. A hand forms against the housing. Orlo stops mid-explanation. “Clear the Core.”
+Nix leads you through a secured door and into a lift whose walls are fitted with brass ribs and rows of numbered plates. The machinery engages, and the room begins a long descent.
+
+When the doors finally open, you find yourselves in a narrow room filled with desks, instruments, and stacks of notes. Along the opposite wall, a thick, curved pane of glass overlooks a round chamber below. At its center, metal rings surround an empty cradle suspended above a broad instrument dais.
+
+**ORLO:** “This is our lower observation station. The reader's in the chamber below. I'll operate it from up here.”
+
+He indicates the stairwell. Above it hangs the familiar six-sided EGRESS emblem, picked out in brass.
+
+**ORLO:** “Give me the first accession number. We'll retrieve that record, open it, see what it contains, and proceed from there.”
 :::
 
-Resolve Emergency Egress before Lockdown. Orlo's next statements are functional: **“Both ends must authorize the closure. One authorization is insufficient.”** **“You loaded that candidate. The display is repeating your selection.”** Use observations the technician can actually make; his presence never reveals unseen movement or the answer key. Veyra's response is controlled urgency about preserving capability, not delighted indifference to injured staff.
+**Before any identity question:** The Core can safely **play** a selected OCC Engram's corrupted first-person experience. The Party can listen, ask ordinary questions about what it remembers, stop, and switch records. The plan is to examine the five **sequentially**, not to compare them to authentic people's memories. Playback does not awaken the Source.
 
-At a Smash, give the exact count and show the capacity loss. At validation, describe the candidate-imposed Form holding, then leave reintegration as the remaining objective. Familiar Names may provoke reactions but cannot replace the comparison.
+All passages are OPEN, and **no bulkhead operation, sector comparison, or eighteen-candidate deduction is part of routine procedure**. Orlo remains at the observation controls while PCs choose whether to watch from there, descend to the Core, or move through the accessible work areas. Let their positions matter when the incident occurs.
 
-**Record:** chosen OCC, each candidate tested and Smash count, sector capacities, closure requests, failed reseal route, active/validated terminal, sighted locations, hidden location, participant conditions, and Core reintegration. Afterward retain damage, record Engram/Frame access terms, and distinguish authentic Memory from a restored person. Use the app for actual Asset or personnel changes; the deduction grid remains a scene worksheet.
+**Do not show the Vault map.** The observation window reveals the Core chamber, not the full underground geometry. The EGRESS emblem is visible above the stairwell and over the terminals they may encounter, but no one calls it a map. Describe nearby passages and signs as explored, rather than displaying an overhead diagram. Veyra and Orlo do **not** volunteer that a full-power OCC reading has never been attempted.
+
+### The First of Five
+
+Present the **five quarantined OCC records** already identified upstairs. Ask which the Party wants to **hear first**. Their order is theirs; selecting or loading a record establishes **no** hidden subject yet.
+
+:::secret
+EGRESS previously inspected corrupted records only at low strength. Veyra and Orlo believe the full-strength Core can play them safely—which is true **until it is asked to resolve identity**. Neither warns that directly questioning an OCC's identity in this apparatus has never been attempted. Orlo did ask an approved authentic Engram “Who are you?” upstairs, where it merely became incoherent. Here, the same question directed to an OCC can become the Recognition that reconstructs its false first-person self-model. **Neither researcher volunteers the identity question or asks it to move the scene along.**
+:::
+
+:::read-aloud
+The stairs bring you into a wide, circular metallic chamber. At its center stands a heavy plinth, topped with an enormous version of the Engram reader you saw upstairs. Concentric brass rings rise almost to the height of a person, fixed to a sturdy metal frame around an empty cradle. Fine markings encircle the plinth, and thick cables run from its base into the floor. For now, the apparatus is perfectly still.
+
+Far above, behind the curved glass of the observation room, Nix spots you and gives a brisk little wave. He turns back to a bank of instruments, then looks down again to make sure you're following.
+
+Six passages lead away from the chamber, spaced around its walls. Each has a simple brass letter mounted over its entrance: **A**, **B**, **C**, **D**, **E**, and **F**. Beyond their thresholds, the passages disappear into the quiet of the archive.
+:::
+
+Nix confirms the accession number from the observation station and tells the party which sector it's in. He directs the party to retrieve it from its Sector terminal.
+
+:::read-aloud
+The terminal at the sector control panel is similar to the one you saw upstairs, but without the accompanying split-flap display. An input wheel allows a user to input a code, and two large buttons are available under it, one labeled "Retrieve", the other "Load."
+:::
+
+Allow the party to operate the machine, retrieving the desired engram. If they try to click "Load" on an -OCC Engram, the system errors.
+
+When they retrieve it:
+
+:::read-aloud
+You hear a loud hiss and a click as machinery nearby whirs into motion. The floor underneath you faintly vibrates. After a moment, an aperture in the control panel opens, and a glowing-red Engram rises out of it, stopping with a small hiss.
+:::
+
+### Playback — One Record at a Time
+
+Carry the retrieved Engram to the **central Core**; the sector terminal's **Load** button is not used for OCC playback. The Core holds only one OCC record at a time. Between recordings it can be safely shut down, the Engram removed and returned, and the next record retrieved. **Do not roll initiative merely because a recording starts.**
+
+:::read-aloud
+You place the red-glowing Engram into the Core's cradle and slide the shutter closed.
+
+The brass rings begin to turn, slowly at first, then faster, until their hum settles into a steady tone. Light pulses through the geometry of the Engram, and sounds emerge from the machinery: a place, an action, a voice remembering something.
+:::
+
+**Read the passage for the record they loaded, using the secret immediately above it for GM context.** These are experiences recorded *from an earlier Veiled reconstruction*, not verified personal memories of the hidden authentic subject. Their details may be sincere to the recording and historically wrong. Don't identify a speaker by name or reveal its Age, Role, or Provenance from cadence, appearance, or playback effects.
+
+#### A-9.13/b-OCC/R122-3 — Autobiographical
+
+:::secret
+**Pépé Sylvya.** The Occlusion is a false reconstruction remembering the former Lord-Mayor of the Colony. **Profile:** Adult / Keeper / Archive.
+
+**What to play:** A remembered act of civic responsibility, entangled with the Manor's household spaces. This is not a verified recording of Pépé making this particular ruling. The changing signatures and impossible petition are false reconstruction.
+:::
+
+:::read-aloud
+You hear the sound of papers being sorted, the crack of a wax seal, and a succession of distant voices waiting to be heard. Someone sighs.
+
+**ENGRAM:** “The petition was about a house. Its roof had fallen in after the repairs were completed, and the owner argued she shouldn't have to pay for a roof that wasn't there. I told the clerk that a person ought not have to argue with an accountant while the rain falls on her bed.”
+
+A sound that could be a stamp, followed by the scratch of a pen against paper.
+
+**ENGRAM:** “My mother never forgave me. She demanded to move in MY HOUSE after that. Said I had the extra room. I told her to just pay the damn man for the roof.”
+
+A pause.
+
+**ENGRAM:** “No, that's not right. She was gone by then. The house, too.”
+:::
+
+#### B-9.43/d-OCC/R122-3 — Procedural
+
+:::secret
+**Marek Cairn.** The Occlusion is a false reconstruction remembering the Colony cartographer and Vara's father. **Profile:** Adult / Keeper / Short-Term.
+
+**What to play:** A surveyor's practiced sequence, plausible enough to feel genuinely learned. The repeated measurements and impossible geography show a procedure trying to finish without a reliable world to describe.
+:::
+
+:::read-aloud
+The playback begins with several sounds: the zip of a coil of cord, the tap of something light against something hard, a soft scratching.
+
+**ENGRAM:** “Fix the first point. Sight along the bank. There's a marker around there somewhere.”
+
+A pause, then another scratching sound.
+
+**ENGRAM:** “Good. Over there. No. That puts the bridge on the wrong side of the river.”
+
+The scratching intensifies.
+
+**ENGRAM:** “I measured it. I was standing there. Why does every road lead back to the same point?”
+:::
+
+#### C-9.63/a-OCC/R022-3 — Spatial
+
+:::secret
+**Garrin Thale.** The Occlusion is a false reconstruction remembering an earlier member of the Order. **Profile:** Adult / Order / Archive.
+
+**What to play:** Remembered patrol geometry and an obligation to reach a particular threshold. The route repeats accurately *to itself*, but its exits and instructions contradict one another.
+:::
+
+:::read-aloud
+The sounds of boots on stone. A clinking sound, the click of an iron latch, and the sound of a hinge protesting movement.
+
+**ENGRAM:** “Past the corner. Through the arch. Three doors on the left, then the stairs. I walked the route before the watch changed. I know which way leads out.”
+
+There's a soft sound, as if something brushed against a wall.
+
+**ENGRAM:** “There was a door here.”
+
+A latch clicks again.
+
+**ENGRAM:** “I was told to keep the passage clear. For the people coming through. Or was it to stop them coming through?”
+
+The sound of footsteps retreat. After a breath, they return.
+
+**ENGRAM:** “No. I remember the way. The way is right. It's the place that's wrong.”
+:::
+
+#### E-9.73/c-OCC/R122-3 — Interpersonal
+
+:::secret
+**The PC's forgotten sister.** The Occlusion is a false reconstruction remembering her. **Profile:** Adult / Keeper / Long-Term.
+
+**What to play:** An intensely familiar relationship without a reliable second participant. The missing reply, doubled footsteps, and contradictory recognition are features of the *corrupted manifestation*.
+:::
+
+:::read-aloud
+A sound of light footsteps echoes. Then another set of steps, these heavier. A chair scrapes across the floor. Then comes the creak of someone sitting, followed by another creak farther away.
+
+**ENGRAM:** “I knew you'd come. I could always tell when it was you. Even before you said anything.”
+
+Someone takes a breath to answer. You hear nothing of the words.
+
+**ENGRAM:** “No, that's all right. You never had to explain. I understood what you meant.”
+
+A small laugh comes out, unexpectedly warm. Then it repeats, identical in every detail, except this time it comes from the other side of the room.
+
+**ENGRAM:** “Wait. Which one of us said that?”
+
+The chair shifts again.
+
+**ENGRAM:** “I know you were here. I remember you so clearly. Why can't I remember what you said?”
+:::
+
+#### F-9.93/e-OCC/R022-3 — Affective
+
+:::secret
+**Liora Senn.** The Occlusion is a false reconstruction remembering an ordinary Colony child. **Profile:** Child / Civilian / Long-Term.
+
+**What to play:** An emotionally overwhelming moment with just enough sensory texture to feel lived. The object, promise, and recurring sounds may be **invented, borrowed, or conflated by the Veiled**.
+:::
+
+:::read-aloud
+You hear rain tapping against glass, someone humming an almost-familiar tune, and the tiny click of something hard being turned over in a hand.
+
+**ENGRAM:** “It's here. I kept it safe. I knew I'd find it if I didn't stop looking.”
+
+The humming ceases. A door closes in the distance.
+
+**ENGRAM:** “You said you'd come back before the light went out.”
+
+The small clicking continues. Then it stops.
+
+**ENGRAM:** “But I was holding it. I can still feel it. I can feel it right now.”
+
+After a long silence, the same voice speaks, much more quietly.
+
+**ENGRAM:** “Please don't make me lose it twice.”
+:::
+
+### While the Recording Is Playing
+
+Let the party listen, take notes, replay a passage, or ask about **what the recording experienced**. The Core can accept spoken questions. The Core may answer in the narrow vocabulary of that experience, repeat itself, contradict itself, or return only sound.
+
+Questions such as **“What happened next?”**, **“Where were you going?”**, or **“What do you remember about that?”** are safe.
+
+**ENCOUNTER TRIGGER:** If anyone deliberately addresses the **currently active OCC recording** with **“Who are you?”**, **“What is your name?”**, **“Whose memories are these?”**, **“Are you [person]?”**, or an equivalent request that it identify the person it claims to be, proceed immediately to **The Question That Answers** below.
+
+**If nobody asks:** Play the remaining records in whatever order the Party chooses. **All five can be heard safely.** The facility does not lock down; no Occlusion manifests and no comparison puzzle begins. They may pursue follow-up research or leave with the observations they actually obtained.
+
+### The Question That Answers
+
+:::secret
+An OCC Engram is an **authentic recording of a Veiled Occlusion's first-person experience**, not a verified recording of the original person's Memory. It retains an earlier false reconstruction that sincerely insists *I was someone*. **Playback reproduces experience without demanding a complete identity.** A direct identity question addressed to the active OCC in the full-strength Core changes the operation from playback to Recognition: reality attempts to answer *Which someone?* and reconstructs the Incursion.
+
+Only the **questioned record** becomes the Source. This is an **Echo / Pattern** Incursion, visually almost formless, not a Composite. The approved authentic Engram questioned upstairs merely became incoherent; that incident was the foreshadowing, not a universal rule that all Engrams manifest when questioned.
+:::
+
+:::gm-note
+The **record that receives the identity question** becomes the Corrupted Engram Source for this encounter. Use the **hidden profile in that record's own playback secret** to set the comparison answer. Earlier records heard without that question remain harmless playback evidence; they do **not** determine the answer.
+:::
+
+:::read-aloud
+You hear a quick breath.
+
+For a moment there is only the low whine of the brass rings. Then the voice returns, stripped of the place and sounds that surrounded it.
+
+**RECORDING:** “I...”
+
+A pause.
+
+**RECORDING:** “I... can't remember. Who... What is this? Who am I?”
+
+A thin black tendril spills into the air above the Engram. Another follows it. The threads begin to twist and gather into a dark and formless mass.
+
+Klaxons erupt. Red light floods the corridors. Nix's voice cuts through from the observation station above.
+
+**ORLO:** “Get out of the Core! Now!”
+:::
+
+**Immediately:** Roll initiative. The stairwell to the observation station seals under the automatic alarm; this is separate from the sector bulkhead lockdown. Resolve **Emergency Egress** for every creature sharing the Core with the manifestation. After the scatter, Orlo triggers lockdown. Every outer sector begins at **Closure Capacity 5** and requests CLOSED on all five routes; the corrupted Source remains physically mounted in the central Core. Any staff in the Core are subject to the same danger as PCs.
+
+:::read-aloud
+A sequence of heavy impacts travels around the Vault. Through the passages, shutters slam across corridors one after another. The red emergency lights switch to amber, slowly pulsing. The hum of the Core deepens.
+
+Then you hear an angry, deep-throated roar.
+
+**ORLO:** “Ah. That's quite interesting. Not what I expected to happen at all.”
+
+A different voice sounds over the intercoms:
+
+**CORE SYSTEM:** “Occlusion detected. Core lockdown engaged.”
+
+After an uncomfortable silence, you hear Nix's voice again.
+
+**ORLO:** “Well. This is one of those good news, good science situations. Shall I give you the good news or the good science first?”
+
+**ORLO:** “The good news is that, while it appears to be very angry, the Occlusion is trapped in the Core Chamber and cannot get to you. Thank the gods these things can't go through walls.”
+
+**ORLO:** “The good science is that in order to lift the lockdown, we may have to open one or two of the bulkheads currently keeping you separated. Studying what happens next will provide months of fascinating research.”
+:::
 
 # Encounter
 
-## Running the Experiment
+## GM Quick Reference
 
-Use :ref[the corrupted Engram]{#source.corrupted-engram} and :ref[the stalking Occlusion]{#creature.corrupted-engram-occlusion}. The boards, candidate table and comparison procedure belong here.
+| Moment | Run this |
+|---|---|
+| **Routine playback** | Any or all five OCC records can be played safely in the Core. Loading, listening, and switching records do **not** create an Incursion. |
+| **Identity question** | The **first OCC record directly asked who it is** becomes the fixed hidden subject. Trigger the manifestation immediately; do not make Orlo ask on the Party's behalf. |
+| **Manifestation** | After the identity question: Emergency Egress first; then Lockdown. Every sector: **Capacity 5**, five CLOSED requests. **Only now** introduce emergency controls and eighteen authentic candidates. |
+| **Map discovery** | Show **local** passages and the EGRESS emblem above each terminal. **Reveal the full player Vault board only when Darkwing recognizes the emblem as the floor plan.** |
+| **Corridor** | Shared route CLOSED only if **both sectors request CLOSED**; Core spoke uses its sector's request alone. |
+| **PC turn** | Move normally; reconfigure doors, load an authentic Engram, fight, heal, or organize deductions. |
+| **Load** | **One channel**. Starting a load **Overloads** that sector: all five routes OPEN until Compare resolves. |
+| **Occlusion turn** | Hidden **Stalk ◆◆** up to two OPEN corridor sections toward active terminal, then Validated Engram, otherwise nearest reachable creature; **Compare Engram ◆** when it arrives. |
+| **Contact** | Emergency Egress **DC 32 Reflex** when it enters or manifests in an occupied sector. On critical failure, **frightened 2**, stays with it. |
+| **Compare** | **Smashes = mismatched Age + Role + Provenance.** Every Smash permanently costs **1 Closure Capacity** and may fail a route OPEN on immediate reseal. |
+| **3/3** | **0 Smashes**; candidate Validated; terminal remains a low-strength lure. Not yet resolved. |
+| **Finish** | Disperse stalker, reopen path to Core, **Reintegrate Memory ◆◆** during Stabilization Window. |
 
-### Narrative Container
-Darkwing follows a damaged EGRESS reference on the Observer's Manor map:
+**Track:** OCC records played and **which (if any) received the identity question**; triggered OCC/hidden subject; **whether the map has been discovered**; explored routes before that reveal; tested candidates and **exact** Smash counts; sector capacity/closure requests; Overloaded sector and active channel; Validated candidate; hidden stalker sector; sighted locations, conditions, Source Pressure and Dispersal time.
 
-> **`#-9.#3/#-OCC/R#22-3`**
+### Embedded References
 
-EGRESS can read enough of the notation to identify the filing grammar but not enough to identify one record. `OCC` marks an Engram transcribed from an EGRESS **Occlusion**—a Veiled Incursion—rather than directly from a verified person.
+**Creature:** :ref[Corrupted Engram Occlusion]{#creature.corrupted-engram-occlusion}
 
-The archive search returns exactly five quarantined corrupted Engrams matching the surviving reference:
+::embed{#creature.corrupted-engram-occlusion}
 
-:ref[The five safe catalog entries]{#handout.vault-comparison-catalog} are printed in the player catalog. The hidden subject mapping remains below.
+**Source:** :ref[Corrupted Engram]{#source.corrupted-engram}
 
-The damaged notation genuinely does not distinguish them. Darkwing chooses which record to investigate.
+::embed{#source.corrupted-engram}
 
-The encounter identity is:
+The creature reference owns **Stalk, Compare Engram, its attacks/conditions, and Reconstruction**. The Source reference owns the **Ward, Rupture, Class II Stabilization Window, and Pressure threshold**. This page owns the board, deduction loop, Vault terminal actions, resolution, and investigative outcomes.
 
-> **A cross between Guess Who and Mastermind while trapped and being stalked by a monster.**
+## The Board and the Hidden Answer
 
-### Institutional Arrival — Frames and Proxies
-If this is Darkwing's first visit to EGRESS, automaton **Frames** guard the entrance and enforce access literally. Without recognized credentials they deny entry, escalating with perfect procedural calm until initiative is about to begin—or has just been rolled.
+### Discovering the Vault Map
 
-Orlo then arrives, invokes the appropriate authorization, and orders the Frames to stand down. The beat establishes EGRESS as advanced, competent, literal, and deeply dependent on classification.
+:::gm-note
+**Do not give the players the full Vault board on arrival or automatically at lockdown.** The EGRESS emblem is a diagram of the facility, but EGRESS presents it everywhere as its corporate mark—not as visitor guidance. The complete GM board is always in use behind the screen. Until the Party makes the connection, reveal **only locally visible rooms, numbered corridors, and shutter states**.
+:::
 
-Inside, EGRESS can demonstrate Engram technology safely before the Vault experiment. Orlo loads an authentic Engram into a Frame; the loaded automaton becomes a **Proxy** and begins expressing first-person Memory from the record.
+The same **six-sided EGRESS emblem appears above every outer-sector terminal**, as well as over the entrance stairs. Each terminal's five numbered route controls and the corridors visible from that room provide concrete evidence. The emblem has a central feature and repeated surrounding shapes. As the Party moves between sectors, its lines begin to resemble the passages they've traversed.
 
-The demonstration should establish the crucial limitation explicitly:
+**Reveal condition:** As soon as a player says or clearly demonstrates that **the emblem depicts the Vault's layout**, unfold or place :ref[the Engram Vault Board]{#map.engram-vault-board} in front of the Party. No Perception check, lore roll, or second confirmation is required.
 
-> **A Proxy expresses an Engram's Memory. It does not thereby become the person or acquire the rest of that person's Identity.**
+:::read-aloud
+You look again at the familiar EGRESS mark above the terminal. The central shape, the six surrounding divisions, the connections running between them—those aren't merely decorative lines.
 
-Veyra's personal Proxy can make that distinction emotionally concrete. It carries Memory from someone records prove was once important to her, while Veyra no longer consciously possesses the Relationship that connected them.
+They are the corridors you've been walking.
 
-EGRESS is also interested in Darkwing as a research opportunity. The Party has survived multiple Occlusions, handled Sources, and entered the Ritual Chamber. Veyra can offer voluntary baseline Engrams to any willing Party member while explaining that a preserved Memory creates future options without promising resurrection.
+You have been looking at a map of the Vault ever since you first saw the Institute's emblem.
+:::
 
-### Why EGRESS Loads an OCC Record
-EGRESS has safely inspected corrupted Engrams at low intensity, but it has **never loaded one into the full Engram Core identity-comparison lattice**.
+**If they don't notice immediately:** When PCs retrace a route or compare two stations, emphasize a matching bend, connection, or number on the repeated emblem. You can place a copy of the logo itself on the table as an in-world clue **without** handing over the annotated floor plan.
 
-Orlo notices the `-OCC` suffix. The experiment is intentional, not a filing mistake.
+### Vault Geometry — GM Reference
 
-EGRESS agrees to try because:
+**Use this topology from the start behind the screen; the players learn it through exploration and the emblem reveal above.**
 
-- the selected record has remained inert under lower-strength study;
-- the Core is containment-rated above the measured pressure;
-- authentic Engrams are compared there routinely;
-- Darkwing's map clue gives a concrete reason to identify this unknown subject;
-- EGRESS assumes the comparison apparatus observes mnemonic data rather than participating in it.
+The EGRESS emblem is a schematic of the underground Vault: **central Core**, outer sectors **A–F**, one comparison terminal in each sector. Each outer sector has **five routes**: one Core spoke, two corridors shared with adjacent sectors, and two shared with next-over sectors. **Crossings without a junction are not connections.** Number each sector's routes counter-clockwise as on :ref[the board brief]{#map.engram-vault-board}.
 
-Darkwing chooses one of the five matching OCC records. Orlo loads that record into the Core for the first full-power comparison.
-
-### Why the Experiment Fails
-A corrupted Engram contains real first-person Memory from a false reconstruction. Its internal self-model says, in effect:
-
-> **I was someone.**
-
-The Core is designed to compare an unknown Engram against authentic candidates and ask:
-
-> **Which someone?**
-
-At full comparison strength, that question becomes **Recognition**.
-
-The Core therefore does more than read the corrupted record. It creates a mnemonic topology linking an unresolved self-model to a finite set of authentic possible identities. Reality attempts to answer the same question EGRESS is asking and reconstructs the Occlusion physically in the Core.
-
-The resulting Occlusion is **twice removed from the original life**: its Source is an authentic recording of a *false* first-person reconstruction, not an Engram taken directly from the actual subject. It has genuine remembered experience but no dependable bodily template. Its baseline appearance is an almost-human black silhouette whose proportions, limbs, and posture refuse to settle. It manufactures a hand, reach, or face-like boundary only as needed, then loses it. The instability is Form-like presentation of a corrupted **Echo / Pattern** phenomenon; it does **not** change its Reconstruction or Resonance type into Composite or Form.
-
-This failure does **not** depend on Darkwing carrying a particular Relationship and therefore works on both Reading branches. Darkwing's unusual mnemonic state can make EGRESS more interested in them without being the causal trigger.
-
-### The Vault Board
-The EGRESS emblem is a stylized top-down schematic of the Engram Vault. Use the emblem itself, or a simplified copy preserving the same topology, as the player board.
-
-The Vault contains:
-
-- one **central Core**;
-- six surrounding sectors, **A–F**;
-- one fixed comparison terminal in each sector;
-- five possible routes associated with each sector.
-
-Each outer sector has one spoke to the Core, two edge corridors shared with adjacent sectors, and two secondary corridors shared with next-over sectors. A shared corridor is CLOSED only when **both participating sectors request CLOSED**. If either endpoint requests OPEN, the corridor remains OPEN. A Core spoke follows only its outer sector's state.
-
-Corridor numbers proceed **counter-clockwise** around each sector. Emergency Egress later teaches the same counter-clockwise reading convention in play.
-
-### Sector Memory Domains
-Sector letter classifies the **dominant kind of Memory in the Engram**, not the subject. This is deliberately separate from the Mastermind traits.
-
-| Sector | Memory Domain | Typical Contents |
+| Sector | Memory domain | What that archive tends to contain |
 |---|---|---|
-| **A** | **Autobiographical** | routines, self-narrative, habits, domestic recollection |
-| **B** | **Procedural** | practiced skills, work, craft, repeated duties |
-| **C** | **Spatial** | navigation, routes, layouts, environmental recall |
-| **D** | **Somatic** | pain, fatigue, illness, bodily sensation |
-| **E** | **Interpersonal** | conversations, encounters, remembered behavior of others |
-| **F** | **Affective** | fear, grief, attachment, anger, joy, emotional peaks |
+| **A** | Autobiographical | habits, domestic routines, self-narrative |
+| **B** | Procedural | learned work, practice, repeated duties |
+| **C** | Spatial | routes, layouts, navigation |
+| **D** | Somatic | pain, illness, bodily sensation |
+| **E** | Interpersonal | conversations, encounters, other people |
+| **F** | Affective | grief, affection, fear, joy |
 
-A sector therefore gives no direct information about Age, Role, or Provenance.
+**Domains are not clues to the hidden subject's indexed traits.** A Spatial record need not have belonged to a cartographer; an Interpersonal record need not have belonged to someone important to the Party.
 
-### Sector Closure Capacity
-Every sector begins with **Closure Capacity 5** and can initially request CLOSED on all five of its routes.
+### The Eighteen Authentic Candidates
 
-A sector with reduced Capacity can request CLOSED on only that many routes; a character using its terminal chooses which routes receive the available containment power.
+After the Incursion and lockdown, EGRESS provides an emergency comparison roster of **eighteen real lives**, three per sector. These were **not** part of the Party's intended five-file playback. The :ref[Vault comparison catalog]{#handout.vault-comparison-catalog} supplies their candidate IDs and indexed traits. It includes **Marek Cairn, Varenya Cairn, Pépé Sylvya, and the PC’s forgotten sister**, alongside fourteen other recorded Colony lives. Vara’s **recent authentic pre-Reading Engram** is a comparison candidate only; **no Vara `-OCC` record exists here**. All eighteen authentic records remain available regardless of which corrupted OCC file was selected.
 
-Because shared corridors require agreement from both ends, one damaged or Overloaded sector can reopen a corridor another sector still wants closed.
+The candidates comprise every combination of three indexed fields exactly once:
 
-### The Eighteen Candidate Engrams
-EGRESS's ordinary analysis reduces the selected OCC record to eighteen plausible authentic subjects, distributed **three per sector**.
+| Field | Values |
+|---|---|
+| **Age** | Child / Adult |
+| **Role** | Civilian / Keeper / Order |
+| **Provenance** | Short-Term / Long-Term / Archive |
 
-Exactly one candidate occupies every combination of:
+`2 × 3 × 3 = 18`. The player-facing roster lives in :ref[Vault comparison catalog]{#handout.vault-comparison-catalog}.
 
-- **Subject Age:** Child / Adult
-- **Subject Role:** Civilian / Keeper / Order
-- **Engram Provenance:** Short-Term / Long-Term / Archive
+## Run the Vault
 
-That produces the complete `2 × 3 × 3 = 18` comparison space. The sector Memory Domain is independent of these fields.
+**Everything below is part of the response to the Incursion.** Routine OCC playback does not require bulkhead management or authentic-subject comparison. Before the map reveal, adjudicate the same rules using the GM topology and the locally visible routes the PCs have discovered.
 
-Only three candidates are previously important campaign names. The other fifteen are ordinary recorded Colony lives.
+### 1. Corridors and Closure Capacity
 
-:ref[The eighteen authentic candidate rows]{#handout.vault-comparison-catalog} are printed in the player catalog, which owns their IDs and comparison traits. Keep that catalog available beside the GM key.
+- Each sector begins with **Closure Capacity 5** (range **0–5**), permitting up to that many of its **five endpoint routes** to request CLOSED. Every other request is OPEN.
+- A **shared corridor** is CLOSED only if **both** connected sectors request CLOSED. An OPEN request on either end leaves it OPEN. A sector's **Core spoke** follows that sector's request alone.
+- There is **no automatic continuous tracking** of the Occlusion. Use the GM board and reveal its position only when observable through ordinary Pathfinder senses or when it enters a PC's sector.
+- **PCs move normally** using the mapped distances, Stride, Step, Speed, and ordinary mobility rules. Only the Occlusion's **Stalk** counts route sections.
 
-The batch suffix dates transcription/archive handling rather than the remembered experience itself and therefore does not provide a fourth deduction trait.
+**Reconfigure Containment ◆ — CONCENTRATE, MANIPULATE**  
+**Requirements:** Adjacent to an operable terminal in your outer sector; sector not currently Overloaded. Choose up to **Closure Capacity** routes to request CLOSED; all others request OPEN. Update physical corridor states immediately. **No check.**
 
-### GM Key — The Five OCC Records
-Each of the five damaged-reference matches is a real corrupted record with one fixed hidden authentic subject. Use this mapping unless campaign state gives a compelling reason to substitute another roster member before play:
+### 2. One Comparison Channel and Overload
 
-| OCC Record | Hidden Authentic Subject | Hidden Profile |
+Only **one** outer comparison terminal may be active at a time. **Beginning** a Load or Hot-Load immediately **Overloads that sector**:
+
+- It requests OPEN on **all five routes**, including the Core spoke, regardless of a neighbor's request.
+- **Reconfigure Containment** is disabled at that sector during Overload.
+- The pre-Overload configuration is remembered and attempts to reseal once the comparison ends, subject to capacity loss and Smash failures.
+
+| Activity | Requirement and result |
+|---|---|
+| **Load Engram ◆◆** — CONCENTRATE, MANIPULATE | Adjacent to sector terminal; no active comparison. Choose one of that sector's **three** authentic candidate Engrams. Automatic load at activity end; Overload lasts until **Compare Engram** resolves. No check. |
+| **Hot-Load Engram ◆** — CONCENTRATE, MANIPULATE | Same requirements; attempt **Crafting, Occultism, or Thievery DC 32**. On success load normally. On critical success also reduce your **frightened condition by 1**. On failure no load; Overload ends at **start of your next turn**. On critical failure no load; Overload ends at **end of your next turn** and terminal cannot reload until then. |
+
+A **failed** Hot-Load does **not** occupy the global comparison channel; another sector may attempt a load even while the failed sector remains Overloaded. A successful load cannot be voluntarily unloaded or replaced before its comparison resolves.
+
+### 3. Hidden Stalk and Contact
+
+Track the Occlusion on the **GM board** while no character can perceive it; put its token on the public board whenever it is actually observed. It is a **deterministic pursuer**, not a tactical saboteur.
+
+**Recognition priority:** (1) active comparison terminal; (2) after validation, terminal holding the Validated Engram; (3) otherwise nearest reachable living creature by OPEN-corridor distance. **No reachable target = no substitute path.** Tie-break by the creature reference's fixed sector/route order; never aim it at a subject-specific PC to hint at the answer.
+
+**Stalk ◆◆:** Up to **two OPEN corridor sections** along a shortest legal route toward its Recognition target. Resolve each section. If it enters an occupied sector, trigger **Emergency Egress** for its occupants; if anyone remains afterward, Stalk ends and the Occlusion can attack. It uses **Compare Engram ◆** when it reaches the active terminal. Other actions/conditions come from the embedded creature profile.
+
+**Emergency Egress ↻ — FORCED, MOVE**  
+**Trigger:** Occlusion **first manifests in** or **enters** a sector occupied by you. **Requirement:** You have a reaction; you must use it if available. **Not triggered** merely by deliberately entering a sector where it is already present.
+
+1. Roll **1d4** starting bearing: **1 North, 2 West, 3 South, 4 East**. Scan **counter-clockwise** from there for the first OPEN corridor.
+2. Attempt **DC 32 Reflex**.
+3. Resolve:
+
+| Save | Effect |
+|---|---|
+| Critical success / Success | Immediately Stride along that route, leaving the Occlusion's sector if possible. |
+| Failure | Same movement; **frightened 1**. |
+| Critical failure | **No movement**; **frightened 2**. |
+
+If there is **no OPEN route**, no one escapes regardless of save, but failure conditions still apply. Egress movement **never triggers reactions** and deals **no damage**; it is not Source Backlash. Without an available reaction, the creature remains in the sector.
+
+### 4. Compare Engram — The Only Hidden-Identity Clue
+
+When the Occlusion reaches the active terminal, it uses **Compare Engram ◆** from its creature entry. The GM compares the tested authentic candidate's three indexed traits with the fixed OCC subject's profile.
+
+| Fields matching | Smashes | Meaning |
 |---|---|---|
-| **A-9.13/b-OCC/R122-3** | **Pépé Sylvya** | Adult / Keeper / Archive |
-| **B-9.43/d-OCC/R122-3** | **Marek Cairn** | Adult / Keeper / Short-Term |
-| **C-9.63/a-OCC/R022-3** | **Garrin Thale** | Adult / Order / Archive |
-| **E-9.73/c-OCC/R122-3** | **Varenya “Vara” Cairn** | Child / Keeper / Short-Term |
-| **F-9.93/e-OCC/R022-3** | **Liora Senn** | Child / Civilian / Long-Term |
+| **3/3** | **0** | Exact subject: **Validated** |
+| **2/3** | **1** | One trait incorrect |
+| **1/3** | **2** | Two traits incorrect |
+| **0/3** | **3** | All traits incorrect |
 
-Darkwing's choice among the five records therefore authors which mystery becomes the encounter without knowing the answer in advance.
+**Give the exact number. Never indicate which specific fields matched.** No Recall Knowledge roll, critical failure, creature condition, or GM pacing choice changes that count. The players solve the Mastermind puzzle through the printed candidate traits and their own deductions.
 
-### Opening State — Before Lockdown
-Before activation, the Vault is operating normally and the corridors are open.
+**Candidate-imposed Form is non-diagnostic:** When a candidate loads, the black silhouette may briefly acquire **that candidate's** recognizable posture, size impression, or documented habit **only if physically witnessed**. It never reveals the OCC's actual Age/Role/Provenance, the number of matches, or its unseen position. After a wrong comparison the borrowed impression falls away; after **3/3** it holds as a recognizable outline until Dispersal. The Occlusion is still the wrong reconstruction, not the restored person.
 
-EGRESS has six comparison terminals available. Darkwing can choose to distribute among them, send only some members outward, or remain together at the Core. EGRESS does not force the Party to split.
+**Each Smash:**
 
-The selected corrupted Engram is physically loaded into the **central Core** and enters full comparison mode.
+1. Reduce the tested sector's **Closure Capacity by 1** (minimum 0).
+2. At comparison end, choose **one distinct route per Smash at random** from that sector's routes requesting CLOSED **before Overload**; those requests fail OPEN during the immediate reseal. If there were fewer eligible CLOSED routes, the remaining Smashes still reduce Capacity but cause no extra immediate failures.
+3. After reseal, a character can use **Reconfigure Containment** to close a failed route again—but limited remaining Capacity may require leaving another route OPEN.
 
-### Manifestation → Emergency Egress → Lockdown
-The OCC Engram becomes a Source and an Occlusion manifests in the Core.
+The candidate's comparison cycle then ends, Overload ceases, and the global channel becomes free. A failed comparison does not itself Disperse or Stabilize the Occlusion. **A failed door seal is not permanent physical destruction; Capacity loss persists until repaired/rerouted.**
 
-Every creature sharing the Core with it immediately resolves **Emergency Egress** before lockdown begins. The forced reaction uses a random cardinal starting bearing, scans counter-clockwise to the first open corridor, and uses a Reflex save to determine whether the character gets clear cleanly, flees frightened, or critically fails and remains trapped with the Occlusion. Exact action text belongs in the mechanical reference entries linked on this page.
+### 5. Validated Memory and the Final Return
 
-Resolve the scatter completely.
+A **zero-Smash comparison** marks the authentic candidate **Validated**. The comparison cycle and Overload end. That candidate remains mounted as a **low-strength Recognition lure** without keeping its sector Overloaded; the Core records it as the eligible reintegration Engram. The Occlusion remains hostile and will preferentially route toward that terminal.
 
-Then **Orlo triggers Vault Lockdown**.
+**Validation answers who it is trying to be; it does not restore the person or the Source.** Darkwing must now:
 
-- The Core seals around the corrupted Engram Source and Incursion.
-- Each outer sector begins at Closure Capacity 5 and requests CLOSED on all five routes.
-- Darkwing is trapped wherever the opening scatter or its own pre-positioning left it.
-- The Source is mechanically locked into the Core housing.
+1. Use positioning, the predictable lure, and ordinary combat to **Disperse** the Occlusion (at **0 HP**).
+2. While it is Dispersed, open a legal route back to the **central Core**.
+3. Complete **Reintegrate Memory ◆◆** before the normal **Class II Stabilization Window** closes. Track Source Pressure using the embedded Source rules.
 
-The initial post-lockdown state is safe but useless:
+**Reintegrate Memory ◆◆ — CONCENTRATE, MANIPULATE**  
+**Requirements:** At the Core reintegration controls; one authentic Engram Validated; corrupted Engram remains mounted; Occlusion currently **Dispersed**. Route the authentic Memory at full strength into the corrupted recording, making its false first-person model untenable. **No check required.** Memory is Restored before Pressure from the activity is added; the Source becomes **Stabilized**, and the Incursion cannot reconstruct in that same false way.
 
-> **The stalker is locked in the middle. Darkwing is isolated around it. Progress requires deliberately opening containment.**
+The corrupted record is **not erased**. It accurately preserves the fact that an earlier Occlusion experienced itself as this person. Authentic Memory now provides contradictory evidence about what the actual subject lived.
 
-After triggering lockdown, Orlo must not become the encounter's answer key. He may be separated, cut off, incapacitated, or killed by the Occlusion. The puzzle remains fully solvable without an EGRESS expert explaining it.
-
-### One Comparison Channel
-Only **one outer terminal can be active at a time**.
-
-The Vault has one high-energy comparison channel capable of projecting one authentic Engram strongly enough for the corrupted Source to recognize it.
-
-### Loading a Candidate — Progress Opens the Vault
-A character at a sector terminal selects one of that sector's three candidate Engrams and loads it.
-
-Normal loading is reliable but slower. **Hot-Load** is faster and risky. Exact action costs and DCs belong in the mechanical reference entries linked on this page.
-
-Beginning either load causes that sector to **Overload**:
-
-- all five of its routes become OPEN from that sector's side;
-- its Core spoke opens;
-- shared corridors involving that sector remain OPEN regardless of the neighboring request;
-- Reconfigure Containment is unavailable there until the load/test cycle ends.
-
-The active candidate becomes the strongest artificial Recognition in the Vault. The Core begins imposing **that candidate's apparent identity** upon the formless Occlusion. If a PC actually sees it during the comparison cycle, its silhouette briefly adopts the loaded candidate's *known* posture and outward life impression: a smaller frame for a child record, a disciplined stance for an Order record, or habits that EGRESS associates with that particular Engram. Details may be evocative but must never disclose an unknown trait or an unearned truth about the hidden subject.
-
-This is **not a new diagnostic channel**. The transformation always follows the candidate the party selected, regardless of how many traits match. It does not disclose or visually grade which traits are correct, change the creature's statistics, or grant remote knowledge of its location when it is offscreen.
-
-Progress therefore requires Darkwing to deliberately create a path for the thing hunting them.
-
-### Hidden Stalker
-The GM keeps the Occlusion's location on a separate Vault board whenever no PC can perceive it.
-
-When a comparison terminal is active, the Occlusion routes toward that terminal.
-
-When no comparison terminal is active and no Validated Engram exists, its pursuit is deliberately **non-diagnostic**: it seeks the nearest reachable living creature by open-corridor distance. It does not reveal Age, Role, Provenance, or subject-specific relationships through target selection before the puzzle is solved.
-
-Its **Stalk** movement advances up to **two corridor sections** along a shortest open route. PCs use ordinary Pathfinder movement on the physical map; only the Occlusion's Stalk abstracts distance into route-links.
-
-The Vault provides no continuous automatic telemetry. Darkwing infers position from known movement rules, corridor state, direct sightings, ordinary senses, and the consequences of contact.
-
-### Sharing a Sector Is the Emergency
-Whenever the Occlusion **enters** a sector occupied by a living creature—or first manifests in one—**Emergency Egress** triggers for that creature.
-
-Emergency Egress is **not Mnemonic Backlash** and deals no damage. It is a Reflex-based involuntary escape response.
-
-The intended lesson is immediate:
-
-> **You do not want to remain in the same sector with this thing.**
-
-A failure still gets the character out but applies **frightened 1**. A critical failure applies **frightened 2** and leaves the character in the sector. Once trapped, the Occlusion uses ordinary PF2e attacks and reactions; escaping on the character's own turn can therefore be much more dangerous than succeeding at Emergency Egress.
-
-A character who deliberately enters the Occlusion's sector does **not** trigger Emergency Egress merely for approaching it. Darkwing can still choose to converge and fight when Dispersal is worth the risk.
-
-### The Occlusion's Condition Pressure
-The stalker remains a deterministic pursuer rather than a clever adversary choosing the "right" corridor to sabotage. When creatures are trapped with it, however, the nearly formless Echo becomes a sensory and mental threat rather than merely a powerful attacker:
-
-- **Get Away From Me!** induces **frightened** and potentially **fleeing** in a nearby group. Under ordinary PF2e fleeing rules, victims must escape as expediently as their real routes allow. This can make someone open a door to get away, inadvertently undoing containment, but the condition does not grant free terminal access or magical movement.
-- **You Don't Recognize Me** makes a near-familiar silhouette difficult to perceive, applying **dazzled** and sometimes **off-guard**.
-- **That's Not What Happened** inflicts mental damage and **stupefied** by projecting the corrupted Engram's internally convincing, historically false Memory.
-- **Hold Still** briefly gives the Occlusion enough hands to **grab** one target, without changing its underlying formlessness.
-
-Use these abilities when the Occlusion has actions left **after obeying Stalk and Compare Engram priorities**. They create pressure on positioning, defenses, and terminal work; none may change Smash counts, identity clues, corridor rules, or hidden pursuit. The precise actions, saves, durations, and recovery are in the mechanical reference entries linked on this page.
-
-### Testing an Engram — The Smash Is the Clue
-If the Occlusion reaches the active terminal, it compares that candidate against its corrupted self-model.
-
-As the comparison resolves, the creature briefly reaches toward the loaded candidate's apparent Form. For **each incorrect trait**, it performs one destructive **Smash**. An incorrect comparison tears that imposed appearance apart; afterward it settles back into its unstable almost-person outline. All nonzero mismatch counts can be described with similarly violent distortion: only the **number of Smashes** reveals the numerical result.
-
-| Candidate Match | Smashes | Meaning |
-|---:|---:|---|
-| **3 / 3** | **0** | Exact subject — candidate validated |
-| **2 / 3** | **1** | One indexed trait is wrong |
-| **1 / 3** | **2** | Two indexed traits are wrong |
-| **0 / 3** | **3** | All three indexed traits are wrong |
-
-The Smash count is exact. The system does not reveal which individual traits matched.
-
-Each Smash has two consequences:
-
-1. **Permanent degradation:** that sector's Closure Capacity falls by 1.
-2. **Immediate chaos:** when Overload ends, one randomly selected route that had been requesting CLOSED fails OPEN on the immediate reseal.
-
-The failed route is not permanently broken. A later **Reconfigure Containment** can put closure power back onto it, but reduced Capacity means another route may need to be left open instead.
-
-This produces the desired scramble: the door behind the monster may fail to close, but someone can still race to the terminal and put that closure back at the cost of something else.
-
-### Deduction, Not Investigation Rolls
-PF2e checks do **not** reveal hidden Age, Role, or Provenance and never distort the Smash count.
-
-Character statistics matter around the deterministic information:
-
-- Reflex during Emergency Egress;
-- terminal operation and Hot-Load;
-- fighting or Dispersing the Occlusion;
-- emergency infrastructure work;
-- ordinary movement, positioning, healing, and support.
-
-Darkwing earns identity information by committing to a dangerous comparison. The players perform the deduction themselves.
-
-### Emergency Power Reroute — GM Safety Valve
-If containment attrition collapses faster than the encounter remains playable, a badly damaged terminal can expose an auxiliary maintenance mode.
-
-A character can attempt to **Hot-Wire / Emergency Power Reroute** the sector, temporarily Overloading it in exchange for a chance to restore some Closure Capacity. Exact action text belongs in the mechanical reference entries linked on this page.
-
-This option is not announced initially and is not part of optimal expected play. It exists so the GM can reveal deeper emergency controls if, for example, a sector reaches **1 / 5 Capacity** unusually early.
-
-### Normal Veiled Dispersal Still Applies
-The stalker remains a Veiled Incursion.
-
-Darkwing can attack and **Disperse** it normally. Damage does not reveal traits or reduce Smash count.
-
-Dispersal creates breathing room and the normal Stabilization Window. The corrupted Engram remains unresolved in the Core and can reconstruct while its Reconstruction Condition remains true.
-
-### Exact Match — Identity Found
-A **3 / 3** test causes no Smash and marks that authentic Engram **Validated**. For the first time, the imposed candidate Form holds together instead of immediately collapsing. It remains visibly *that candidate's* apparent Form while the Occlusion persists, but this does not make it the authentic person, remove its hostility, or Restore Memory. Its combat statistics and Recognition Priority remain unchanged.
-
-The validated terminal remains a low-strength Recognition point after the comparison cycle ends. The Occlusion now recognizes the authentic record strongly enough to fixate on it without keeping the whole sector Overloaded. This gives Darkwing a predictable place to confront and Disperse the stalker after solving the deduction puzzle.
-
-Validation answers:
-
-> **Who is this thing trying to be?**
-
-It does not yet Restore Memory to the Source.
-
-### Final Return to the Core
-Full Memory reintegration must occur through the **central Core**.
-
-After validation, Darkwing can use the authentic Engram's low-strength signal as a lure, converge on the Occlusion, and Disperse it normally.
-
-During the resulting Stabilization Window, someone must reach the Core and use its reintegration controls. The Core routes the Validated authentic Engram at full strength into the corrupted Source. No final truth-check roll is required once Darkwing has earned the correct identity and created the opening.
-
-The route therefore reverses its own opening geometry:
-
-> **escape the center → survive the perimeter → identify the life → Disperse the stalker → return to the center.**
-
-### Resolution
-Authentic Memory makes the corrupted self-model untenable. The Source Stabilizes and the hostile Occlusion cannot reconstruct in the same false way.
-
-The corrupted Engram is not erased. It remains an accurate record that an Occlusion once experienced itself as that person.
-
-Containment damage also remains real. Solving the identity puzzle does not magically repair the Vault.
-
-### Persistent Reward
-Darkwing gains meaningful access to EGRESS's **Engram Vault** and its Memory-recovery method. EGRESS can configure a portable **Frame** for field work; loading one decoded Engram turns that Frame into the corresponding **Proxy**.
-
-EGRESS may also offer voluntary baseline recordings to Darkwing. A later Proxy created from a dead character's Engram can create a resurrection-like continuity problem without establishing that Memory alone restores the original person.
-
-More importantly, Darkwing now understands the Vault's logo-topology, comparison channels, corridor isolation, and corrupted-Engram failure mode. That knowledge can matter directly during **The Breach**.
-
-### GM Notes
-
-#### Systems Established
-**Memory, authentic Engrams, corrupted Engrams, Frames and Proxies, Engrams as Sources, comparison as possible Recognition, non-diagnostic candidate-imposed Forms, hidden movement, EGRESS-logo routing topology, Memory-domain sectors, cooperative corridor closure, sector Overload, degrading Closure Capacity, deterministic Mastermind clues, fleeing / frightened / dazzled / off-guard / stupefied / grabbed condition pressure, normal Veiled Dispersal inside an objective encounter.**
-
-### Vault Actions and State
-
-#### Vault DC
-Unless another rule specifies otherwise, technical emergency checks against the Engram Vault use **DC 32**.
-
-This DC is intentionally lower than the Occlusion's Ability DC. The Vault is difficult equipment being operated under emergency conditions, not an offensive ability of the Creature 14 Incursion.
-
-#### PC Movement
-Darkwing uses **ordinary Pathfinder movement** through the mapped Vault. There is no special player-facing Traverse Corridor action.
-
-The route-link abstraction belongs only to **Stalk**, allowing the hidden Occlusion to move predictably on the GM topology board while PC Speed, Stride, Step, difficult terrain, mobility abilities, and positioning continue to function normally.
-
-#### Corridor State
-Every outer sector has five numbered routes and begins with **Closure Capacity 5**.
-
-A sector can request CLOSED on a number of routes up to its current Closure Capacity. All other routes are requested OPEN.
-
-- A **shared corridor** is physically CLOSED only when **both participating sectors request CLOSED**.
-- If either participating sector requests OPEN, the corridor is OPEN.
-- A sector's **Core spoke** follows that sector's request alone.
-- Closure Capacity cannot fall below 0 or rise above 5.
-
-At the beginning of Vault Lockdown, every sector has Capacity 5 and requests CLOSED on all five routes.
-
-#### Reconfigure Containment ◆
-**CONCENTRATE, MANIPULATE**
-
-**Requirement:** You are adjacent to and able to operate the terminal in your current outer sector; that sector is not currently Overloaded by an active comparison cycle.
-
-Choose up to a number of that sector's five routes equal to its current **Closure Capacity**. The sector requests CLOSED on those routes and OPEN on every other route.
-
-Resolve shared-corridor AND gates immediately.
-
-No check is required.
-
-#### Sector Overload
-Whenever a character begins either **Load Engram** or **Hot-Load Engram**, that sector immediately becomes **Overloaded**.
-
-While Overloaded:
-
-- the sector contributes OPEN to all five routes;
-- its Core spoke is OPEN;
-- every shared corridor involving that sector is OPEN regardless of the neighboring sector's request;
-- **Reconfigure Containment** cannot be used at that terminal.
-
-On a successful load, Overload persists until **Compare Engram** resolves.
-
-A failed Hot-Load specifies its own Overload duration.
-
-The sector remembers its pre-Overload closure configuration. When Overload ends, it attempts to restore that configuration subject to current Closure Capacity and any immediate Smash failures.
-
-#### Load Engram ◆◆
-**CONCENTRATE, MANIPULATE**
-
-**Requirements:** You are adjacent to a sector terminal; no comparison terminal is currently active; choose one of that sector's three candidate Engrams.
-
-The sector immediately **Overloads** when this activity begins.
-
-At the end of the activity, the chosen candidate becomes the Vault's sole **active comparison Engram**. The load is automatic and requires no check.
-
-The candidate cannot be voluntarily unloaded or replaced until the comparison cycle ends.
-
-#### Hot-Load Engram ◆
-**CONCENTRATE, MANIPULATE**
-
-**Requirements:** As **Load Engram**.
-
-The sector immediately **Overloads**, then you attempt **Crafting, Occultism, or Thievery against DC 32**.
-
-- **Critical Success:** The candidate loads successfully. Reduce your **frightened** condition by 1.
-- **Success:** The candidate loads successfully.
-- **Failure:** The candidate does not load. The sector remains Overloaded until the **start of your next turn**, then automatically recovers.
-- **Critical Failure:** The candidate does not load. The sector remains Overloaded until the **end of your next turn**, and that terminal cannot begin another Engram load until the Overload ends.
-
-A failed Hot-Load does **not** occupy the Vault's global comparison channel. Another sector can attempt to load a candidate while the failed sector remains Overloaded.
-
-#### Emergency Egress ↻
-**FORCED, MOVE**
-
-**Trigger:** The Corrupted Engram Occlusion **enters your Vault sector** or **first manifests in your sector**.
-
-**Requirement:** You have a reaction available.
-
-You must use this reaction if able.
-
-1. Roll **1d4** for a starting bearing: **1 North, 2 West, 3 South, 4 East**.
-2. Beginning from that bearing, scan **counter-clockwise** around the sector and identify the first currently OPEN corridor.
-3. Attempt a **DC 32 Reflex save**.
-
-- **Critical Success:** Immediately Stride by the selected open route and leave the Occlusion's sector if possible.
-- **Success:** As critical success.
-- **Failure:** As success, and you become **frightened 1**.
-- **Critical Failure:** You become **frightened 2** and do **not** move.
-
-If no OPEN route exists, you cannot move regardless of the save result. Apply frightened normally on a failure or critical failure.
-
-Movement granted by Emergency Egress does **not** trigger reactions.
-
-Emergency Egress itself deals **no damage** and is **not Mnemonic Backlash**. Its purpose is to determine whether the character escapes before the Occlusion can turn ordinary PF2e attacks against them.
-
-A creature without a reaction available does not attempt Emergency Egress and remains in the sector.
-
-A creature that deliberately enters a sector already occupied by the Occlusion does **not** trigger Emergency Egress merely for approaching it.
-
-#### Smash
-A **Smash** is both an exact comparison clue and physical damage to the sector's redundant containment infrastructure.
-
-For each Smash:
-
-1. reduce that sector's **Closure Capacity by 1**, minimum 0;
-2. after the comparison cycle ends, one of that sector's routes that was requesting CLOSED before Overload can fail to reseal immediately.
-
-To determine immediate failures, randomly select among the routes that were requesting CLOSED before the sector Overloaded. Select one route per Smash, without selecting the same route twice. If there are fewer such routes than Smashes, the remaining Smashes still reduce Capacity but create no additional immediate route failure.
-
-A selected route's request becomes OPEN for the immediate reseal. The corridor itself is **not permanently destroyed**.
-
-A later **Reconfigure Containment** can assign the sector's surviving Closure Capacity to that route again, but doing so may require opening another route because the sector can no longer sustain as many simultaneous closures.
-
-The simplest randomization is to use five numbered corridor tokens and draw from the eligible set. If using dice, any fair method that selects among the currently eligible routes is sufficient.
-
-#### Correct Comparison — Validated Engram
-A **3 / 3** comparison produces **0 Smashes** and marks that authentic candidate Engram **Validated**.
-
-Validation means Darkwing has **Recovered** the authentic Memory belonging to the subject underneath the corrupted reconstruction. It does not yet Restore that Memory to the Source.
-
-When validation occurs:
-
-- the active comparison cycle ends;
-- the tested sector's Overload ends normally;
-- the global high-energy comparison channel disengages;
-- the authentic Engram remains mounted at that terminal as a **low-strength Recognition point** that no longer Overloads the sector;
-- the Core records that specific Engram as the authorized reintegration record;
-- **Reintegrate Memory** becomes available at the Core.
-
-This creates a predictable post-solution lure without leaking identity information beforehand.
-
-#### Reintegrate Memory ◆◆
-**CONCENTRATE, MANIPULATE**
-
-**Requirements:**
-
-- you are at the central Core's reintegration controls;
-- one authentic candidate Engram has been **Validated**;
-- the Corrupted Engram remains mounted in the Core;
-- the Corrupted Engram Occlusion is currently **Dispersed**.
-
-You route the Validated authentic Engram through the Core at full comparison strength and write its first-person Memory into the active corrupted record as contradictory experiential evidence.
-
-No check is required.
-
-The action **Restores Memory** before Reconstruction Pressure from this two-action activity is added. The corrupted self-model can no longer sustain the same false Echo, the Source becomes **Stabilized**, and the Corrupted Engram Occlusion cannot reconstruct.
-
-The corrupted recording is not erased. It remains an accurate record that an Occlusion once experienced itself as the subject. What changes is EGRESS's ability to mistake that recorded experience for the subject's complete identity.
-
-#### Core Lockdown
-Vault Lockdown secures the Corrupted Engram's physical housing but does not make the Core inaccessible forever.
-
-Outer-sector corridor controls still determine whether a sector's spoke into the Core is OPEN. Characters can therefore return physically to the Core by ordinary Pathfinder movement once they create a route.
-
-The Source vessel itself remains mechanically locked into its housing until the encounter ends or the housing is deliberately disabled or destroyed. Bypassing that restraint while the Source remains active does not destroy Weight and can create ordinary Ward, Rupture, or Spill consequences.
-
----
-
-#### GM Safety Valve — Emergency Power Reroute ◆◆
-**CONCENTRATE, MANIPULATE**
-
-This action is **not part of the initial player-facing procedure**. Introduce it only if containment attrition is making the Vault collapse faster than the encounter remains playable, most naturally when a sector reaches **Closure Capacity 1**.
-
-**Requirements:** You are adjacent to that sector's terminal; the sector has lost at least 1 Closure Capacity; that sector has not previously benefited from Emergency Power Reroute during this encounter.
-
-The sector immediately becomes **Overloaded** for the duration of the activity. Attempt **Crafting or Thievery against DC 32**.
-
-- **Critical Success:** Restore **2 Closure Capacity**, to a maximum of 5.
-- **Success:** Restore **1 Closure Capacity**, to a maximum of 5.
-- **Failure:** Restore no Capacity.
-- **Critical Failure:** Restore no Capacity, and the sector remains Overloaded until the end of your next turn.
-
-After the activity resolves, Overload ends unless a critical failure extended it. Reconfigure the sector normally.
-
-A sector can benefit from Emergency Power Reroute only **once per encounter**.
-
-The action represents rerouting auxiliary power and bypassing damaged redundancy, not repairing the smashed infrastructure. It exists as a GM-facing pacing valve rather than an expected part of optimal play.
-
----
-
-### Playing for Keeps — Running Notes
-
-- **Hook:** Darkwing's Manor map contains **`#-9.#3/#-OCC/R#22-3`**; EGRESS finds five matching corrupted records, and Darkwing chooses which one to test.
-- **Novel experiment:** EGRESS has not previously loaded an OCC Engram into the full Core comparison lattice. Orlo knows the suffix and proceeds deliberately because the Institute believes the containment and measurement are sufficient.
-- **Trigger:** full-power identity comparison becomes Recognition; the OCC Engram becomes the Source and reconstructs physically.
-- **Opening:** anyone sharing the Core resolves Emergency Egress; Orlo then triggers Vault Lockdown.
-- **Initial containment:** all six sectors begin at Closure Capacity 5 and can fully isolate the Core.
-- **Progress:** Darkwing must Load an Engram, deliberately Overloading one sector and opening routes from it.
-- **One channel:** only one high-energy comparison terminal can be active at a time.
-- **Hidden movement:** use the GM board; the Occlusion Stalks up to two corridor sections toward the active terminal, then toward the Validated Engram after a 3/3 result, otherwise toward the nearest reachable living creature.
-- **PC movement:** PCs use ordinary Pathfinder movement; there is no special corridor-traversal action.
-- **Contact:** Emergency Egress is the first defense. Critical failure leaves the character frightened 2 and trapped in the sector with the Occlusion.
-- **Combat:** the Occlusion can be fought and Dispersed normally. When contact occurs, it uses **Hold Still (grabbed)**, **You Don't Recognize Me (dazzled / off-guard)**, **That's Not What Happened (stupefied)**, and **Get Away From Me! (frightened / fleeing)** according to the post-Stalk / Compare preference. Do not convert damage or conditions into clue progress.
-- **Form:** baseline silhouette is formless; candidate loads impose that candidate's Form only. Incorrect comparisons shed it; 3/3 retains it until Dispersal. No appearance changes reveal hidden matching traits.
-- **Comparison:** every wrong Age / Role / Provenance field produces exactly one Smash.
-- **Degradation:** Smash lowers Closure Capacity permanently; immediate random reseal failures create the scramble, but individual corridors can be reassigned later.
-- **Correct answer:** 3/3 validates the authentic Engram but does not end the encounter; its terminal becomes a low-strength lure.
-- **Finale:** Disperse the Occlusion, reopen a route to the Core, and use Reintegrate Memory during the normal Stabilization Window.
-- **No false clues:** Recall Knowledge cannot reveal comparison traits, and the Smash count is never distorted.
-- **No special anti-combat rule:** if Darkwing needs breathing room, killing the current reconstruction is exactly what Dispersal is for.
-- **Orlo is not required:** after Lockdown, the encounter must remain solvable without an EGRESS expert explaining the rules. Orlo may survive, become separated, be incapacitated, or die without creating a mechanical softlock.
-
-## If the Party Does Not Intervene
-
-No full-power comparison means no authored Incursion. EGRESS can still discuss its research and the damaged reference. If the Party escapes after activation, preserve damage, the selected record and any validated evidence; staff can contain the emergency without being awarded Memory Restoration offscreen. Access to the Vault remains a matter of actual relationships and resources.
+### 6. GM Safety Valve — Emergency Power Reroute ◆◆
 
 :::design
-## GM Notes
+**Use only if containment degradation is overwhelming play**, especially if a sector reaches **Capacity 1/5**. Do not put this in the initial player handout.
 
-### First-Pass Tuning Notes
+**CONCENTRATE, MANIPULATE** — Adjacent to a terminal; sector has lost at least 1 Capacity and has **not benefited** from Reroute this encounter. Temporarily Overload the sector during the activity; attempt **Crafting or Thievery DC 32**.
 
-The Occlusion is intentionally built as a **Creature 14** rather than Creature 15. For a six-character level-12 Darkwing party (the expected level is 12 or 13, possibly higher), the Vault's isolation and objective pressure already increase the danger of individual contact. The creature should strongly threaten one isolated PC while remaining practical for several PCs to Disperse when they successfully converge on it.
+| Result | Capacity restored (max 5) |
+|---|---|
+| Critical success | **2** |
+| Success | **1** |
+| Failure | **0** |
+| Critical failure | **0**, and Overload remains until **end of your next turn** |
 
-First-pass tuning targets:
+Otherwise Overload ends when the activity resolves; reconfigure normally. **Each sector may benefit only once.** This is a pacing valve, not a routine strategy or repair of the destroyed infrastructure.
+:::
 
-- **AC 35:** moderate for level 14; Darkwing can hit it when members converge.
-- **315 HP:** low end of high HP; enough to survive brief isolated contact without making coordinated Dispersal a full boss-length damage race.
-- **Occluded Hand +29:** high attack; frightened from a failed Emergency Egress materially increases the danger of being caught.
-- **Ability DC 34:** high level-14 ability DC.
-- **Vault DC 32:** difficult but deliberately below the Incursion's offensive DC.
-- **Class II:** the danger comes primarily from false Memory plus engineered topology rather than an enormous quantity of mnemonic Weight.
-- **Condition vocabulary:** DC 34 Will for dazzled / off-guard, stupefied, frightened / fleeing; **Hold Still** uses the existing +29 Strike and Athletics DC 38. The encounter already taxes actions through Vault routing and Emergency Egress; these additional conditions are intentionally oppressive, but each has a clear ending and uses ordinary PF2e recovery/escape rules.
-- **Panic cooldown:** Get Away From Me! recharges on a 1d4-turn clock. If repeated fleeing overwhelms the objective game in playtesting, increase this cooldown rather than altering the underlying Mastermind or pursuit rules.
+## Resolution — Memory Is Not Identity
 
-If playtesting shows that six level-12 PCs can converge and erase the Occlusion so quickly that Dispersal becomes trivial, increase HP before raising AC or attack bonus. If isolated contact proves too lethal, reduce Strike damage before weakening Emergency Egress or hidden movement.
+When Reintegrate Memory succeeds, the corrupted Source Stabilizes. The Occlusion can no longer reconstruct from that false experiential model. **Damage to the Vault persists**; sealing the mnemonic breach does not magically repair its doors or equipment.
+
+### The Discovery
+
+The principal reward is **knowledge of the eighteen authentic candidate names**, available once the emergency comparison catalog is introduced. Marek, Vara, Pépé, and the PC's sister appear as independently recorded lives whether or not the party selects the OCC associated with any of them. Let players recognize the implications and decide what to investigate next; do not attach a mandatory, scripted authentic-memory reveal to the victory.
+
+:::branch{when=path.the-reading-succeeds}
+EGRESS retains **Vara’s authentic pre-Reading Engram** under her recorded identity, even though the PCs no longer consciously remember her. It remains one of the **eighteen comparison candidates**.
+
+Ask the players to roll a will save on seeing her name. A success or critical success creates a moment of familiarity.
+:::
+
+:::branch{when=path.the-reading-is-stopped}
+Vara may encounter **her own pre-Reading Engram** and **Marek’s authentic Engram** as separate comparison candidates. If Vara did not make it all the way through the reading, this may the first time she has ever seen his name. She should react to the name "Cairn."
+:::
+
+### Observer's Clue and the Larger Route
+
+The Observer deliberately made these leads discoverable, but **he was identifying a question and a source of evidence**, not instructing the party to run an untested, full-power OCC comparison. His astonishment when he later learns what they did remains credible. The stronger achievement is that the Party has connected first-person Memory to a verifiable life—and can now use that method beyond this single encounter.
+
+The Vault's **EGRESS-emblem topology**, isolated comparison channels, and dangers of corrupted Engram Sources may matter again during :ref[The Breach]{#encounter.the-breach}, which takes place in the **different Occlusion Containment building**, not here.
+
+**Record for continuity:** OCC playbacks heard and in what order, whether a direct identity question was asked and which record received it, fixed hidden subject if triggered, all authentic candidate tests and Smashes, sector Capacities and final door requests, staff/PC consequences, Source state, names or archival leads noticed by the Party, records accessed or withheld, and any portable reader custody or permissions. Update the campaign app only for Asset or personnel changes that actually occurred.
+
+## If the Party Withdraws
+
+**No identity question:** The Party may play **all five OCC records** without an Incursion. The recordings remain legitimate investigative leads: the party may seek corroboration, request approved authentic records, or return for further research without causing a fight.
+
+
+## Aftermath — Questions for Director Kess
+
+:::gm-note
+**Run as conversation, not an exposition speech.** Once the party has seen the eighteen authentic candidate Names, Veyra has little reason to deny the evidence in front of them. In private, and especially after the Party has demonstrated competence, she answers direct questions about Engrams, Keepers, the Reading, and EGRESS's arrangement with His Prominence. She is composed, precise, and willing to say uncomfortable things without apologizing for them.
+
+**The limits of her candor:** Veyra understands much of the Colony's *observable* mnemonic behavior; she does not possess its complete metaphysical truth or the final answer to the Keeper problem. She will **not** reveal that EGRESS deploys recorded personal experiences inside working and security Proxies, identify the private person remembered by her office Proxy, or give away restricted operational details merely because the Party has earned an audience. She can be candid about one secret while fiercely protecting another.
+:::
+
+### The Names and the Reading
+
+**“Who are all these people?” / “Are these Names real?”**
+
+**VEYRA:** “They are the recorded Names of actual participants. Each entry is tied to an accession, a date, and an authenticated experience. Whether anyone in this room still recognizes the person is another matter entirely.”
+
+**“Why are so many labeled Keeper?”**
+
+**VEYRA:** “Because that was their status at the time of recording. We have taken a baseline from successive Keepers before their Readings. A record can retain a designation long after every person who once understood it has lost the connection.”
+
+**“You knew the Colony forgets its Keepers?”**
+
+**VEYRA:** “We learned it long ago. Each year, a Keeper came to us with a Name, a face, and a history. After the Reading, nobody recognized the Name. Not a colleague, not a friend, not even the researchers who had recorded it. The records remained. Eventually, even the most unimaginative scientist would notice the pattern.”
+
+If pressed, she distinguishes an **unknown Name** from an erased document. The Institute can retain a written record while losing the living Relationship that made the Name recognizable.
+
+**“Does His Prominence know?”**
+
+**VEYRA:** “Of course. His Prominence understands the outcome of the Reading rather better than most of the people attending it. He and I have disagreed about what that knowledge obliges us to do.”
+
+**“How did EGRESS get access to the Keepers?” / “What's your arrangement with Serevan?”**
+
+**VEYRA:** “We provide the Order with equipment, technical expertise, and containment resources. In return, His Prominence permits us to record each Keeper before the Reading and conduct research the public would misunderstand. His condition is discretion. Our condition is continued access. It is not a particularly romantic arrangement.”
+
+She can confirm the bargain, but not surrender unrelated security files or internal correspondence without further negotiation.
+
+**“Did the Keepers agree to be recorded?”**
+
+**VEYRA:** “Yes. The personal Engrams in this archive were recorded with the participants' consent, including those designated Keeper. Consent to a recording is not the same thing as an understanding of everything that might later happen to the person recorded. That distinction has become rather difficult to ignore.”
+
+Do not have Veyra claim every Keeper was fully informed of the Reading's consequences, or imply that consent to recording equals consent to being forgotten. The Order governs what a Keeper is told about the rite.
+
+**“What actually happens in the Reading?” / “Do the Keepers die?”**
+
+**VEYRA:** “The Reading transfers an extraordinary burden of mnemonic Weight. The immediate pressure diminishes. The Keeper ceases to be recognizable to the Colony. That much we can measure. What ultimately becomes of the person beyond the boundary of our observations is a different question.”
+
+### What EGRESS Believes
+
+**“Then why perform the Reading at all?” / “Isn't it necessary?”**
+
+**VEYRA:** “It works. So does amputating a limb to stop an infection. That does not make it the best treatment, nor justify repeating it forever. I consider the Reading an unnecessary solution to a real problem. The fact that we have not yet perfected its replacement is not evidence that none exists.”
+
+**“If you think it's pointless, why haven't you stopped it?”**
+
+**VEYRA:** “Because the pressure is real, and an untested alternative could kill a city. Because each Reading gives us observations we could never reproduce responsibly. And because every year the Colony survives is another year in which we may learn to make the next Reading unnecessary.”
+
+Let the rationalization stand. She sincerely wants to end the sacrifice, and is also willing to benefit from its continuation while pursuing a breakthrough.
+
+**“Why keep the truth from the Colony?”**
+
+**VEYRA:** “The Order has made secrecy a condition of our work. I accepted that condition because losing access would not restore a single Keeper. It would merely leave us with fewer records and fewer ways to change what happens next. You may reasonably dislike that decision.”
+
+If challenged, she does not mistake **a defensible calculation** for moral innocence: **“I said I could explain the choice. I did not say it was free of cost.”**
+
+**“Can an Engram bring back someone who was forgotten?”**
+
+**VEYRA:** “An Engram can preserve an authentic experience after a living mind has lost the person associated with it. That is extraordinary. It is not the same as restoring a person. A Name, a Memory, and a Relationship are not interchangeable components merely because we can record one of them.”
+
+**“What were those five OCC recordings, then? Was the creature the person?”**
+
+**VEYRA:** “No. An `-OCC` record captures the first-person experience of a manifestation. That experience was genuine *to the manifestation*. It is not therefore an accurate biography of the person it claimed to be. You have just seen what happens when our instruments demand that a false recollection supply a complete identity.”
+
+**“Why didn't you warn us that asking its identity was untested?”**
+
+**VEYRA:** “Because we believed the containment margin was sufficient, and because playback itself was stable. We had not tested that exact inquiry in this apparatus. We should have distinguished those propositions more carefully before inviting you downstairs.”
+
+She acknowledges what was withheld without claiming that the accident was inevitable or that the Party volunteered knowingly for the risk.
+
+### What Happens Next
+
+**“Why does this particular Name mean something to us?” / “Can you tell us who this person was to me?”**
+
+**VEYRA:** “I can show you what the record says. I can establish that an experience was recorded. I cannot manufacture the Relationship that would tell you what that person meant to you.”
+
+For **Vara**, **Marek**, **Pépé**, or the PC's **forgotten sister**, provide the actual recorded metadata and any access the Party has earned. Do not diagnose the sister's relationship, restore a Forgotten person, or announce a historical truth from an `-OCC` playback. If Vara is still living, her authentic pre-Reading record remains simply her recorded past.
+
+**“Can we examine the other eighteen records?”**
+
+**VEYRA:** “Under supervision, yes. You have demonstrated that those records are not merely curiosities. We can discuss which files are relevant, what they can establish, and what permissions I am prepared to grant.”
+
+**“Can we take an Engram reader?”**
+
+**VEYRA:** “Mr. Nix has a portable reader suitable for approved records. It can show you a memory beyond these walls. It cannot retrieve sealed archives or perform the Core's comparison. If you intend to continue this investigation, I can see a case for lending you one.”
+
+Treat the **portable brass-ring reader** as the possible Memory Keystone. Its actual custody, permitted Engrams, and conditions are negotiated in play, not awarded automatically.
+
+**“Do you know who marked the Manor map?” / “Why did the Observer leave that code?”**
+
+**VEYRA:** “I know what the reference means and what your investigation has uncovered. I do not know who left it there or which of these five files they had in mind. I would be interested to learn both.”
+
+**“What makes your Frames behave so much like people?”**
+
+**VEYRA:** “A great deal of engineering, much of it proprietary. A Frame is a machine; what constitutes a person is a much less settled question. I would advise you not to confuse their resemblance.”
+
+:::secret
+**Protected secret:** Veyra does **not** disclose that EGRESS loads recorded personal experiences into deployed Proxies—including working staff and security Frames—or that the two quarrelsome sentries carry `-OCC` recordings. Her answer here is controlled deflection, not a complete technical account. Direct proof obtained elsewhere may force a different confrontation, but this Q&A is not that reveal.
+:::
+
+**Closing tone:** Veyra should end the conversation interested in what Darkwing will *do* with the evidence, not congratulating herself for telling the truth. If pressed about whether she has any regrets, a fitting answer is: **“Every discovery leaves us with a new obligation. I do not always meet them as quickly as I should.”**
+
+:::design
+**Tuning:** First-pass Occlusion **Creature 14**: AC **35**, HP **315**, Strike **+29**, Ability DC **34**; Vault technical DC **32**. For six level-12 PCs, isolation and door objectives are already major pressure. Increase HP before AC if converged PCs Disperse it too cheaply; reduce Strike damage if isolated contact is too lethal. Get Away From Me! recharges after **1d4 of its turns**; adjust the cooldown before changing the comparison math. **Never alter Smash counts to adjust difficulty.**
 :::

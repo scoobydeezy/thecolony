@@ -31,14 +31,20 @@ provenance:
     heading: 15. Milltown — The Flood Without Water
 ---
 
-## At the Table
+:::gm-note
+**At the table:** *Milltown* is the Dawn front: a cooperative rescue board game played with ordinary Pathfinder turns, where the battlefield is the opponent. It introduces the Veiled Floodwarden and puts six ordinary residents in the Party's hands. Give the first civilian's movement and the first rescue time to be understood before the full card vocabulary arrives.
 
-**Objective:** rescue six civilians from remembered floods and changing streets. **Board:** sixteen tiles, four fixed shelters, eighteen-card deck, three debris pieces and three autonomous barriers. **Turn order:** PCs, Floodwarden, Flood. **Score:** 5–6 rescued Stable; 3–4 Damaged; 0–2 Lost. **Escalation:** each rescued or lost civilian increases cards and triggers erosion.
+**Faction spotlight:** Dawn Assembly. The rescue score is Dawn's organized evacuation capacity, not the state of the Assembly Hall building. Let its people's work be visible in the shelters without letting it stand in for a rescue.
 
+**Encounter objective:** rescue six civilians from remembered floods and changing streets. **Board:** sixteen tiles, four fixed shelters, eighteen-card deck, three debris pieces and three autonomous barriers. **Turn order:** PCs, Floodwarden, Flood. **Score:** 5–6 rescued Stable; 3–4 Damaged; 0–2 Lost. **Escalation:** each rescued or lost civilian increases cards and triggers erosion.
+
+:::
 
 ## Before Play
 
-Assemble the exact sixteen-tile board, eighteen-card Flood Deck, nine-step Warden strip, three barriers and three debris pieces below. Test front/back orientation and the physical doorway/interior distinction on each shelter. Use the current hazard owners for PF2e values; older simulation assumptions are not a substitute.
+- **Board:** Assemble the exact sixteen-tile board, eighteen-card Flood Deck, nine-step Warden strip, three barriers and three debris pieces below.
+- **Shelters:** Test front/back orientation and the physical doorway/interior distinction on each shelter.
+- **PF2e values:** Use the current hazard owners for PF2e values; older simulation assumptions are not a substitute.
 
 ### Table Components
 
@@ -55,63 +61,45 @@ Give civilian tokens A–F one ordinary identifying detail each: an apron, a bun
 
 ## The Flood Arrives
 
+**Opening beat:** the living Floodwarden reaches Darkwing, urgently asks for help, and is swept away mid-sentence by a current nobody can see. His fate is not immediately confirmed. His dropped focus/staff and the history of the office provide recognizable Pattern and Context. A pure-black **Veiled Floodwarden** appears and resumes the historical duty. It is not necessarily the living warden's ghost or any one predecessor. It is a reconstruction of the obligation to protect Milltown. It follows **its own deterministic instructions**; sometimes its barriers protect civilians, sometimes they route flood toward them. It is **not a required fight, persuasion puzzle, or controllable helper**.
+
 :::read-aloud
 “The river ward is holding,” the Floodwarden says. He has time to point before his feet leave the ground. He falls sideways across the street as if the air has become a current. A basket turns slowly beside him. There is no water.
 :::
 
 Resolve the authored opening without confirming his death. Let the Party identify secure interiors and see an endangered civilian move before presenting the full card vocabulary. State the first rescue interaction plainly: getting someone onto the shelter tile is not yet getting them inside. The reflected Warden follows the printed routine; it does not understand a shouted request as a new command.
 
-Use short human responses between mechanical instructions: a rescued person points toward another stranded neighbor; someone holds the door clear while a PC returns outside. These are atmosphere, not free additional rescues or hidden ally actions. If Miriel is present, she organizes admissions and records who remains missing; if Julian is present, he may try to make visible leadership out of the same work. Availability and actual aid follow play.
+### Narrative Container
 
-**Record:** each civilian's current tile, carried state and face; shelter admission; debris re-entry; tile side and rotation; barriers and next instruction; deck/discard; immediate erosion; and next-turn card count. At closure, record people and the actual rescue score, then apply prior Asset damage to the Dawn front. The Assembly Hall need not be physically flooded to lose organized evacuation capacity.
+:::secret
+
+Milltown lies along the **northern shore of the River Foam**, in a floodplain. Generations of floods have washed away and replaced most of its houses and streets. Only a few substantial buildings remain from one flood to the next. Historically, a designated **Floodwarden** maintains the Colony's magical protection against real river flooding. The **present-day ward is still working**. Under Totality, the district's environmental Wound recalls **multiple historical floods and obsolete street plans at once**, producing violent flooding **without visible water**. The remembered currents harm and carry Milltown residents; Darkwing, having no historical connection to those floods, is not itself carried or drowned by that remembered water. Real debris and physical structures can still hit PCs.
+
+:::
 
 # Encounter
 
 ## Running the Flood
 
+| Keep in view | What matters |
+|---|---|
+| **Outsiders and remembered water** | The remembered current cannot carry or drown the PCs. Real debris and real structures can still hit them. |
+| **Rescue takes an Interact** | A civilian must reach a shelter doorway on tile 2, 8, 9 or 15, and a PC must Interact there. Washing onto a shelter tile is not rescue. |
+| **Floating, then Submerged, then Lost** | A Floating civilian that would leave the south edge stops and flips; a Submerged one that would leave is Lost. Cascades within one Flood turn are deliberate. |
+| **Escalation** | The Flood draws 1 + Rescued + Lost cards. Every removal, rescued or lost, triggers one 2d4 paired erosion roll at once. |
+| **Turn order** | PCs, then the Veiled Floodwarden, then the Flood, as one complex hazard acting late. |
+| **The Warden is not a tool** | One printed instruction per turn moves one barrier. Never reinterpret it to help or punish a plan. |
+| **Debris** | One Reflex save per debris piece per card when it enters a PC's tile. Failure drops a carried civilian. |
+| **Ordinary actions only** | PCs move, carry and rescue with normal PF2e actions. No free tile movement, no tile rotation, no commands to the Warden. |
+| **The score** | 5–6 rescued Stable, 3–4 Damaged, 0–2 Lost: one Dawn-front result. |
+
 Use :ref[Flood Without Water]{#hazard.milltown-flood} for checks and physical damage, and :ref[Floodwarden Barrier Routine]{#hazard.milltown-floodwarden} for the autonomous actor. The exact map, cards, token procedures and rescue score below remain authoritative for the board.
-
-### Narrative Container and Design Intent
-Milltown lies along the **northern shore of the River Foam**, in a floodplain. Generations of floods have washed away and replaced most of its houses and streets. Only a few substantial buildings remain from one flood to the next. Historically, a designated **Floodwarden** maintains the Colony's magical protection against real river flooding. The **present-day ward is still working**. Under Totality, the district's environmental Wound recalls **multiple historical floods and obsolete street plans at once**, producing violent flooding **without visible water**. The remembered currents harm and carry Milltown residents; Darkwing, having no historical connection to those floods, is not itself carried or drowned by that remembered water. Real debris and physical structures can still hit PCs.
-
-**Opening beat:** the living Floodwarden reaches Darkwing, urgently asks for help, and is swept away mid-sentence by a current nobody can see. His fate is not immediately confirmed. His dropped focus/staff and the history of the office provide recognizable Pattern and Context. A pure-black **Veiled Floodwarden** appears and resumes the historical duty. It is not necessarily the living warden's ghost or any one predecessor. It is a reconstruction of the obligation to protect Milltown. It follows **its own deterministic instructions**; sometimes its barriers protect civilians, sometimes they route flood toward them. It is **not a required fight, persuasion puzzle, or controllable helper**.
 
 **Play identity:** a cooperative rescue board game using Pathfinder's normal three-action turns on a dynamically changing battlefield. Darkwing cannot rotate street tiles or command the Floodwarden as a special minigame action. The party's agency comes from **placement, movement, coordination, transport, timing, preparation, and ordinary PF2e abilities**. The battlefield is the opponent. This section is the **tabletop encounter procedure**, included here in detail so the physical version can be recreated; creature stat blocks and level-dependent PF2e numerical tuning remain in the mechanical reference entries linked on this page.
 
-### At-a-Glance Materials and Rules
+### Encounter Setup
 
-| Component | Working authored configuration |
-|---|---|
-| Board | **4 × 4** numbered tiles; **25 ft × 25 ft** each (5 × 5 standard 5-foot squares); north is top, River Foam / loss boundary is south |
-| Fixed terrain | **Four permanent shelter tiles: 2, 8, 9, 15**; no rotation or flip |
-| Mutable terrain | **Twelve** double-sided tiles, each rotatable; once turned to its washed-away face, stays washed away |
-| Civilians | **Six** two-sided tokens **A–F**, Floating / Submerged; all begin Floating |
-| Debris | **Three** pieces: Wagon, Timber Wall, Mill Wheel; reappear in their fixed northern lanes |
-| Floodwarden | Three distinct movable magical barriers: **Straight**, **L / Corner**, **U / Horseshoe**; autonomous placement instruction, not PC-controlled |
-| Flood Deck | **18 cards**, one shuffled deck: 8 Historical Memories, 6 Surges, 4 Crises; resolve cards **sequentially** |
-| Flood escalation | **1 + Rescued + Lost** cards on the Flood's next turn, up to six while one civilian remains |
-| Erosion | **One 2d4 paired-coordinate roll** each time a civilian is Rescued or Lost; flip both eligible coordinates immediately |
-| Initiative | PCs act normally; Floodwarden then Flood hazard act late in round as separate initiative participants |
-| Win condition | All six civilian tokens leave the board as **Rescued** or **Lost**; 5–6 saved = Stable, 3–4 = Damaged, 0–2 = Lost **Dawn front / evacuation operation** |
-
-**Vocabulary:** A **card** is one fully resolved historical instruction; a **Flood turn** is the environmental hazard's one initiative turn containing all its cards; a **Push** is one card instruction moving eligible tokens up to its printed number of **tile transitions**. There is **no consolidation of pushes** across cards. A **shelter** comprises the fixed building's secure interior and an adjacent, exposed street/entrance; merely passing through a shelter tile is **not** rescue. A **route** is a sequence of legal open street exits for remembered flow; it is not the PC's movement allowance.
-
-### Exact Authored Tile Map — North at Top, South at River
-
-Row-major numbering is fixed. **Front / intact** connections are shown as cardinal directions (`N E S W`). **Back / washed-away** is a more open T (one closed edge) or crossroads (`N E S W`). `T closed E` means open `N, S, W`. A tile's rotation applies to the entire printed street design, including the back face: turning over a previously rotated tile **preserves that rotation**, and subsequent rotations remain legal. At setup all tiles are front-up in the orientations below. Permanent shelter tiles act as permanent crossroads for remembered routes; their **interiors** remain physically sheltered even when their street connection is part of a flow.
-
-| Row | Col 1 (west) | Col 2 | Col 3 | Col 4 (east) |
-|---|---|---|---|---|
-| **1 — North** | **1 Weaver's Row** — E,S; back T closed E | **2 Old Mill** — permanent shelter / crossroads | **3 Millrace North** — N,S; back crossroads | **4 Granary Lane** — S,W; back T closed S |
-| **2** | **5 Chandler's Cut** — N,S; back crossroads | **6 High Street** — E,W; back T closed E | **7 Millrace Middle** — N,S; back T closed N | **8 Floodwarden's Tower** — permanent shelter / crossroads |
-| **3** | **9 Guildhall** — permanent shelter / crossroads | **10 Market Square** — N,W; back crossroads | **11 Millrace South** — N,S; back crossroads | **12 Lock Yard** — N,W; back T closed W |
-| **4 — River** | **13 Tannery Walk** — N,E; back T closed N | **14 Ferry Steps** — S,W; back crossroads | **15 Boathouse** — permanent shelter / crossroads | **16 Boatwright's Slip** — N,S; back T closed N |
-
-**Physical tile contract:** print the tile number and name in a fixed-reference corner; mark **north** on both faces; show actual road openings and blocked edges at the tile perimeter; identify the shelter doorway and secure interior on fixed tiles. Rotating changes open edges and obstacles **but does not rotate miniatures or give anyone free movement**. If the newly presented wall overlaps a miniature, move it to the closest legal space within its current tile (tie-break north, east, south, west) without granting progress toward a destination. This is an encounter-specific physical-mapping convention, not a new PF2e movement action.
-
-**Baseline miniature placement:** for the large-scale flood-routing game, put each uncarried civilian and debris token on its current tile's central street square, shifting within that tile to a legal street square when geometry changes. PCs use ordinary positions on the printed 5-foot grid. Each eligible token's **one tile transition** represents 25 feet of hazard-forced movement to the next tile, not an action or Stride. Secure building interiors are excluded from the remembered route and debris collision zone; shelter door and streets are not.
-
-### Initial Civilians and Debris
+#### Initial Civilians and Debris
 
 | Token | Begins on tile | Initial anticipated route / dramatic function |
 |---|---|---|
@@ -132,7 +120,83 @@ These initial paths describe **intent and starting geography**, not unalterable 
 
 **PC arrival:** narrative default is entry from the Guildhall approach (**tile 9**), but respect actual party location, reconnaissance, and what the party did before initiative. Simulation benchmarks also tested **one PC at each of the four shelters**; do not give that advantageous deployment for free if the fiction doesn't support it. An established pre-positioned party legitimately starts staged. The apparent safety of D and E versus A and B is **intentional**; don't equalize civilian starting danger.
 
-### Current Presence and Routing — Locally Remembered Flow (Model B)
+**The actors want different things:**
+
+- **Civilians A–F** want to get somewhere safe. They cannot rescue themselves; the current carries them until a PC secures them at a shelter.
+- **The Veiled Floodwarden** wants to keep Milltown's historical duty. He follows his own instructions, and the same barrier can protect one street and endanger another.
+- **The living Floodwarden** wanted help. He is swept away mid-sentence, and his fate is not confirmed during the encounter.
+- **Miriel**, if present, wants everyone accounted for: she organizes admissions and records who remains missing.
+- **Julian**, if present, wants to be seen leading, and may try to make visible leadership out of the same work.
+
+#### Exact Authored Tile Map — North at Top, South at River
+
+Row-major numbering is fixed. **Front / intact** connections are shown as cardinal directions (`N E S W`). **Back / washed-away** is a more open T (one closed edge) or crossroads (`N E S W`). `T closed E` means open `N, S, W`. A tile's rotation applies to the entire printed street design, including the back face: turning over a previously rotated tile **preserves that rotation**, and subsequent rotations remain legal. At setup all tiles are front-up in the orientations below. Permanent shelter tiles act as permanent crossroads for remembered routes; their **interiors** remain physically sheltered even when their street connection is part of a flow.
+
+| Row | Col 1 (west) | Col 2 | Col 3 | Col 4 (east) |
+|---|---|---|---|---|
+| **1 — North** | **1 Weaver's Row** — E,S; back T closed E | **2 Old Mill** — permanent shelter / crossroads | **3 Millrace North** — N,S; back crossroads | **4 Granary Lane** — S,W; back T closed S |
+| **2** | **5 Chandler's Cut** — N,S; back crossroads | **6 High Street** — E,W; back T closed E | **7 Millrace Middle** — N,S; back T closed N | **8 Floodwarden's Tower** — permanent shelter / crossroads |
+| **3** | **9 Guildhall** — permanent shelter / crossroads | **10 Market Square** — N,W; back crossroads | **11 Millrace South** — N,S; back crossroads | **12 Lock Yard** — N,W; back T closed W |
+| **4 — River** | **13 Tannery Walk** — N,E; back T closed N | **14 Ferry Steps** — S,W; back crossroads | **15 Boathouse** — permanent shelter / crossroads | **16 Boatwright's Slip** — N,S; back T closed N |
+
+**Physical tile contract:** print the tile number and name in a fixed-reference corner; mark **north** on both faces; show actual road openings and blocked edges at the tile perimeter; identify the shelter doorway and secure interior on fixed tiles. Rotating changes open edges and obstacles **but does not rotate miniatures or give anyone free movement**. If the newly presented wall overlaps a miniature, move it to the closest legal space within its current tile (tie-break north, east, south, west) without granting progress toward a destination. This is an encounter-specific physical-mapping convention, not a new PF2e movement action.
+
+**Baseline miniature placement:** for the large-scale flood-routing game, put each uncarried civilian and debris token on its current tile's central street square, shifting within that tile to a legal street square when geometry changes. PCs use ordinary positions on the printed 5-foot grid. Each eligible token's **one tile transition** represents 25 feet of hazard-forced movement to the next tile, not an action or Stride. Secure building interiors are excluded from the remembered route and debris collision zone; shelter door and streets are not.
+
+#### At-a-Glance Materials and Rules
+
+| Component | Working authored configuration |
+|---|---|
+| Board | **4 × 4** numbered tiles; **25 ft × 25 ft** each (5 × 5 standard 5-foot squares); north is top, River Foam / loss boundary is south |
+| Fixed terrain | **Four permanent shelter tiles: 2, 8, 9, 15**; no rotation or flip |
+| Mutable terrain | **Twelve** double-sided tiles, each rotatable; once turned to its washed-away face, stays washed away |
+| Civilians | **Six** two-sided tokens **A–F**, Floating / Submerged; all begin Floating |
+| Debris | **Three** pieces: Wagon, Timber Wall, Mill Wheel; reappear in their fixed northern lanes |
+| Floodwarden | Three distinct movable magical barriers: **Straight**, **L / Corner**, **U / Horseshoe**; autonomous placement instruction, not PC-controlled |
+| Flood Deck | **18 cards**, one shuffled deck: 8 Historical Memories, 6 Surges, 4 Crises; resolve cards **sequentially** |
+| Flood escalation | **1 + Rescued + Lost** cards on the Flood's next turn, up to six while one civilian remains |
+| Erosion | **One 2d4 paired-coordinate roll** each time a civilian is Rescued or Lost; flip both eligible coordinates immediately |
+| Initiative | PCs act normally; Floodwarden then Flood hazard act late in round as separate initiative participants |
+| Win condition | All six civilian tokens leave the board as **Rescued** or **Lost**; 5–6 saved = Stable, 3–4 = Damaged, 0–2 = Lost **Dawn front / evacuation operation** |
+
+**Vocabulary:** A **card** is one fully resolved historical instruction; a **Flood turn** is the environmental hazard's one initiative turn containing all its cards; a **Push** is one card instruction moving eligible tokens up to its printed number of **tile transitions**. There is **no consolidation of pushes** across cards. A **shelter** comprises the fixed building's secure interior and an adjacent, exposed street/entrance; merely passing through a shelter tile is **not** rescue. A **route** is a sequence of legal open street exits for remembered flow; it is not the PC's movement allowance.
+
+### Hazard
+
+::embed{#hazard.milltown-flood}
+
+::embed{#hazard.milltown-floodwarden}
+
+### Rules
+
+#### Tactics
+
+The living Floodwarden's current river barrier is still protecting the real Colony. The Veiled Floodwarden's three **separate physical pieces** are mnemonic ward reconstructions that affect remembered flood routes, **not** portals the PCs can walk through. They occupy tile **street geometry** independently of whether a tile is front/back or currently rotated. His decisions do not optimize for the Party; instructions determine the result entirely. The Warden is generally protective in aggregate, but his specific moves can help or hinder a rescue.
+
+#### What the Party Can Do
+
+- **Positioning:** assign PCs to shelter entrances, threatened civilians, and downstream interception points; a spread party rescues more reliably than everyone chasing the closest person.
+- **Travel:** PCs use normal Stride/Step/Leap/Fly/teleportation and difficult terrain where the actual layout demands. **No one gets one free tile of movement per action.** A 25-foot-Speed PC can ordinarily cross roughly one 25-foot tile with a Stride only if a legal path actually connects those squares.
+- **Handling:** use Interact for picking up/securing a willing civilian and another Interact to admit them at a shelter; Reposition, Aid, carrying, rope, prepared harness, and magic can change outcomes as their actual PF2e effects allow. A carried token travels with its PC; it is not a separate flood pawn until dislodged.
+- **Planning around escalation:** a completed rescue and a loss **both** increase next-turn cards; the party may deliberately stage people near safe entrances, but unsaved tokens remain vulnerable. This is intended strategic tension, not an exploit to forbid.
+- **Debris:** Reflex results produce damage and can separate a PC from a civilian or throw the PC one tile. Reaction windows and ordinary protective abilities still apply.
+- **The Floodwarden:** not a route-control console. His three shapes are autonomous environmental modifiers. Altering his personal imperative, physically ending an Incursion, or taking up the living staff would be a **separate fiction-driven Veiled intervention**, not a default minigame control or mandatory solution.
+- **Outsider immunity:** remembered currents cannot directly carry the PCs. This does **not** confer immunity to collapsing masonry, debris Strikes, or other material collisions; it also does not extend automatically to local residents a PC is trying to protect.
+
+#### Turn Order — The Flood Is One Complex Hazard
+
+Use normal PF2e encounter rounds and each PC's **ordinary three actions and reaction**. The Warden is an independent creature with its own turn; the flood has **one complex-hazard initiative position**. For the agreed starting prototype, arrange the Warden and Flood **late**, with the Warden acting immediately before the Flood, so the party ordinarily plans and acts **before** the board's catastrophic response. This is a deliberate encounter initiative placement, not a claim that all PF2e hazards universally act last. Normal Delay, Ready, reactions, and other standard initiative consequences remain in effect.
+
+1. **PCs:** take normal turns, moving through actual 5-foot grid space, rescuing via Interact, securing civilians, casting spells, improvising. Any rescue completed during a PC turn immediately triggers its **erosion roll**. Keep the current geography for subsequent turns.
+2. **Veiled Floodwarden:** draw **one** pre-authored Warden instruction and relocate exactly the indicated barrier with its listed facing. New flow connections apply immediately.
+3. **Flood begins:** return any debris pieces scheduled to re-enter in their fixed northern lanes. Snapshot **card count = 1 + Rescued + Lost** (no cards once all six are resolved). Draw that many Flood cards.
+4. **Resolve card 1 completely:** rotations, flips, separate pushes, collisions, grip checks, token removals, erosion on every removal, each in printed order. Continue card 2, card 3, etc. **Never pool all pushes into a single movement event.** Cascades can submerge and then remove a civilian during one Flood turn, with no new PC turns in between.
+5. **After the last card:** debris pieces that made **zero tile transitions in the whole Flood turn** fade for next-turn re-entry. Update the displayed **next turn's card count** from the new resolved total. Proceed to the next PF2e round unless all six civilians are resolved.
+6. **Finish:** the moment the sixth civilian becomes Rescued/Lost, stop resolving this encounter's flood scoring, record the final operation condition, and apply the faction/state handoff below. If that happens during a card, no further cards are necessary. Do not run a postscript erosion after the encounter ends for any tactical purpose, though its roll may be made to preserve the board's final visible state if desired.
+
+**Cadence example:** after two civilians have already been rescued, the Flood's next turn draws **three** cards. Card 1 pushes a Floating civilian toward the southern exit, forcing it to stop and flip Submerged. Card 2 pushes it out: **Lost**, recorded immediately; a 2d4 erosion roll flips eligible tiles before Card 3. Card 3 uses the **new** board. The Flood does not draw a fourth card mid-turn; the next Flood turn would draw four if another civilian remains.
+
+#### Current Presence and Routing — Locally Remembered Flow (Model B)
 
 **The northern edge is the remembered upstream direction and debris re-entry side; the southern edge is the only loss exit.** However, this is **not** a physical water-volume simulation and **does not require continuous connectivity to a north-edge source**. Each street and inhabited segment may independently remember flooding. A token on an exposed street can be moved whenever a valid downstream/lateral route opens, even if its tile is not connected to the top row. This rule supersedes the earlier north-source-only and branching-source prototypes, which left much of Milltown inert.
 
@@ -149,7 +213,7 @@ A normal street connection is legal only if **both touching edges** are open. Ea
 
 **Push N:** apply up to `N` successive tile transitions to **every eligible free civilian and debris token**, tracing its own route. **Debris Push N** affects debris alone. **Push N, civilians only** affects uncarried civilians alone. Process simultaneous tokens consistently by token ID (civilian A–F, then Wagon, Timber Wall, Mill Wheel) for bookkeeping; routes are read from the board as it stands at the start of that Push instruction, except immediately triggered state changes, collisions, or removals. No token gets extra movement simply because another token crossed its tile. A card can contain multiple separate Push instructions; **resolve each printed instruction in order**.
 
-### Civilian Tokens — Floating, Submerged, Rescued, Lost
+#### Civilian Tokens — Floating, Submerged, Rescued, Lost
 
 A civilian begins **Floating** (front side) unless specified otherwise. The reverse is **Submerged**. Both can travel through remembered routes and both can be rescued. A token changes state physically by flipping it; no extra counter is required.
 
@@ -162,7 +226,7 @@ A civilian begins **Floating** (front side) unless specified otherwise. The reve
 
 **Debris-caused drop:** on a collision failure, place the formerly held civilian in the collision tile on the open street, **preserving its current Floating/Submerged side**. The same collision does not separately submerge the just-dropped civilian; subsequent instructions can move or submerge it. This matters when a failed save occurs during a cascade.
 
-### Erosion — Paired Coordinates Immediately on Every Civilian Removal
+#### Erosion — Paired Coordinates Immediately on Every Civilian Removal
 
 Each time **any** civilian token becomes **Rescued or Lost**, including during a PC turn or mid-card:
 
@@ -174,7 +238,7 @@ Each time **any** civilian token becomes **Rescued or Lost**, including during a
 
 Exactly **one 2d4 pair per removed civilian**—no escalating number of erosion rolls. This means success and failure **both** erode Milltown. Civilian removal also increases the **next Flood turn's** card allotment, not the number of cards already drawn for the current turn.
 
-### Debris — Physical Harm That Outsiders Can Suffer
+#### Debris — Physical Harm That Outsiders Can Suffer
 
 Three debris pieces travel under **Push** or **Debris Push**, using the same local routing priorities as civilians. There are never additional permanent debris pieces. A debris piece may lodge when its path has no legal exit.
 
@@ -195,9 +259,7 @@ A critical failure moves the PC because **a real wagon / timber wall / wheel hit
 
 **Numerical implementation not yet final:** the simulation tested a **DC 22** Reflex check against an illustrative **+11** save; that is a simulation assumption, **not a level-appropriate permanent PF2e hazard DC for the eventual party**. Full damage dice and level-based DC must be finalized in the mechanical reference entries linked on this page when the encounter's party level and capability are known; minor damage remains half full damage. The agreed result categories and drop/displacement behavior **are** fixed design decisions. Do not silently substitute the simulation's low-level numbers into an advanced campaign.
 
-### Veiled Floodwarden — Independent Spillway Program
-
-The living Floodwarden's current river barrier is still protecting the real Colony. The Veiled Floodwarden's three **separate physical pieces** are mnemonic ward reconstructions that affect remembered flood routes, **not** portals the PCs can walk through. They occupy tile **street geometry** independently of whether a tile is front/back or currently rotated. His decisions do not optimize for the Party; instructions determine the result entirely. The Warden is generally protective in aggregate, but his specific moves can help or hinder a rescue.
+#### Veiled Floodwarden — Independent Spillway Program
 
 - **Straight:** blocks **one specified side** of its assigned tile. **Spillway:** remembered current can depart by any other unblocked side even where an intact tile's physical street normally has no such outlet.
 - **Corner / L:** blocks **two adjacent specified sides**. Remaining sides operate as spillway outlets, potentially sending remembered flow through otherwise solid historical walls.
@@ -227,7 +289,7 @@ On each Warden turn take the next row, move only the named piece, and apply its 
 
 When the U leaves, occupants remain on their tile and become exposed to subsequent instructions; moving the barrier itself does not carry, rescue, or submerge them. Place the next instruction beside the board so players can plan around it. Review this sequence for dead ends, rescue rates, and difficulty with the actual party before treating it as final.
 
-### Flood Deck — Authored Eighteen Cards (v1 + Three Accepted Edits)
+#### Flood Deck — Authored Eighteen Cards (v1 + Three Accepted Edits)
 
 **One shuffled 18-card deck**, 8 Historical Memories, 6 Surges, 4 Crises. Use each card exactly once per pass through the deck; when the draw pile is exhausted, reshuffle the discard pile and continue. If the same card comes up again, its rotations still work; repeat **flip** instructions do nothing to already-washed-away tiles. Years are **placeholders in Milltown's local historical reckoning**, not verified Golarion calendar dates.
 
@@ -258,28 +320,15 @@ When the U leaves, occupants remain on their tile and become exposed to subseque
 
 **Card designer intent:** some Memory cards deliberately rotate or erode streets **without moving anybody**. This is not an error; the new route threatens later pushes. The Patient Flood is a deliberate occasional breather. Only the three specific edits noted above are applied to the uploaded v1 card list; do not silently revise the other fifteen cards while printing.
 
-### Turn Order — The Flood Is One Complex Hazard
+### Staging the Flood
 
-Use normal PF2e encounter rounds and each PC's **ordinary three actions and reaction**. The Warden is an independent creature with its own turn; the flood has **one complex-hazard initiative position**. For the agreed starting prototype, arrange the Warden and Flood **late**, with the Warden acting immediately before the Flood, so the party ordinarily plans and acts **before** the board's catastrophic response. This is a deliberate encounter initiative placement, not a claim that all PF2e hazards universally act last. Normal Delay, Ready, reactions, and other standard initiative consequences remain in effect.
+#### Between Instructions
 
-1. **PCs:** take normal turns, moving through actual 5-foot grid space, rescuing via Interact, securing civilians, casting spells, improvising. Any rescue completed during a PC turn immediately triggers its **erosion roll**. Keep the current geography for subsequent turns.
-2. **Veiled Floodwarden:** draw **one** pre-authored Warden instruction and relocate exactly the indicated barrier with its listed facing. New flow connections apply immediately.
-3. **Flood begins:** return any debris pieces scheduled to re-enter in their fixed northern lanes. Snapshot **card count = 1 + Rescued + Lost** (no cards once all six are resolved). Draw that many Flood cards.
-4. **Resolve card 1 completely:** rotations, flips, separate pushes, collisions, grip checks, token removals, erosion on every removal, each in printed order. Continue card 2, card 3, etc. **Never pool all pushes into a single movement event.** Cascades can submerge and then remove a civilian during one Flood turn, with no new PC turns in between.
-5. **After the last card:** debris pieces that made **zero tile transitions in the whole Flood turn** fade for next-turn re-entry. Update the displayed **next turn's card count** from the new resolved total. Proceed to the next PF2e round unless all six civilians are resolved.
-6. **Finish:** the moment the sixth civilian becomes Rescued/Lost, stop resolving this encounter's flood scoring, record the final operation condition, and apply the faction/state handoff below. If that happens during a card, no further cards are necessary. Do not run a postscript erosion after the encounter ends for any tactical purpose, though its roll may be made to preserve the board's final visible state if desired.
+Use short human responses between mechanical instructions: a rescued person points toward another stranded neighbor; someone holds the door clear while a PC returns outside. These are atmosphere, not free additional rescues or hidden ally actions. If Miriel is present, she organizes admissions and records who remains missing; if Julian is present, he may try to make visible leadership out of the same work. Availability and actual aid follow play.
 
-**Cadence example:** after two civilians have already been rescued, the Flood's next turn draws **three** cards. Card 1 pushes a Floating civilian toward the southern exit, forcing it to stop and flip Submerged. Card 2 pushes it out: **Lost**, recorded immediately; a 2d4 erosion roll flips eligible tiles before Card 3. Card 3 uses the **new** board. The Flood does not draw a fourth card mid-turn; the next Flood turn would draw four if another civilian remains.
+## Resolution
 
-### Player Leverage Within Ordinary Pathfinder Rules
-
-- **Positioning:** assign PCs to shelter entrances, threatened civilians, and downstream interception points; a spread party rescues more reliably than everyone chasing the closest person.
-- **Travel:** PCs use normal Stride/Step/Leap/Fly/teleportation and difficult terrain where the actual layout demands. **No one gets one free tile of movement per action.** A 25-foot-Speed PC can ordinarily cross roughly one 25-foot tile with a Stride only if a legal path actually connects those squares.
-- **Handling:** use Interact for picking up/securing a willing civilian and another Interact to admit them at a shelter; Reposition, Aid, carrying, rope, prepared harness, and magic can change outcomes as their actual PF2e effects allow. A carried token travels with its PC; it is not a separate flood pawn until dislodged.
-- **Planning around escalation:** a completed rescue and a loss **both** increase next-turn cards; the party may deliberately stage people near safe entrances, but unsaved tokens remain vulnerable. This is intended strategic tension, not an exploit to forbid.
-- **Debris:** Reflex results produce damage and can separate a PC from a civilian or throw the PC one tile. Reaction windows and ordinary protective abilities still apply.
-- **The Floodwarden:** not a route-control console. His three shapes are autonomous environmental modifiers. Altering his personal imperative, physically ending an Incursion, or taking up the living staff would be a **separate fiction-driven Veiled intervention**, not a default minigame control or mandatory solution.
-- **Outsider immunity:** remembered currents cannot directly carry the PCs. This does **not** confer immunity to collapsing masonry, debris Strikes, or other material collisions; it also does not extend automatically to local residents a PC is trying to protect.
+**Record:** each civilian's current tile, carried state and face; shelter admission; debris re-entry; tile side and rotation; barriers and next instruction; deck/discard; immediate erosion; and next-turn card count. At closure, record people and the actual rescue score, then apply prior Asset damage to the Dawn front. The Assembly Hall need not be physically flooded to lose organized evacuation capacity.
 
 ### Evaluation and Operation → Finale Handoff
 
@@ -299,6 +348,10 @@ The present River Foam's protective ward may still work after the encounter; the
 
 ### GM Notes
 
+#### Systems Exercised
+
+**Systems Exercised:** environmental **Wound / Context**, overlapping historical flood Events, autonomously reconstructed civic Pattern, inherited magical ward, shifting topology, remembered force versus genuine physical collision, existing PF2e actions under an environmental complex hazard, cooperative triage, intervention-to-faction-state handoff.
+
 #### Prototype Evidence, Reproducibility, and Open Print Decisions
 
 **Source of authored board and cards:** *Milltown Flood Deck v1* (November 6, 2026), with the three explicit card revisions accepted immediately afterward. The v1 agent reported **2,000 Monte Carlo games per scenario** on its original card list: staged PCs 54% Stable / 45% Damaged / ~0% Destroyed, together-start PCs 31% Stable / 67% Damaged / 2% Destroyed; perfect rescues 16% versus 7%. The reported results **predate** the three accepted card edits, so they are **not new validation numbers** for the revised print deck. These figures describe a greedy agent, not real Pathfinder players.
@@ -311,8 +364,6 @@ The present River Foam's protective ward may still work after the encounter; the
 2. **Exact 5-foot-grid art**, street widths, shelter door squares, and collision footprint of large debris / moved barriers. The 25-foot tile extent and route openings are locked, but art geometry must preserve those openings.
 3. **PF2e party-level DCs and damage dice**, carry/grip adjudication for differing PC sizes/abilities, and any numerically statted Veiled Floodwarden. The v1 sim's illustrative check isn't a final stat block.
 4. **Hands-on workload:** time to resolve up to six fully sequential cards; visibility of flipped/rotated streets, legal flow connectors, debris/held tokens, and sheltered doorways. An unresolved overloaded turn calls for physical layout / printing improvements first, not automatically abolishing cascades.
-
-**Systems Exercised:** environmental **Wound / Context**, overlapping historical flood Events, autonomously reconstructed civic Pattern, inherited magical ward, shifting topology, remembered force versus genuine physical collision, existing PF2e actions under an environmental complex hazard, cooperative triage, intervention-to-faction-state handoff.
 
 ## Front Handoff
 

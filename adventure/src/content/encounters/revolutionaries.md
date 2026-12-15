@@ -43,469 +43,229 @@ provenance:
   - doc: Encounters
     heading: 9. Revolutionaries — Dawn Route
 ---
+:::gm-note
+**At the table:** *Revolutionaries* begins at the **sealed far end of the extraction tunnel** in :ref[The Way Out]{#event.the-way-out}. The party has found the original Dawn Charter and evidence of a prepared rescue. **Only reopening the bricked-up exit into the Ritual Chamber**, with a compatible target present, wakes the Wound. The resulting two-wide formation battle is a tug-of-war over that person's fate—not a fight that can be won by reaching an endpoint.
 
-## At the Table
+**Faction spotlight:** Dawn Assembly. Its founders were covert revolutionaries who successfully reached a Keeper; what changed Dawn was their eventual willingness to respect her decision.
 
-**Objective:** recognize that the target owns the decision, then voluntarily stop the tug. **Board:** two-wide Faceoff formations and a nine-space Progress Track (−4 to +4). **Track:** Front occupants, Line readiness, target Strain, and the six rescuers. **Important:** neither endpoint resolves the Wound.
+**Objective:** Restore **Choice** by voluntarily stopping the tug after its target has demanded it stop. 
 
+**Board:** opposing two-column, four-rank formations; nine-space Progress Track (**−4 Ritual Chamber** to **+4 Tunnel Exit**). 
+
+**Track:** Front readiness, track row, the target's HP and Strain, six mirror rescuers and shared Formation Reactions. 
+
+**Finish:** The party gives up control; the remembered Captain orders the rescue to stand down. Neither endpoint wins.
+:::
 
 ## Before Play
 
-Prepare the components below. Describe the damaged fourth maneuver diagram when the Party examines it; no separate evidence prop is needed. Assign each mirror a current PC's outward resemblance with one wrong anatomical detail. Use the existing squad statistics, never copies of PC abilities. Read Miriel and, if applicable, Vara before choosing their responses.
+- **Handoff:** Start with :ref[The Way Out]{#event.the-way-out}: Miriel and the Party are beside the **sealed rear-central breach** to the Ritual Chamber, where the old Dawn Charter, work records and a damaged formation diagram were recovered from a recess. Do not replay Crescent Island, the Manor lead, or meeting Miriel.
+- **Consent to enter:** The seal can be inspected and left intact. **Do not manifest the Wound just because the Party found the tunnel or read the Charter.**
+- **Target:** **Vara** if living and present; otherwise **Miriel**, if present. Do not trigger without a compatible target.
+- **Mirror Squad:** Prepare six fixed-role silhouettes resembling current PCs, each with two recognizable details and one *wrong* anatomical feature. They do **not** gain PC abilities.
+- **Evidence:** The recovered documents show planning, shared commitment and a successful breach. The fourth maneuver on the diagram is damaged: a Front opening and withdrawing, without a legible name or purpose. **Do not reveal the Keeper's refusal or the Captain's final order yet.**
+- **Formation Sheet:** Have the recovered **Line Formation Sheet** ready to hand to the actual players **before they open the breach**. The three intact maneuvers and their action costs must be readable; the fourth remains damaged. Give everyone a chance to study and discuss the sheet without a skill check.
 
 ### Table Components
 
-**Required play materials:**
+- **Player handout:** the recovered **Line Formation Sheet** with Relief, Cross, and Line explained, plus the illegible fourth maneuver. Distribute **before** the breach.
+- :ref[Dawn Extraction Faceoff]{#map.dawn-extraction-faceoff}: **two 2-column × 4-rank** formation boards; the dividing Line and target marker.
+- **Six mirror tokens:** Breaker, Shield, Binder, Skirmisher, Captain and Rear Guard; PC tokens.
+- **Progress Track:** nine spaces **−4 to +4**, starting at **−4**, plus target HP/Strain, Line-Ready markers and a shared Formation Reaction token for each eligible side.
+- Initiative and ordinary PF2e condition markers. Optional: black-painted mirrored minis, tunnel art and the damaged maneuver diagram.
 
-- The :ref[Dawn Extraction Faceoff]{#map.dawn-extraction-faceoff}: two 2-column, 4-rank formation boards and the distance to the target.
-- PC tokens; a target marker; six fixed-role mirror tokens.
-- The nine-space Progress track (−4 to +4), Strain and HP notes for the target, and shared reaction and Front readiness markers.
-- Initiative and ordinary condition markers.
+## How to Run This Encounter
 
-**Optional presentation:** mirror miniatures that resemble the PCs, a printed tunnel backdrop.
+This is **a formation game that becomes a Choice test**. Give the GM and players enough time to understand the tunnel's original purpose; then let the board demonstrate why controlling someone's destination is not the same as respecting their freedom.
 
-## The Person in the Middle
+1. **Hand out the Formation Sheet, then breach the wall.** Let the Party read and discuss Relief, Cross, and Line **before** deciding whether to open the exit. A deliberate breach into the Ritual Chamber is the trigger.
+2. **The old rescue returns.** On opening the breach, show the empty Ritual Chamber and six void-black rescuers appearing along the tunnel behind the Party. Their silhouettes unmistakably borrow the PCs' appearances, but each is wrong in some way. The target is caught between the remembered rescuers and the party.
+3. **Reveal the game board and choose a formation.** At the start of the faceoff, place the **Faceoff Board and Progress Track** where everyone can see them. Explain Front and Line-Ready, end-of-round Line Checks, the direction of each side's pull, and how Strain works. Let the Party choose positions or decline the Front entirely. The rescuers have fixed roles: two Fronts, two Supports, two Rear. Do not explain the damaged fourth maneuver's purpose.
+4. **Play the tug.** Both sides try to make the other's Front unable to contest the **end-of-round Athletics Line Check**. The winning side moves the Progress marker just **one space** toward its preferred end.
+5. **Let the target speak.** Vara or Miriel objects **from the first pull**. Every gain inflicts nonlethal Strain on the person in the middle. Reaching either end changes nothing; repeated wins there inflict *more* pain.
+6. **Let the Party reject the contest.** After the target demands a stop, the Party may **voluntarily clear both Front spaces—or choose never to occupy them**—and refrain from coercing her or attacking to continue the tug. At the round's Line step, the mirrors perform the forgotten stand-down maneuver, and Choice is Restored.
+7. **If they fight instead:** All six mirrors may be Dispersed for a Stabilization Window. That buys time to relinquish the tug; it does not restore Choice by itself. If they resume coercion, the Wound can reconstruct.
+8. **Reveal what the documents could not.** Only on Restoration does the history become clear: Miriel's grandmother changed her mind after encountering the Book; her grandfather and the rescuers respected her decision. The Dawn Charter's later emphasis on agency finally has a cause.
 
-:::read-aloud
-Six figures approach through the route you have reopened. One holds its shoulders the way one of you does. Another carries a familiar outline of equipment. Then it moves, and the resemblance fails: an elbow bends where no elbow should be. They make room for one another with practiced precision.
+**GM emphasis:** The handout teaches the three *usable* maneuvers; the damaged fourth is a clue, not a rule to explain in advance. **Winning a Line Check is deliberately tempting.** Run formation tactics seriously, show the target's objections early, and make Strain impossible to overlook. Do not require the players to speak a particular moral slogan; their *voluntary action* is the answer. If they understand and stand aside immediately, honor it rather than manufacturing extra rounds of combat.
+
+## Opening — The Sealed Exit
+
+### The Choice to Reopen It
+
+At the end of :ref[The Way Out]{#event.the-way-out}, the Party stands before a bricked-over opening in the **rear central wall of the Ritual Chamber**. Beside it, the recovered **tunnel-era Charter** insists on making a better tomorrow rather than waiting for one. Miriel has seen that the old wording is far more absolute than the Charter she inherited, but she does **not** know why it changed.
+
+Among the other documents with the Charter is a **Line Formation Sheet**, showing several coordinated movements for fighting in tight spaces.
+
+:::gm-note
+**Hand the Formation Sheet to the players now, before the breach is opened.** Give **everyone** an opportunity to study it and discuss tactics; do not rush them into the Wound. Point out the three complete maneuvers—**Relief ◆, Cross ◆, and Line ◆◆◆**—and explain their positioning, movement, and reaction requirements using **Run the Formation** below. No check is needed to learn these practical instructions.
+
+The **fourth maneuver** is visibly damaged: two Front figures open their line and step backward, but its name and explanation cannot be read. Do **not** tell the Party what it accomplishes.
 :::
 
-Give the Party the promised preparation time and let it choose its formation. Put the target on the dividing Line. The first objection must be audible: **“Stop. You're hurting me.”** Do not wait for several damaging tugs before allowing the person to speak. Vara's words follow her established stance; Miriel names the actual violation with characteristic firmness: **“I've told you to stop. Let go. Let me move.”**
+**The Party can study these materials without touching the exit.** If they leave the seal untouched, *Revolutionaries* does not begin.
 
-Describe Strain as the cost to that person, without turning suffering into an extended spectacle. At an endpoint, show that the target is still being held and the contest still harms them. The damaged fourth maneuver and the historical evidence offer routes to understanding; do not require a particular ethical speech or hide the possibility of voluntarily leaving the Front.
+When they break through the wall:
 
-When the Party meets Restore Choice's requirements, the remembered Captain's command can be a single **“Stand down.”** Let the mirrors step back before explaining the recovered history. Miriel examines the revised Charter with a different understanding of its words, rather than delivering a lecture on the entire faction.
+:::read-aloud
+As you break through the brick wall, a blast of cool air rushes past you.
 
-**Record:** target, their stated choice, Progress, Front readiness, shared reaction, Strain and current HP, mirror positions, whether a voluntary stop or Dispersal occurred, and what evidence revealed the historical refusal. Keep injury and damaged relationships afterward. Access to the Dawn Charter follows the actual agreement; it is not automatic ownership of a family inheritance.
+It takes a moment for your eyes to adjust to the light in the large open room beyond. Sharp, bright shafts of sunlight descend from a dome high above you, illuminating a dais where a book rests on a podium.
+
+You realize you've been here before. It's the Ritual Chamber. You have come through the wall behind it, through a hidden passage.
+
+For a moment there is only the faint movement of air through the newly opened route. The chamber is empty.
+:::
+
+Allow the Party to investigate the Ritual Chamber. If anyone approaches the Book, use its **existing protections**; this encounter does not introduce new Book-handling rules. After a few minutes:
+
+:::read-aloud
+Somewhere far back along the tunnel, you hear footsteps. Not hurried. Not uncertain. Several people moving together, their boots falling in a practiced rhythm.
+
+Miriel turns toward the sound.
+
+**MIRIEL:** “Someone's coming.”
+:::
+
+### Six People Who Almost Look Like You
+
+:::gm-note
+The incursions in this fight are bad mirrors of the Party. They should look almost identical, but with one feature exaggerated, misplaced, or patently wrong.
+
+Tailor these visual descriptions to individual party members, some serious and twisted, others for laughs. Make sure each figure has one clearly *wrong* detail; recognition of the Party's silhouettes should not require a check.
+
+Replace the bracketed sections below with descriptions tailored to your party.
+:::
+
+:::read-aloud
+Six shapes separate from the darkness of the tunnel, all of them pure black.
+
+As you stare at the void-black silhouettes, a feeling of uncanny familiarity washes over you.
+
+One figure is [draconic], [its snout and horns clearly visible].
+
+Another is [hunched, with broad black, bat-like wings folded behind it].
+
+One appears to be a [broad-shouldered orc].
+
+Standing next to it is an [incredibly short] figure that you almost didn't even see.
+
+Yet another figure appears to be [duck-billed and wearing a feathered tricorn].
+
+The last is a [humanoid with pointed ears] that [can't seem to stand still].
+
+While some of the details you can make out are definitely wrong, it is undeniable that you are staring at mirror versions of yourselves.
+
+The silhouettes all turn their gazes toward [Vara / Miriel].
+:::
+
+The Wound identifies its extraction target: **Vara if she is living and present; otherwise Miriel.** Read the matching name in the final line above. Place her at the Line.
+
+**Now reveal the Faceoff Board and Progress Track.** Show the **two-wide Front**, where the target stands, the **−4 Ritual Chamber / +4 Tunnel Exit** directions, and the current row's effects. Explain that each round ends with an Athletics **Line Check** by the Line-Ready Fronts; a winner moves the marker **one space** and inflicts **Tug Strain** on the target. Give the Party time to review its Formation Sheet, ask rules questions, and select starting positions before initiative. The map and track are **game interfaces**, not hidden clues. Do not reveal the fourth maneuver's missing instruction.
+
+**No PC is compelled to grab, oppose, or pull her.** If the Party declines to claim the Front from the outset, let the target tell the approaching rescuers to stop. Adjudicate **Drop the Rope** at the first eligible end-of-round Line step if the PCs continue to respect her refusal; do not require a damaging tug first.
+
+:::secret
+**Historical truth:** Roughly **70–80 years ago**, the early Dawn cell dug this passage to rescue Miriel's grandmother, the Called Keeper. Miriel's grandfather commanded the extraction. The Keeper had planned to leave; the team successfully reached her. After learning what the Book held, she **changed her mind** and chose to finish the Reading. Her husband ordered the rescuers to stop. The Wound preserves *the attempt to extract her* but has lost *the decision to honor her refusal*.
+:::
 
 # Encounter
 
-## Running the Faceoff
+## GM Quick Reference
 
-The :ref[tunnel]{#source.extraction-tunnel} supports six fixed roles: :ref[Captain]{#creature.rescue-captain}, :ref[Breaker]{#creature.rescue-breaker}, :ref[Binder]{#creature.rescue-binder}, :ref[Shield]{#creature.rescue-shield}, :ref[Skirmisher]{#creature.rescue-skirmisher}, and :ref[Rear Guard]{#creature.rescue-rear-guard}. Their appearances borrow the actual Party’s silhouettes; their statistics never copy PC sheets.
+| Moment | Run this |
+|---|---|
+| **Before breach** | **Give the players the Formation Sheet** and time to study Relief, Cross, and Line. Fourth maneuver unreadable. |
+| **Start** | Reveal Faceoff Board + Progress Track. Target at Line, Progress **−4**. Explain the public rules and let the Party choose a formation **or abstain**; six fixed-role mirrors arrive from Tunnel side. |
+| **Each turn** | Use ordinary PF2e actions and available **Formation** maneuvers to control the two-square Front. Mirrors coordinate; they don't imitate PC abilities. |
+| **Line-Ready** | Front, conscious, standing, neither immobilized nor restrained. **Grabbed** normally prevents readiness. |
+| **End of round** | First test **Drop the Rope**; otherwise each side with a Line-Ready Front chooses an Athletics Lead. Higher Line Check wins and shifts marker **one** space. |
+| **Track** | **−4 Ritual Chamber → +4 Tunnel Exit**. PC side prefers −4; mirrors prefer +4. Apply the current row's modifiers and restrictions. |
+| **Target Strain** | A marker movement: **2d6 nonlethal**. Another win at one's own endpoint: **4d6 nonlethal**. Neither endpoint resolves anything. |
+| **Voluntary stand-down** | After target says stop, PC Front voluntarily empty and no coercive tug or hostile continuation that round → **Choice Restored**. |
+| **Full Dispersal** | All six mirrors at 0 HP begin normal Stabilization Window. Party can still stand down; otherwise the Wound can reconstruct. |
 
-### Encounter Identity
-**The tug-of-war formation battle against unmistakable, subtly wrong reflections of the Party.**
+**Track:** target and HP; Party/Mirror Front occupants and Line readiness; Progress row; shared Formation Reactions; six mirror HP/conditions; any Dispersal/Stabilization Window.
 
-A historical extraction tunnel is only about **10 feet wide**. The constraint is the encounter.
+### Embedded References
 
-the Party does not fight for flanking space or open-field positioning. It fights over a two-creature-wide Line.
+Six fixed roles from :ref[the extraction tunnel]{#source.extraction-tunnel}; use the **creature's own** statistics, not those of the PC whose silhouette it wears.
 
-The encounter uses:
+::embed{#creature.rescue-captain}
 
-- a **Faceoff Board** for local formation;
-- a **nine-space Progress Track** for the tug's position in the tunnel;
-- ordinary PF2e control actions;
-- three discovered formation maneuvers;
-- a final realization that neither side should be moving the target at all.
+::embed{#creature.rescue-breaker}
 
-The rescue team is the **Mirror Squad**: six recognizably party-shaped, pure-black Veiled with slight anatomical impossibilities. Their identities and combat rules do not copy the PCs. The tunnel remembers *roles* in a rescue operation, then misappropriates visual information from those presently reenacting it.
+::embed{#creature.rescue-binder}
 
-The tactical game is intentionally seductive.
+::embed{#creature.rescue-shield}
 
-the Party can become very good at winning it.
+::embed{#creature.rescue-skirmisher}
 
-That is not the same as resolving the Wound.
+::embed{#creature.rescue-rear-guard}
 
-### Mirror Squad — Party-Agnostic Presentation
-The Wound remembers the roles, positions, gestures, and determination of a historical extraction team, but not enough of the rescuers' actual Form to reconstruct their appearances. When the breach reopens, the living participants provide immediate, contemporary visual evidence. Reality fills the six historical **role slots** with **obvious but incorrect representations of the PCs**.
+**Source and Reconstruction:**
 
-**Desired audience reaction:** “That is unmistakably my companion’s silhouette—except they do not have a third arm.” The resemblance must be apparent, bordering on explicit; discovering it is **not** a skill check, optional clue, or separate Form puzzle. Do not withhold it to protect surprise. The errors should be subtly uncanny rather than jokes, monstrous upgrades, or exaggerated symbols of professions.
+::embed{#source.extraction-tunnel}
 
-**GM preparation, using whoever actually plays the campaign:**
-1. Assign each of the six existing role templates—**Breaker, Shield, Binder, Captain, Skirmisher, Rear Guard**—to a distinctive PC silhouette, preferably one PC per template for a six-character party. Favor clear resemblance and a loose affinity to the function; do not alter creature rules to match the PC.
-2. For each, note **two unmistakable identifying features** (ancestry silhouette, horns, hairstyle, armor outline, signature weapon, characteristic posture, equipment) and **one unmistakably incorrect feature** (third arm, duplicated hand, extra joint, one additional limb, or other subtle anatomy that does not actually grant an ability).
-3. If the party is smaller than six, repeat one or more recognizable silhouettes while varying the error and tactical role. If larger, choose six distinct party members or composite clearly recognizable features only if it will remain legible. The encounter always uses **six fixed mechanical roles**, not one creature per player by rule.
-4. Describe each arriving shadow with its identifying features **before** its error. The party should identify the resemblance immediately or after a brief exchange. Never describe them as literal future PCs, alternate selves, deliberate mimics, or copies of their memories.
-5. Keep the pure-black Veiled surface treatment. The silhouette can mimic equipment outlines, but copied-looking gear is not actual PC gear and grants no PC-specific effects.
+## Set Up the Faceoff
 
-**Why it works:** The Wound is remembering *what an extraction team did* while drawing its supposed participants from the people now performing the same struggle. This is a false reconstruction from legitimate local Recognition, not a second Source, six true PC identities, or Form Restoration. The correct Restoration path remains **Choice**.
+### Formation Board
 
-**Visual grammar:** Each copy still performs its assigned mechanical role (Breaker forces openings, Shield holds Front, Binder immobilizes, Captain coordinates, Skirmisher repairs formation, Rear Guard controls reach). An extra limb need not be useful; it may simply move too late or remain disturbingly still. The Squad is most unsettling when it moves in the same coordinated formation as the living party.
+The 10-foot-wide tunnel is represented by **two columns and four ranks per side**. The boards represent only the local formation around the target; the Progress Track represents the tug's changing position along the tunnel.
 
-### Historical Setup
-The tunnel was built roughly **70–80 years ago** by Dawn while the faction was still revolutionary.
-
-Miriel Stoutfoot's:
-
-- **grandmother was the Keeper being rescued**;
-- **grandfather led the rescue team**.
-
-Both planned the operation and expected the grandmother to leave.
-
-The rescue succeeded operationally. Dawn breached the Ritual Chamber and reached her.
-
-Only after encountering enough of the Book did she change her mind and choose to finish the Reading.
-
-The rescue team respected that choice.
-
-That moment later altered Dawn's Charter and helped move the faction away from the simple revolutionary certainty that freeing the Keeper was always the correct answer.
-
-### Manor / Crescent Island Hook
-Miriel is present when the Party studies the Manor map.
-
-An old Stoutfoot family mark / Dawn sign appears on Crescent Island. Miriel recognizes it from the inherited Charter she carries and goes ahead to investigate.
-
-When the Party eventually pursues the lead, Miriel is already inside the concealed tunnel.
-
-### Quiet Approach
-The Party can traverse the full tunnel before anything manifests.
-
-Use the approach to reveal evidence, not answers.
-
-Prepare the following prop / clue categories:
-
-- tunnel-era Dawn Charter;
-- Miriel's modern / inherited Charter for comparison;
-- correspondence between Miriel's grandparents showing that both were committed to the rescue;
-- formation maneuver sheet;
-- tunnel map / work logs / operational notes;
-- evidence at the final breach that the Ritual Chamber was successfully reached;
-- Charter amendment chronology showing later agency language;
-- the grandmother's complete final line, reserved for post-solution payoff.
-
-The clue trail should establish:
-
-> **They succeeded at everything except bringing her out.**
-
-It should not establish why.
-
-### The Breach
-The tunnel terminates behind the **rear central wall of the Ritual Chamber**.
-
-The historical opening has been sealed with brick and plaster. The Order later knew the tunnel existed and closed the access.
-
-Investigation makes it easy to determine that this was once a real opening.
-
-When the Party reopens the breach:
-
-- the Ritual Chamber is empty;
-- the route becomes continuous again;
-- the Wound recognizes the old rescue as active.
-
-Six remembered rescuers manifest at the distant end of the tunnel, each unmistakably resembling a living member of the current party while possessing one wrong anatomical detail. Their forms are selected using the Mirror Squad procedure above.
-
-Their approach gives the Party enough time to enter the chamber and choose its initial formation before initiative begins.
-
-### Extraction Target
-Use this priority:
-
-1. **Vara**, if she is living and present.
-2. **Miriel**, otherwise.
-
-If Vara is the target, Miriel still provides the historical connection and recognizes her family's material.
-
-If Miriel is the target, the Wound recognizes her through both sides of the original operation: descendant of the Keeper and of the rescue captain.
-
-### The Faceoff Board
-The Faceoff Board represents only the local formation immediately around the tug.
-
-Each side has:
-
-- **2 columns**
-- **4 ranks**: Front, Support, Rear, Reserve
-
-For the usual six-person the Party table, each side normally begins with Front, Support, and Rear filled and Reserve empty.
-
-The target is represented on the dividing Line rather than occupying one formation square.
-
-For ordinary targeting and range:
-
-- the target is adjacent to all four Front spaces;
-- Support is 10 feet from the target;
-- Rear is 15 feet away;
-- Reserve is 20 feet away.
-
-the Party chooses its starting formation.
-
-The Veiled begin with:
-
-- **Front:** Breaker / Shield
-- **Support:** Binder / Skirmisher
-- **Rear:** Captain / Rear Guard
-- **Reserve:** empty
-
-### How to Run the Mirror Squad
-The six creatures are a **coordinated control formation**, not an enemy team optimized to kill PCs. Use the existing fixed mechanical roles and do not add special abilities for the mirrored anatomy.
-
-| Role | Position at start | Play priority |
+| Rank | Distance from target | Starting mirror occupants |
 |---|---|---|
-| **Breaker** | Front left | Athletics +23; Trip a Line-Ready opponent, then Shove the opposing file if useful |
-| **Shield** | Front right | Athletics +21; remain standing/Line-Ready; Raise a Shield and Shield Block |
-| **Binder** | Support left | Athletics +22; Grapple or Reposition the strongest opposing Front Lead; Grabbed normally defeats Line-Ready |
-| **Skirmisher** | Support right | Athletics +19; Tumble Through / Escape / Cross to repair broken files |
-| **Captain** | Rear left | Athletics +23; Aid and coordinate maneuvering; replace a displaced Lead when necessary |
-| **Rear Guard** | Rear right | Athletics +20; use reach, Trip, Reactive Strike, Aid, and rear-file Line movement |
+| **Front** | Adjacent | Breaker (left), Shield (right) |
+| **Support** | 10 feet | Binder (left), Skirmisher (right) |
+| **Rear** | 15 feet | Captain (left), Rear Guard (right) |
+| **Reserve** | 20 feet | Empty |
 
-**Round-to-round priority:** (1) make the Party's Front non-Line-Ready; (2) ensure two Veiled Front creatures remain Line-Ready; (3) place the strongest available Athletics Lead in Front; (4) repair with Relief / Cross / Line; (5) Strike or Aid if no position play matters. The Squad should feel trained and inexorable, not psychically omniscient. The mirror is an accusation made by the *fiction*, not mechanical proof that the enemy possesses the Party's knowledge.
+The **target** stands on the dividing Line, adjacent to **all four Front spaces**, and occupies no formation square. The Party chooses its own initial positions **or may leave its Front empty from the outset**; for six PCs who elect to engage, Front/Support/Rear can all be occupied with Reserve empty. No tactical flanking advantage is implied by the schematic: resolve ordinary PF2e positioning and ranges using the given distances.
 
-### Formation Maneuvers
-The old Dawn maneuver sheet teaches three usable formation movements.
+### The Mirror Squad
 
-They are available to the Party once understood and are also used by the remembered rescuers.
+These are the Wound's six **fixed tactical roles**, not versions of the PCs. Before play give each role **two identifying features from a PC** and **one visibly incorrect piece of anatomy**. Show the resemblance openly; pure-black silhouettes and borrowed equipment outlines grant no extra abilities. For a smaller party, repeat silhouettes; for a larger party, choose six.
 
-The consistent rule is:
+| Role | Athletics | Initial place | Priority |
+|---|---:|---|---|
+| **Breaker** | +23 | Front left | Trip enemy Front, then Shove packed file |
+| **Shield** | +21 | Front right | Remain Line-Ready; Raise Shield / Shield Block |
+| **Binder** | +22 | Support left | Grapple or Reposition opposing Front Lead |
+| **Skirmisher** | +19 | Support right | Escape, Cross, repair disrupted formation |
+| **Captain** | +23 | Rear left | Aid/coordinate, replace displaced Lead |
+| **Rear Guard** | +20 | Rear right | Reach, Trip, Reactive Strike, Aid, Line support |
 
-> **If your action moves another member of your formation, you initiate that movement from behind them.**
+**Squad priorities:** (1) disable the Party's Line-Ready Front; (2) keep both mirror Fronts ready; (3) put a strong Lead forward; (4) rotate and repair with Relief/Cross/Line; (5) Strike/Aid when position play does not help.
 
-The three maneuvers are:
+### Who the Wound Wants
 
-- **Relief** — swap with the willing ally directly ahead in your column.
-- **Cross** — swap with the willing ally diagonally ahead; this is the only Formation maneuver that changes columns.
-- **Line** — from the rear of a continuous file, move the whole column one rank forward or back.
+**Vara** is the target if living and present. Otherwise **Miriel** is the target. Miriel remains the historical interpreter if Vara is targeted; if targeted herself, the Wound recognizes her as the descendant of both the original Keeper and Captain. **Neither target's preference is automatically the same as the historic Keeper's**, and the Party does not need to choose a destination on her behalf.
 
-Exact action blocks live in the mechanical reference entries linked on this page.
+## Run the Formation
 
-A damaged fourth diagram shows the Front opening and stepping backward, but its name and purpose are not legible during the approach.
+### 1. Formation Maneuvers
 
-### Packed Files
-Because the tunnel is so narrow, a normal Shove would otherwise have almost no room to matter.
+All **FORMATION, MOVE** activities require willing participants and legal destination spaces; a creature that cannot move cannot participate. This movement **does not trigger reactions**. Formation Lock (**✕**) forbids Relief/Cross/Line. Where the Progress Track grants a shared **Formation Reaction (↻)**, the side receives **one** token for that round, usable in place of an ally's reaction for Relief or Cross and for nothing else.
 
-For this encounter, a Shove directly backward along a file can transmit through allied bodies and compress the entire file toward its Reserve space.
+| Maneuver | Cost | Requirements and effect |
+|---|---|---|
+| **Relief** | **◆** | You are directly behind a willing ally in your column. **That ally spends its reaction** (or your side's shared Formation Reaction). **Swap spaces**; neither changes column. |
+| **Cross** | **◆** | You are diagonally behind a willing ally in the other column. **That ally spends its reaction** (or the shared token). **Swap spaces**, changing columns. This is the only Formation maneuver that does so. |
+| **Line** | **◆◆◆** | You are the rearmost occupant in a continuous file of willing allies, with at least one ally ahead. Shift the entire continuous file **one rank** toward the Line (**Advance**) or away (**Yield**), retaining order. No ally reaction. If anyone cannot move or a destination is blocked, the action fails; none move. |
 
-The more bodies moved, the harder the Shove becomes.
+**Common principle:** Movement initiated by someone behind the ally being shifted. Ordinary combat movement and control options remain available.
 
-This makes spatial control meaningful without widening the tunnel.
+### 2. Packed File — Shove
 
-Exact forced-movement procedure lives in the mechanical reference entries linked on this page.
+For a **Shove directly backward along its column**, a creature can push a continuous chain of allies behind the original target. Increase the original target's **Fortitude DC by +1 circumstance per additional creature that must move, maximum +2**.
 
-### Progress Track
-Use a nine-space track from:
+On success the affected file moves backward together **only as far as legal spaces permit**; an immovable member stops propagation, and if the original target cannot enter any legal square, nothing is displaced. This exception applies to **Shove only**; Reposition and other forced movement use their ordinary rules.
 
-> **−4 Ritual Chamber** → **0** → **+4 Tunnel Exit**
+### 3. Progress Track
 
-The marker begins at **−4**.
+The nine-space track begins at **−4**, on the Ritual Chamber side. Mirrors pull toward **+4 Tunnel Exit**; PCs contest toward **−4 Ritual Chamber**. Both endpoints are *tactical directions*, **not solutions**. The current track row applies for the round; a marker movement changes row effects **beginning next round**.
 
-the Party's tactical direction is toward −4.
-
-The Veiled tactical direction is toward +4.
-
-The track uses only four kinds of iconography:
-
-- Line Check modifier;
-- shared Formation Reaction;
-- no Formation Maneuvers;
-- wins / loses tied Line Checks.
-
-The center is neutral.
-
-Effects are mirrored so that the farther the target is moved toward one side's preferred endpoint, the more the track favors the other side.
-
-The precise row effects live in the mechanical reference entries linked on this page.
-
-### Line Check
-At the end of every round, the two Front ranks determine the tug.
-
-A side with at least one Line-Ready Front creature can contest.
-
-A second Line-Ready creature in the other Front square provides support.
-
-The opposing results are compared and the marker moves one space toward the winner's preferred endpoint.
-
-A side with no Line-Ready Front creature cannot contest.
-
-The exact Line Check formula and eligibility rules live in the mechanical reference entries linked on this page.
-
-### Tug Strain
-Every successful movement of the Progress marker physically harms the target.
-
-This is intentional.
-
-The encounter should increasingly make clear that the person in the middle is being injured by everyone else's contest over where they belong.
-
-Reaching an endpoint does **not** end the encounter.
-
-Winning another Line Check while already at that endpoint hurts the target even more.
-
-An unconscious target remains an object of the tug unless the Party changes the governing behavior.
-
-Exact damage lives in the mechanical reference entries linked on this page.
-
-### What the Wound Has Forgotten
-The target can object immediately.
-
-Miriel or Vara can say:
-
-> **Stop.**
-
-The Wound hears the statement.
-
-It does not initially treat the statement as controlling.
-
-This is the central distinction:
-
-> **Choice is not restored merely because the person's preference is known. Choice is restored when the other actors recognize that the decision belongs to that person.**
-
-the Party's obvious response is to push harder in the opposite direction.
-
-If the Veiled pull toward the exit, the Party pulls toward the Ritual Chamber.
-
-That is the same mistake with a different preferred answer.
-
-### Neither Endpoint Is Victory
-If the Veiled reach +4, the Wound has completed its remembered false extraction, but it does not Stabilize.
-
-If the Party reaches −4, it has forced the target back to the Ritual Chamber, but it does not Stabilize.
-
-Initiative continues.
-
-The target continues taking Strain if either side keeps winning at an endpoint.
-
-The board itself should teach:
-
-> **There is no winning end of the tug.**
-
-### Restoration — Drop the Rope
-After the target has clearly demanded that the contest stop, the Party can Restore **Choice** by voluntarily abandoning the contest while still capable of participating.
-
-At the end-of-round Line step, before any Line Check:
-
-- both the Party Front spaces must be voluntarily empty;
-- the Party must not have forced, restrained, teleported, carried, or otherwise determined the target's position during that round;
-- the Party must not have made hostile actions against the rescue team during that round for the purpose of continuing the tug.
-
-This condition cannot be satisfied merely because the Party was defeated, knocked away, unconscious, or otherwise prevented from contesting.
-
-the Party has to **choose to stop**.
-
-When the condition is met:
-
-1. no Line Check occurs;
-2. the Veiled Front hesitates;
-3. the rescuers mirror the damaged fourth maneuver and step backward;
-4. the remembered Captain orders the operation to stand down;
-5. Choice is Restored;
-6. the Incursion Stabilizes.
-
-At the moment the Party relinquishes the Line, the mirroring reveals its point: the shadows still resemble the living characters, but only the living characters are choosing to stop. The uncanny extra limbs finally fall still.
-
-The Party does not prove that the historical Keeper was right to stay.
-
-It proves that the answer was hers.
-
-### Dispersal as a Second Chance
-the Party can also fight the rescue team to full Dispersal.
-
-If all six rescuers are gone, the normal Veiled Stabilization Window begins.
-
-During that window, the Party can still Restore Choice by refusing to rebuild the tug around the target.
-
-If it instead heals, reforms the Front, and prepares to resume coercive movement without restoring Choice, the Wound can reconstruct normally.
-
-Dispersal creates time.
-
-It does not answer the encounter.
-
-### Payoff
-After Stabilization, the historical truth becomes coherent enough for Miriel to understand her inheritance.
-
-Her grandmother's final idea can now surface in full:
-
-> **You gave me a choice. I'm sorry it isn't the one you dug for.**
-
-The route reframes Dawn's modern Charter.
-
-The most important revolutionary maneuver was not the one that reached the Keeper.
-
-It was the one where the rescuers stepped aside.
-
-### GM Notes
-
-#### Systems Established
-**Choice / Agency, Choice Resonance, Wound reconstruction, narrow-front formation combat, opposed Line Checks, PF2e control as objective play, packed-file Shove, reversible progress pressure, coercion from both directions, and Restoration through voluntary relinquishment of control.**
-
-### Formation Actions
-
-**Faceoff positions:** Two columns × four ranks per side (Front, Support, Rear, Reserve). The target stands between the opposing Front ranks. The Party chooses its starting ranks; the remembered rescuers' starting arrangement is in the owning encounter.
-
-#### Formation Traits
-**Formation** actions are encounter-specific movement options.
-
-Unless an action says otherwise:
-
-- participants must be willing;
-- all destination spaces must be legal;
-- Formation movement does not trigger reactions;
-- a creature that cannot move cannot participate.
-
-A side affected by **Formation Lock (✕)** cannot use Relief, Cross, or Line.
-
-A side with a **Formation Reaction (↻)** has one shared reaction token for that round. The token can be spent instead of a participant's normal reaction when using Relief or Cross. It cannot be used for any other reaction.
-
----
-
-#### Relief ◆
-**FORMATION, MOVE**
-
-**Requirements:** You are directly behind a willing ally in the same column.
-
-The ally uses its reaction, or your side spends its shared Formation Reaction.
-
-Swap spaces with that ally.
-
-Neither creature changes columns.
-
----
-
-#### Cross ◆
-**FORMATION, MOVE**
-
-**Requirements:** You are diagonally behind a willing ally in the opposite column.
-
-The ally uses its reaction, or your side spends its shared Formation Reaction.
-
-Swap spaces with that ally.
-
-**Cross is the only Formation maneuver that changes columns.**
-
----
-
-#### Line ◆◆◆
-**FORMATION, MOVE**
-
-**Requirements:** You occupy the rear-most occupied square of a continuous column of willing allies, and at least one ally occupies a square ahead of you in that column.
-
-Choose **Advance** or **Yield**.
-
-Every participating creature in the continuous file shifts exactly one rank in the chosen direction while preserving order.
-
-- **Advance:** toward the Line.
-- **Yield:** away from the Line.
-
-No ally reactions are required.
-
-If any creature in the file cannot move, or if the destination rank for any participant is unavailable, Line fails and no one moves.
-
----
-
-#### Packed File — Shove in the Tunnel
-The tunnel is too narrow for ordinary forced movement to function normally against a packed formation.
-
-When a creature is **Shoved directly backward away from the Line along its own column**, occupied allied squares can transmit the Shove through a continuous file.
-
-For each additional creature beyond the original target that must also move, increase the original target's **Fortitude DC against the Shove by +1 circumstance**, maximum +2.
-
-On a successful Shove:
-
-- every creature in the affected continuous file moves the same distance backward;
-- movement stops at the last legal configuration;
-- if the chain contains a creature that cannot be moved, propagation stops there;
-- if the original target cannot enter any legal space, the Shove produces no displacement;
-- a stronger Shove cannot move the chain farther than available open ranks permit.
-
-This exception applies to **Shove** only. Reposition and other forced movement use their normal rules.
-
-### Progress, Strain and Restoration
-
-Use a nine-space Progress Track.
-
-the Party's preferred tactical direction is toward the **Ritual Chamber (−4)**.
-
-The remembered rescuers' preferred tactical direction is toward the **Tunnel Exit (+4)**.
-
-The marker begins at **−4**.
-
-| PC Effect | Progress | Veiled Effect |
+| Party effect | Position | Mirror effect |
 |---|:---:|---|
 | **−2 Line** | **−4 START** | **+2 Line** |
 | **✕ Formation Lock** | **−3** | **↻ Formation Reaction** |
@@ -517,107 +277,98 @@ The marker begins at **−4**.
 | **↻ Formation Reaction** | **+3** | **✕ Formation Lock** |
 | **+2 Line** | **+4 EXIT** | **−2 Line** |
 
-Track effects apply for the round while the marker occupies that space.
+### 4. Line Check — End of Every Round
 
-When the Line Check moves the marker, the newly occupied row's effects begin on the next round.
+**Before** rolling, test **Drop the Rope** (below). If not Restored, each side calculates its Line Check:
 
----
+1. Count creatures **Line-Ready**: occupying Front, conscious, standing, **not immobilized or restrained**. A grabbed creature is normally immobilized and not ready.
+2. A side with at least one Line-Ready Front creature chooses one as its **Lead**, then rolls **Athletics**. Add **+2 Line Support** if its other Front square also holds a Line-Ready ally, plus the **current Progress modifier** and normal PF2e modifiers. Line Support and Progress modifiers are encounter-specific and **stack** with normal modifiers.
+3. Compare totals: higher wins; the only contesting side wins automatically; neither ready means no winner. Ties use the current track row, or cause no movement if there is no tie effect.
+4. Winner moves Progress **exactly one space** toward its preferred endpoint. **Never move more than one.** Apply Tug Strain immediately.
 
-#### Line-Ready
-A creature is **Line-Ready** if it:
+### 5. Tug Strain — The Price of Winning
 
-- occupies one of its side's two Front spaces;
-- is conscious;
-- is standing;
-- is not immobilized;
-- is not restrained.
+| Line outcome | Target takes |
+|---|---|
+| Marker moves **one** space | **2d6 nonlethal bludgeoning** |
+| Win while already at **winner's endpoint** | **4d6 nonlethal bludgeoning**; marker stays put |
+| Tie / no winner | **No Strain** |
 
-A grabbed creature is normally immobilized and therefore is not Line-Ready.
+At 0 HP the target falls unconscious normally. **Neither endpoint ends the Wound; an unconscious target continues to be pulled.** As the target speaks, describe the real cost of *both* sides claiming to know where she should be. Avoid turning harm into extended spectacle.
 
----
+## Restoration — Drop the Rope
 
-#### Line Check
-At the end of every round, after all creatures have acted, resolve one opposed Line Check.
+### The Target's Choice
 
-For each side:
+**From the first tug**, Vara or Miriel objects; do not wait for a dramatic threshold. Use the character's own voice. Miriel, for example: **“I've told you to stop. Let go. Let me move.”** The Wound hears the objection but does not initially treat it as controlling.
 
-1. If it has no Line-Ready Front creature, it cannot contest.
-2. Otherwise, choose one Line-Ready Front creature as the **Lead**.
-3. The Lead attempts an **Athletics check**.
-4. If the other Front square also contains a Line-Ready ally, add **+2 Line Support**.
-5. Apply the current Progress Track's **Line modifier**, if any.
+> **Choice is not restored because the target's preference has been heard. It is restored when the people acting upon her accept that the decision belongs to her.**
 
-Normal bonuses and penalties to the Lead's Athletics check apply.
+The damaged fourth maneuver—the Front opening and stepping backward—is available on the physical sheet the players received **before** the breach. Its meaning can become clear through play without a check or a prescribed speech.
 
-**Line Support** and the **Progress modifier** are encounter-specific modifiers and stack with normal PF2e modifiers.
+**Immediate refusal counts:** If the Party never enters its Front or attempts to direct the target, have her object as the mirrors move to take hold of her. If the Party honors that refusal through the first end-of-round Line step, Restore Choice **immediately**. No damaging tug or preliminary combat is required. The empty Front must still represent a real choice, not an inability to fight.
 
-Compare the two totals:
+### Restore Choice — End-of-Round Test
 
-- higher total wins;
-- if only one side can contest, that side wins automatically;
-- if neither side can contest, there is no winner;
-- a tied result follows the current Track row; if neither side has a tie effect, the marker does not move.
+**At the end-of-round Line step, before any Line Check**, Restore Choice if **all** are true:
 
-A winning Line Check moves the marker **exactly one space** toward that side's preferred endpoint.
+1. The target has **clearly demanded that the contest stop** (or otherwise expressed her refusal to be moved).
+2. **Both Party Front spaces are voluntarily empty.** Emptiness caused solely by being beaten, incapacitated or forcibly displaced is insufficient.
+3. During that round, **no PC has forced, carried, teleported, restrained, immobilized or otherwise determined the target's position**.
+4. During that round, **no PC has used a hostile action against the rescuers for the purpose of continuing the tug**.
 
-A Line Check never moves the marker more than one space.
+**No check and no particular words required.** If the conditions hold, **skip the Line Check**. The mirror Front hesitates, repeats the lost fourth maneuver and backs away. The remembered Captain orders **“Stand down.”** **Choice is Restored; the Wound Stabilizes.** The Party need not decide whether the target leaves the chamber or stays.
 
----
+:::read-aloud
+The space on your side of the Line stands empty.
 
-#### Tug Strain
-Whenever a Line Check moves the marker one space, the target takes:
+For an instant the dark figures across from you hold their positions, hands still extended toward the person between you. Then one takes a step back. The other follows. Their companions move aside with them, opening a clear path.
 
-> **2d6 nonlethal bludgeoning damage**
+The figure in the rear, the one commanding their movements, raises a hand.
 
-If a side wins a Line Check while the marker is already at that side's endpoint, the marker cannot move. The target instead takes:
+**CAPTAIN:** “Stand down.”
 
-> **4d6 nonlethal bludgeoning damage**
+The six black silhouettes lose their borrowed outlines. Where their limbs were wrong, nothing remains. The tunnel grows still.
+:::
 
-A tied Line Check causes no Tug Strain.
+The result does not establish that the historical Keeper *ought* to have stayed. It establishes that **it was her decision**.
 
-If the target reaches 0 HP, they fall unconscious normally.
+### If the Party Disperses the Squad
 
-The tug does **not** end merely because the person at its center can no longer object.
+The Party can reduce all six mirrors to **0 HP** normally. When the last active rescuer Disperses, the whole Incursion enters the Source's **normal Stabilization Window** while its Reconstruction Condition remains true. During that window, **relinquishing control of the target and refusing to reform the tug can still Restore Choice**; apply the same voluntary acceptance principle without requiring an impossible Faceoff against absent enemies.
 
----
+If the Party instead reforms for another coercive tug without restoring Choice, the six-rescuer Incursion can reconstruct at full HP when the Window ends. **Dispersal buys time, not the answer.**
 
-#### Restore Choice — Drop the Rope
-At the end-of-round Line step, before resolving a Line Check, test the following condition:
+## Resolution — What Dawn Learned
 
-- the target has clearly told both sides to stop, refused extraction, or otherwise expressed that the contest must end;
-- both Party Front spaces are voluntarily empty;
-- during that round, no PC forced, carried, teleported, restrained, immobilized, or otherwise determined the target's position;
-- during that round, no PC used a hostile action against the rescue team for the purpose of continuing the tug.
+After Restoration, the Wound's previously missing historical ending becomes coherent. Miriel can now understand why the tunnel-era Charter's absolute promise changed into modern Dawn's language of agency.
 
-The condition is not satisfied if the Front is empty only because the Party was defeated, incapacitated, forcibly moved, or otherwise prevented from contesting.
+:::read-aloud
+Miriel looks down at the damaged formation drawing recovered from the recess. Her finger follows the two Front figures that have been scratched almost completely away.
 
-If the condition is satisfied:
+**MIRIEL:** “They didn't lose.”
 
-1. do not make a Line Check;
-2. the Veiled Front performs the damaged open-line maneuver and steps back;
-3. the Captain orders the rescue to stand down;
-4. **Choice is Restored**;
-5. the Incursion Stabilizes immediately.
+She looks toward the open passage and the quiet Ritual Chamber beyond it.
 
-The Party is not required to decide where the target should go next.
+**MIRIEL:** “They reached her. And when she changed her mind... they let her.”
+:::
 
-That is the point.
+Her grandmother's final words, recovered through the stabilized memory of the rescue, can surface as a quiet echo rather than a new speech:
 
----
+> **“You gave me a choice. I'm sorry it isn't the one you fought for.”**
 
-#### Full Dispersal
-The Party can reduce the six rescuers to 0 HP normally.
+The important maneuver was not the one that reached the Keeper, but the one in which the rescuers stepped aside. Miriel inherited both participants in that moment: **the Keeper who chose, and the Captain who respected her choice**.
 
-When the last active rescuer Disperses, the whole Incursion is Dispersed and the Source begins its normal Stabilization Window if the Reconstruction Condition remains true.
+**Charter consequence (GM):** The early Dawn cell acted as covert revolutionaries certain they could make a better tomorrow *whatever stood in their way*. After this operation, its later Charter came to protect an agency the original wording overlooked: **No Keeper compelled to enter. Nor compelled to leave. The work begins before the chamber.** Miriel can recognize the change without delivering an institutional lecture.
 
-During that window, the Party may still Restore Choice by relinquishing control of the target and refusing to rebuild the tug.
+**Reward:** The :ref[Dawn Charter]{#asset.dawn-charter} becomes the **Choice** :ref[Identity Keystone]{#rule.recovering-identity section="Keystones and Other Evidence Tools"} when the historical truth is established and access to the Charter is actually secured. It does **not** let any institution override another person's present choice. The original document remains Miriel's family inheritance unless play changes custody.
 
-If Choice is not Restored before the Window ends, the full six-rescuer Incursion reconstructs at full HP and resumes the encounter.
-
-### Rewards
-
-The historical choice reframes the :ref[Dawn Charter]{#asset.dawn-charter} as the sixth :ref[Identity Keystone]{#rule.recovering-identity section="Keystones and Other Evidence Tools"}, supporting Choice. A Keystone is earned through the outcome and access established in play; it does not replace the target’s actual agency.
+**Record:** compatible target and stated wishes; Front occupancy and target HP/Strain; progress and squad outcomes; whether voluntary Restoration or Dispersal occurred; which evidence the Party understood; Charter custody and Miriel's interpretation. Physical injury and damaged trust persist after Stability.
 
 ## If the Party Does Not Intervene
 
-Without the breach and a compatible target, do not trigger the Wound just because this route appears on the map. If the Party withdraws after activation, use the Source’s actual Reconstruction Condition. Dawn’s incomplete account and Miriel’s personal stake persist; neither a forced extraction nor an offscreen death is a mandatory outcome.
+If the Party leaves the far breach sealed—or no compatible target is there—do not manifest the Wound. The documents remain available. If they withdraw after the breach opens, preserve the actual Source state and any consequences; do not force an offscreen rescue, death or Restoration. The later encounter can continue from the surviving situation.
+
+:::design
+**Systems established:** Choice/Agency; Choice Resonance; Wound reconstruction; two-wide formation combat; opposed Line Checks; packed-file Shove; mirrored track pressure; and Restoration through **voluntarily relinquishing control** rather than winning a contest.
+:::

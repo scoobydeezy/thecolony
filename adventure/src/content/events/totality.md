@@ -47,27 +47,19 @@ provenance:
   - doc: Campaign Outline
     heading: Session 9 — Totality > Shared Totality
 ---
+:::gm-note
+**At the table:** *Totality* fixes the eclipse and opens the five simultaneous fronts of Act III. The scene is a briefing under pressure: the first reports arrive, and the Party decides where to go itself and whom to send elsewhere. Give time to those allocations; the fronts themselves are played as their own encounters.
 
-## Opening State
-
-The eclipse stops moving. Let a moment of uncanny silence precede the alarms; the catastrophe is occurring in the Colony the Party actually changed.
-
-:::branch{when=path.the-reading-is-stopped}
-The Book has rejected Vara’s resumed attempt. She is not Forgotten, and the old closed transfer cannot gather memory that has already attached elsewhere.
-:::
-
-:::branch{when=path.the-reading-succeeds}
-The Party’s distributed reconstruction of Vara has reopened the closed inheritance. Too many relationships have been restored for the old closed chain to remain sealed.
-:::
-
-## At the Table
+**Entering question:** *With five emergencies at once and only so many capable people, who goes where?*
 
 **Objective:** coordinate responses to simultaneous emergencies. **Board:** the whole Colony. **Clocks:** actual operations and each encounter’s stated progression. **State:** five fronts, each with one outcome; Aspis and Kelda are independent relationship-led contributions.
-
+:::
 
 ## Before Play
 
-Put five front cards on the table, initially recording only information available to the Party. Behind the screen, note each relevant Asset's current condition, the operation and champion actually present, the announced deadline, and the consequence if no response arrives. Track the five fronts together rather than as five independent pressure tracks.
+- **Front cards:** Put five front cards on the table, initially recording only information available to the Party.
+- **GM notes:** Behind the screen, note each relevant Asset's current condition, the operation and champion actually present, the announced deadline, and the consequence if no response arrives.
+- **Tracking:** Track the five fronts together rather than as five independent pressure tracks.
 
 ### Table Components
 
@@ -79,6 +71,16 @@ Put five front cards on the table, initially recording only information availabl
 **Optional presentation:** a printed Colony overview map for placing the front cards.
 
 ## First Reports
+
+**The eclipse stops moving.** Let a moment of uncanny silence precede the alarms; the catastrophe is occurring in the Colony the Party actually changed.
+
+:::branch{when=path.the-reading-is-stopped}
+The Book has rejected Vara’s resumed attempt. She is not Forgotten, and the old closed transfer cannot gather memory that has already attached elsewhere.
+:::
+
+:::branch{when=path.the-reading-succeeds}
+The Party’s distributed reconstruction of Vara has reopened the closed inheritance. Too many relationships have been restored for the old closed chain to remain sealed.
+:::
 
 :::read-aloud
 The shadow stops. For a few breaths the city seems to be waiting for the next thing to happen. Then a bell sounds from Old Town. Another warning comes from the direction of the Institute. Nearer at hand, someone calls for help by name.
@@ -114,14 +116,14 @@ Use :ref[Act III Front Outcomes]{#rule.act-three-fronts}. Offer information suff
 
 At scene transitions, state what ongoing operations visibly changed and whether a deadline has become imminent. Encounter rounds stay local; a tactical fight does not silently consume invented city turns. Where the source leaves an external deadline unspecified, announce a concrete fictional threshold before it expires—for example, the last available evacuation team departing. Record that threshold in campaign state.
 
-## Entering The Burden
+## Outcomes and Handoff
+
+Darkwing can respond, delegate, negotiate or pursue another materially relevant action. The five fronts are concrete adventures, not a mandatory completion list.
+
+### Entering The Burden
 
 Once Finale Pressure reaches 5, finish the current scene and begin :ref[The Burden]{#encounter.the-burden}. If catastrophic deadlines force collapse first, use that established state. Pending fronts supply no retroactive aid.
 
 :::design
 Citywide deadline lengths are not settled. Announced fictional thresholds are the policy, not a synchronized numerical clock.
 :::
-
-## Outcomes and Handoff
-
-Darkwing can respond, delegate, negotiate or pursue another materially relevant action. The five fronts are concrete adventures, not a mandatory completion list.

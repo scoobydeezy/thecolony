@@ -44,13 +44,22 @@ provenance:
   - doc: Character Briefs
     heading: The Observer - Silas Venn > The Manor
 ---
+:::gm-note
+**At the table:** *Eclipse* opens Act III with the shadow already moving across the Colony. It is a short scene on the way to Totality: the Party sees people react to a change everyone can see, makes practical choices on its route, and hears from Vara in whatever state her branch left her. Give those choices time before the citywide briefing.
 
+**Entering question:** *As the light fails, whom will the Party protect, and where will it go?*
+:::
 
 ## Before Play
 
-Choose one location or working relationship the players actually know, one visible emergency on their route, and one destination they can reach. Carry forward the Confluence's custody and the Observer's branch timing. Do not replay the eclipse's onset as a new event. No map, miniatures or props are needed.
+- **Location:** Choose one location or working relationship the players actually know, one visible emergency on their route, and one destination they can reach.
+- **Carry forward:** Carry forward the Confluence's custody and the Observer's branch timing.
+- **Onset:** Do not replay the eclipse's onset as a new event.
+- **Materials:** No map, miniatures or props are needed.
 
 ## The Light Thins
+
+**The eclipse is already advancing when Act III opens.** On the stopped path it began at the Confluence; on the successful path it followed the Observer’s reveal and renewed Relationship.
 
 :::read-aloud
 The light has been thinning while people work. Now someone stops with a shutter half closed. Farther down the street, two neighbors try to agree where a doorway used to be. A handcart keeps moving between them, its owner asking them to make room.
@@ -61,10 +70,6 @@ Let practical choices happen before the citywide briefing: help a person cross, 
 Living Vara can state what happened at the Book and what she intends next. A reconstructed Vara can express a surviving relationship without becoming ordinarily alive. In either case, avoid a speech that declares the Party's branch morally correct. If others discuss her as though she is absent, she can interrupt: **“I'm here. Ask me.”** Then let her answer the actual proposal. Fear makes her quiet and direct; it does not turn her into a spokesperson for the campaign's philosophy.
 
 **Record:** present locations, people protected, interrupted operations, active Sources or changed custody, and the Party's immediate destination. Record them in the application or your own notes; do not start a new round of offscreen faction draws during the street scene.
-
-## Opening State
-
-The eclipse is already advancing when Act III opens. On the stopped path it began at the Confluence; on the successful path it followed the Observer’s reveal and renewed Relationship.
 
 ## The Race Through the Colony
 

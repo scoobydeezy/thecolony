@@ -5,9 +5,8 @@ name: EGRESS — Comparison Catalog
 status: draft
 audience: players
 ---
-
 :::player-facing
-## Quarantined Records Matching the Damaged Reference
+## Matching Records
 
 | Record | Sector Domain | Safe Catalog Description |
 |---|---|---|
@@ -17,9 +16,9 @@ audience: players
 | **E-9.73/c-OCC/R122-3** | Interpersonal | Repeated recognition of an unidentified second party |
 | **F-9.93/e-OCC/R022-3** | Affective | Severe attachment/grief response; identity assertion under distress |
 
-## Authentic Comparison Candidates
+## Comparison Candidates
 
-| Sector | Authentic Engram | Subject | Age | Role | Provenance |
+| Sector | Engram | Subject | Age | Role | Provenance |
 |---|---|---|---|---|---|
 | **A — Autobiographical** | **A-2.11/a/R124-1** | **Varenya “Vara” Cairn** | Child | Keeper | Short-Term |
 |  | **A-7.03/c/R124-2** | **Hessa Wren** | Child | Civilian | Archive |
@@ -34,7 +33,7 @@ audience: players
 |  | **D-6.21/a/R124-3** | **Dessa Mire** | Child | Keeper | Archive |
 |  | **D-4.29/b/R120-3** | **Fara Noll** | Child | Order | Long-Term |
 | **E — Interpersonal** | **E-5.11/b/R122-10** | **Liora Senn** | Child | Civilian | Long-Term |
-|  | **E-1.52/a/R121-2** | **Alwen Marr** | Adult | Keeper | Long-Term |
+|  | **E-1.52/a/R121-2** | **[RECORDED NAME TBD]** | Adult | Keeper | Long-Term |
 |  | **E-8.67/c/R118-8** | **Rhea Dorn** | Adult | Order | Long-Term |
 | **F — Affective** | **F-2.38/b/R124-5** | **Jessa Mor** | Adult | Civilian | Short-Term |
 |  | **F-7.44/c/R123-1** | **Iven Quill** | Adult | Civilian | Archive |
@@ -42,5 +41,11 @@ audience: players
 :::
 
 :::gm-note
-Reveal the five matching records when the archive search is made; reveal the authentic comparison candidates when the selected experiment is prepared. The full export contains both sections, so separate them if distributing in stages. The fixed hidden subject for each OCC record remains in Playing for Keeps, never in this handout. These are recorded identities; seeing a Name does not automatically restore a relationship. This page owns the printable catalog rows formerly repeated in the encounter and Institute event.
+**Before distributing the authentic comparison catalog:** Replace **`[RECORDED NAME TBD]`** with the PC's forgotten sister's established archival name. **Never identify her as the PC's sister in the player-facing table**; that relationship remains something to uncover. If the name has not been established, keep the placeholder on the GM draft and resolve it before handing out the candidate list.
+
+Reveal the **five matching OCC records** during the surface archive search in *The Institute*.
+
+Reveal the **eighteen authentic comparison candidates only after the Incursion triggers lockdown** in *Playing for Keeps*, when emergency comparison becomes necessary; selection of the first OCC record is not a reason to reveal the candidate roster early. Distribute the two sections separately if using printed handouts.
+
+The fixed hidden subject of each OCC record remains in *Playing for Keeps*, never in the player handout. The eighteen rows represent each Age × Role × Provenance combination exactly once, with three authentic Engrams in each sector.
 :::

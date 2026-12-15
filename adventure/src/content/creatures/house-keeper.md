@@ -42,8 +42,16 @@ provenance:
   - doc: Creatures
     heading: House Keeper Reconstruction — Creature 9
 ---
+### Manifestation
+
+The House Keeper manifests **when the Party submits an incorrect arrangement** through the Hearth's chalk slate. Use the Source and Ward rules in :ref[Witness Me]{#encounter.witness-me}.
+
+The slate provides the only numerical feedback: it writes **STOP** once for each incorrect or missing historical relationship (**one to five times**). This count does **not** modify the Keeper's Class or reveal which placements are wrong. A correct submission Restores Context without summoning the hostile Keeper.
 
 ### Custodial, Not Hostile
+
+**Silent until Restored:** While manifested as a hostile Veiled, the House Keeper **never speaks**, answers questions, gives verbal commands, or communicates intelligible words. Its intentions are conveyed through posture, gesture, and behavior. The **chalk slate**, not the Keeper, provides written responses. The coherent Keeper may speak only after Context is Restored.
+
 The House Keeper does not use ordinary Strikes against creatures merely because they are present.
 
 It begins each manifestation attempting to control the site rather than injure intruders:
@@ -53,7 +61,7 @@ It begins each manifestation attempting to control the site rather than injure i
 - confiscate evidence;
 - prevent further handling.
 
-The House Keeper may use **Keeper's Staff** offensively against a creature that has attacked or damaged it, deliberately interfered with its custody of evidence, or otherwise escalated the confrontation.
+The House Keeper may use **Keeper's Staff** offensively against a creature that has attacked or damaged it, deliberately interfered with its custody of evidence, or otherwise escalated the confrontation. Its **Leave It Alone** reaction is a specific exception, triggered by manipulation within its reach as described below.
 
 It never attacks a dying or unconscious creature and does not pursue fleeing creatures merely to deal damage.
 
@@ -103,26 +111,26 @@ Shut the Doors never creates, destroys, rerolls, or changes an established maze 
 An unresolved threshold remains unresolved after it reopens.
 
 ### Tactical Priority
-The House Keeper should feel like a furious custodian rather than a conventional predator.
+The House Keeper should feel like a furious, **silent** custodian rather than a conventional predator.
 
 A useful priority is:
 
 1. **Shut the Doors** when doing so isolates intruders or divides people already spread through the maze.
 2. **Secure the Evidence** whenever a desirable movable object is available.
-3. Use **Keeper's Staff** proactively only after a creature has escalated the confrontation.
+3. Use **Keeper's Staff** proactively only after a creature has escalated the confrontation. Apply **Leave It Alone** normally when its trigger occurs.
 4. Remain near the Hearth and the gathered evidence rather than chasing isolated PCs through the maze.
+
+Describe its intent through its actions: a hand raised to bar a door, a silent insistence on surrendering an object, or possessions arranged into neat rows. **Do not give it dialogue** before Restoration.
 
 The encounter cost of a wrong answer is lost time, separation, confiscated gear, and a short Veiled fight—not another boss-length damage race.
 
 ### Dispersal
 At 0 HP, the House Keeper Disperses normally.
 
-Because the slate immediately rejects the failed Context assertion when the Incursion manifests, that rejected arrangement is no longer a valid Reconstruction Condition after Dispersal.
+The incorrect Context assertion was rejected when the Incursion manifested. It is **not** an ongoing Reconstruction Condition after Dispersal; the House Keeper does **not** return merely because time passes.
 
-The Ward disappears normally.
-
-The slate clears its **STOP** state and can later accept another Set the Hearth attempt.
+The Ward disappears normally. The slate clears its **one-to-five STOP messages** and can later accept another Set the Hearth attempt. **Only a new incorrect affirmative submission** summons another House Keeper.
 
 ---
 
-After Context is Restored, use the coherent Keeper and aftermath in :ref[Witness Me]{#encounter.witness-me}; this hostile profile no longer applies.
+After Context is Restored, use the coherent Keeper and aftermath in :ref[Witness Me]{#encounter.witness-me}; this hostile profile no longer applies, and the Keeper **may finally speak**.

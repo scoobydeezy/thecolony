@@ -43,167 +43,189 @@ provenance:
   - doc: Creatures
     heading: Corrupted Engram Occlusion — Creature 14
 ---
+## Quick Reference
 
-### Baseline Form — The Almost-Person
-The Occlusion is an absolute-black, vaguely humanoid void without a stable face, age, costume, or consistent anatomy. Its arms lengthen, fold inward, or disappear; its head can settle in the wrong place; a hand may exist only for the instant of a Strike or Grapple. This is the visual consequence of a corrupted Engram recording an earlier **false** Veiled self-model rather than the original person's Memory directly. It is still mechanically an **Echo / Pattern**, not a new Composite or Form Resonance.
+The Occlusion is a **Class II Veiled Echo / Pattern**: an almost-human black silhouette reconstructed from a corrupted Engram's *false first-person memory*. It is a **deterministic pursuer**, not an investigator or a tactical mastermind. Its attacks pressure Darkwing while the Vault's terminals provide the only reliable identity clues.
 
-This instability is **presentation, not a concealment rule**: it does not give the Occlusion free Hide, invisibility, extra reach, a concealed condition, new senses, or a bonus to attacks. Use its listed statistics and ordinary perception rules.
+| At a glance | Run it this way |
+|---|---|
+| **Destination** | Active comparison terminal → Validated Engram terminal → nearest reachable living creature. |
+| **Movement** | **Stalk ◆◆:** up to **two OPEN corridor sections** by shortest route, regardless of mapped corridor length. |
+| **On contact** | Entering an occupied sector triggers its occupants' **Emergency Egress** before Stalk continues. If anyone remains, Stalk stops. |
+| **At the terminal** | **Compare Engram ◆:** one **Smash per incorrect trait**; **0 Smashes = Validated**. |
+| **Combat** | Use the remaining actions for grab, fear, disorientation, or false Memory; don't deviate from its pursuit priorities to optimize attacks. |
+| **Visibility** | Track secretly on the GM Vault board when unobserved. There is **no automatic telemetry**. |
+| **At 0 HP** | **Disperse**, then use the Source's normal Class II Stabilization Window (**Threshold 12**). Damage does not solve the identity puzzle. |
 
-### Candidate-Imposed Form — Non-Diagnostic
-When **Load Engram** or a successful **Hot-Load Engram** finishes, the active candidate supplies a temporary appearance to the Occlusion. Describe only the **loaded candidate's** publicly known outward impression or memory habits: for example a child-sized posture, the rigid bearing of an Order recruit, or a domestic routine from a civilian record. The body remains pure black and unstable; these are hints about the **chosen candidate**, not the hidden authentic subject.
+### On Its Turn
 
-- A Form change is witnessed only if the Occlusion is already perceptible to a PC through ordinary senses. It does **not** locate the hidden stalker, create Vault telemetry, or reveal it through walls.
-- All candidate loads create an equally plausible imposed Form regardless of whether the candidate matches **0, 1, 2, or 3** indexed traits. No facial likeness, speech, tics, source-based priorities, or anatomical stability may reveal the hidden Age / Role / Provenance or which traits match.
-- At **Compare Engram**, each incorrect trait still produces **exactly one Smash**. After a nonzero-Smash comparison, the imposed Form collapses completely back into the formless baseline. The violence or duration of that collapse is **not** a second diagnostic measure.
-- At **3 / 3**, no Smash occurs. The candidate Form becomes briefly stable and remains the creature's outward impression until it Disperses; its underlying false self-model remains hostile and **Memory is not yet Restored**. A subsequent reconstruction may again be formless; Validated Memory and Recognition Priority persist as normal.
-- Imposed Form has **no effect** on creature statistics, condition abilities, Stalk routing, source topology, comparison math, or Recognition Priority.
+1. **Choose a Recognition target** using the priority table below; consider only reachable targets.
+2. If it is not in the target's sector, **Stalk ◆◆** along the shortest OPEN route. Resolve each entered sector and any **Emergency Egress** before continuing.
+3. If it reaches the active comparison terminal, **Compare Engram ◆**.
+4. Spend any remaining actions against creatures it can reach or perceive, using the combat preferences below.
 
-### Non-Diagnostic Reconstruction
-The Occlusion's visible Form does not reliably reveal the hidden subject's **Age, Role, or Provenance**.
+**Never alter a pursuit route, visible Form, or Smash result to hint at the hidden subject.** All three identity traits are learned through comparison, not monster behavior.
 
-The silhouette may reproduce gestures, posture, speech fragments, or remembered habits, but it remains too incomplete to classify any of the three comparison traits by sight or ordinary Recall Knowledge. Checks can identify it as a Veiled Echo, recognize EGRESS/Occlusion phenomena, or interpret ordinary tactical information; they do **not** reveal the hidden Mastermind profile.
-
-Before a 3/3 comparison, the Occlusion's target selection is also deliberately non-diagnostic. It does not hunt Vara because it is secretly Marek, the compass because it is secretly Vara, or any other subject-specific Recognition that would leak the answer.
-
-### Hidden Position
-When no PC can currently observe the Occlusion, remove its token from the player board and track its sector on the GM copy of the Vault diagram.
-
-Reveal its position whenever it enters or occupies a sector containing a PC or otherwise becomes directly perceptible through ordinary Pathfinder senses. Once no PC can perceive it again, return to hidden tracking.
-
-The Vault provides **no automatic continuous route telemetry**. Players infer position from known movement rules, corridor state, visible encounters, ordinary senses, and any fiction that genuinely exposes its passage.
+## Recognition and Movement
 
 ### Recognition Priority
-Whenever the Occlusion needs a destination, use the highest reachable priority below:
 
-1. the **active comparison terminal**;
-2. after a 3/3 result, the **Validated Engram's terminal** while the authentic Engram remains mounted there;
-3. otherwise, the **nearest reachable living creature** by open-corridor distance.
+Choose the **highest reachable** destination:
 
-If several living creatures are tied, choose the tied creature whose sector is earliest in **A → B → C → D → E → F** order. If several creatures occupy that sector, choose the nearest by ordinary mapped distance; resolve any remaining tie by a fixed predeclared token order.
+| Priority | Destination |
+|---|---|
+| **1** | The **active comparison terminal**. |
+| **2** | After a 3/3 comparison, the **Validated Engram's terminal**, while the authentic Engram remains mounted. |
+| **3** | Otherwise, the **nearest reachable living creature**, measured by OPEN-corridor distance. |
 
-If no Recognition target is reachable through OPEN corridors, the Occlusion remains in its current node rather than selecting a tactically convenient substitute.
+**Ties between living creatures:** prefer the earliest occupied sector in **A → B → C → D → E → F** order; then the creature nearest by ordinary mapped distance; then a fixed, predeclared token order. If no target is reachable, remain in the current Vault node. Never select a more convenient substitute for tactical reasons.
 
-### Stalk ◆◆
-**MOVE**
+### Hidden Position
 
-The Occlusion moves through up to **two currently OPEN corridor sections** toward its current Recognition target.
+- Track its **sector on the GM Vault board** whenever no PC can perceive it. Remove its token from the player board.
+- Reveal its position when it enters or occupies a PC's sector, or otherwise becomes perceptible through **ordinary Pathfinder senses**. Hide it again when nobody can perceive it.
+- **No continuous route telemetry:** Darkwing tracks it using sight, sound, exposed passage, corridor states, and the predictable movement procedure.
 
-Stalk uses Vault topology rather than the creature's ordinary Speed. Each traversed connection between two Vault nodes counts as one corridor section regardless of the corridor's literal mapped length.
+### Stalk ◆◆ — MOVE
 
-The Occlusion always follows a shortest legal route.
+Move through up to **two currently OPEN corridor sections** toward the Recognition target. One connection between Vault nodes counts as one section, independent of its length on the map. Use a **shortest legal route**.
 
-**Tie-breaking:**
-- from an outer sector, if multiple first steps are tied, use the eligible corridor with the **lowest local corridor number**;
-- from the Core, if multiple spokes are tied, use **A → B → C → D → E → F** order.
+**Route ties:** from an outer sector, take the eligible corridor with the **lowest local corridor number**; from the Core, choose the earliest sector **A → B → C → D → E → F**.
 
-Resolve each corridor section separately.
+Resolve **each section separately**:
 
-Whenever the Occlusion **enters** a sector containing one or more living creatures, each such creature immediately resolves **Emergency Egress** before Stalk continues.
+1. On entering a sector occupied by living creatures, **each occupant resolves Emergency Egress immediately** (per the encounter's rule).
+2. If **everyone leaves**, continue Stalk if another section remains.
+3. If **anyone remains**, end Stalk and place the Occlusion in a legal space adjacent to a remaining creature if possible.
 
-If every creature leaves successfully, the Occlusion can continue the remaining portion of Stalk.
+PCs still move using **ordinary PF2e movement** on the physical map. The corridor-section abstraction applies only to Stalk.
 
-If one or more creatures remain in the sector after Emergency Egress resolves, **Stalk ends immediately**. Place the Occlusion in a legal space adjacent to one remaining creature if possible.
+## Visible Form — Not an Identity Clue
 
-### Hold Still ◆
-**ATTACK**
+### Baseline: The Almost-Person
 
-The Occlusion assembles a grasping hand long enough to make one **Occluded Hand** Strike against a creature within reach. This Strike counts toward the normal multiple attack penalty.
+An absolute-black, vaguely humanoid void without a stable face, age, clothing, or anatomy. Arms stretch and fold into nothing; a hand exists just long enough to Strike or Grab. Its instability comes from a recording of an earlier **false Veiled self-model**, not from the original person's direct Memory.
 
-- **Hit:** In addition to Strike damage, the target becomes **grabbed** until the end of the Occlusion's next turn, until it Escapes, or until it is no longer within the Occlusion's reach, whichever comes first. The **Escape DC is 38** (the Occlusion's Athletics DC). It can maintain up to two creatures grabbed by this ability at a time; making a new grab beyond that limit immediately releases a previously held target of the Occlusion's choice.
-- **Miss:** No grab. Resolve the Strike normally.
+This is **visual presentation only**: no free Hide, invisibility, additional reach, concealed condition, senses, or attack bonus. The Occlusion remains mechanically **Echo / Pattern**, never Composite / Form Resonance.
 
-This is an encounter-specific on-hit grab, not a free extra attack or a change to the listed Occluded Hand Strike. While grabbed, a target remains able to use its own normal PF2e Escape attempts. On **Dispersal**, all grabs end.
+### Candidate-Imposed Form
 
-### You Don't Recognize Me ◆
-**MENTAL, CONCENTRATE, ILLUSION**
+When **Load Engram** or successful **Hot-Load Engram** finishes, the selected authentic candidate imposes a temporary outward impression on the Occlusion: perhaps a child's posture, an Order recruit's rigid bearing, or a civilian's familiar working motion. It remains pure black and unstable.
 
-**Target:** One creature within 30 feet that can perceive the Occlusion.
+| Comparison outcome | What the observers can see |
+|---|---|
+| **Candidate loaded** | A Form based on the **selected candidate's known appearance or habits**, regardless of whether **0, 1, 2, or 3** traits match. |
+| **1–3 Smashes** | The imposed Form falls apart, returning to the baseline silhouette. How violently or slowly it falls apart supplies **no additional clue**. |
+| **3 / 3 (0 Smashes)** | The candidate's Form holds as its outward appearance **until Dispersal**. It remains hostile; Memory is **not** yet Restored. |
 
-The Occlusion briefly resembles someone the target nearly remembers, then becomes visually impossible to reconcile. The target attempts a **DC 34 Will save**.
+**Evidence safeguards:**
 
-- **Critical Success / Success:** Unaffected.
-- **Failure:** **dazzled** until the end of its next turn.
-- **Critical Failure:** **dazzled** and **off-guard** until the end of its next turn.
+- A Form change is visible **only if a PC can already perceive the Occlusion**. It never reveals the hidden stalker's location through walls or creates telemetry.
+- Loaded Forms are **equally plausible at every match count**. No voice, face, tic, gesture, anatomical stability, or source-related pursuit may disclose the hidden subject's **Age, Role, Provenance**, or which traits matched.
+- Candidate Form never changes statistics, attacks, conditions, routing, comparison math, Source topology, or Recognition Priority.
+- Checks can identify the creature as a Veiled Echo or interpret tactical evidence, **not** reveal its hidden Mastermind profile.
+- Before validation, it does not pursue Vara, Marek, a compass, or any other relationship-specific target because of the hidden answer. After reconstruction, it may again be formless; **Validated** status and Recognition Priority persist.
 
-This presents no truthful subject-specific Memory and cannot reveal the hidden comparison profile.
+## Comparison — The Only Identity Test
 
-### That's Not What Happened ◆◆
-**MENTAL, CONCENTRATE**
+### Compare Engram ◆ — CONCENTRATE
 
-**Target:** One creature within 30 feet.
+**Requirement:** The Occlusion is in the sector with the **active comparison terminal**.
 
-The Occlusion forces an authentic first-person recollection of its own **false** reconstruction into the target's perceptions. The target attempts a **DC 34 basic Will save** against **6d8 mental damage**, with the following additional effects:
+Compare the active authentic candidate with the fixed hidden profile in three fields:
 
-- **Critical Success / Success:** No additional condition beyond the basic-save damage result.
-- **Failure:** **stupefied 1** until the end of its next turn.
-- **Critical Failure:** **stupefied 2** until the end of its next turn.
+| Trait | Possible values |
+|---|---|
+| **Subject Age** | Child / Adult |
+| **Subject Role** | Civilian / Keeper / Order |
+| **Engram Provenance** | Short-Term / Long-Term / Archive |
 
-### Get Away From Me! ◆◆
-**MENTAL, EMOTION, FEAR, CONCENTRATE**
+| Matching traits | Smashes | Result |
+|---:|---:|---|
+| **3 / 3** | **0** | **Validate** the candidate. |
+| **2 / 3** | **1** | One incorrect field. |
+| **1 / 3** | **2** | Two incorrect fields. |
+| **0 / 3** | **3** | Three incorrect fields. |
 
-**Frequency:** Once, then recharges after **1d4 of the Occlusion's turns**. Roll this die immediately after use and count the Occlusion's subsequent turns; it can use the ability again on the turn after the stated number of its turns have passed. Reconstruction resets the cooldown.
+For **each incorrect trait**, resolve **one Smash** using *Playing for Keeps* (including damage to sector Closure Capacity and reseal consequences). After all Smashes, **end the comparison cycle and the sector's Overload**.
 
-The formless body blooms into contradictory almost-person silhouettes. All living creatures other than the Occlusion in a **20-foot emanation** attempt a **DC 34 Will save**.
+At **3 / 3**, mark the candidate **Validated**: it remains mounted at its terminal as a **low-strength Recognition point**, and **Reintegrate Memory** becomes available at the Core. Validation **does not end the fight or Restore Memory**.
 
-- **Critical Success:** Unaffected.
-- **Success:** **frightened 1**.
-- **Failure:** **frightened 2** and **fleeing** until the end of the creature's next turn.
-- **Critical Failure:** **frightened 3** and **fleeing** until the end of the creature's next turn.
+**The Smash count is exact.** Never distort it because of a check, condition, creature damage, or GM judgment.
 
-The Occlusion is the source of fleeing. Apply normal PF2e fleeing: a fleeing character uses its available actions to escape the source as expeditiously as possible, using actual OPEN routes or ordinary actions to open usable exits if needed. Fleeing gives no free movement, corridor bypass, automatic terminal operation, special permission, or override of the Vault's AND-gate rules. Normal **frightened** recovery still applies; ending fleeing does not automatically remove frightened.
+## Combat Abilities
+
+| Ability | Cost | Range / save | Main effect |
+|---|---|---|---|
+| **Hold Still** | ◆ | Occluded Hand Strike; Escape **DC 38** | Strike damage and **grabbed** on hit. |
+| **You Don't Recognize Me** | ◆ | 30 ft; **DC 34 Will** | **Dazzled**, possibly **off-guard**. |
+| **That's Not What Happened** | ◆◆ | 30 ft; **DC 34 basic Will** | **6d8 mental**, possibly **stupefied**. |
+| **Get Away From Me!** | ◆◆ | 20-ft emanation; **DC 34 Will** | **Frightened**, possibly **fleeing**; 1d4-turn recharge. |
+| **Reactive Strike** | ↻ | Standard reaction | **Emergency Egress** movement does not trigger it. |
+
+### Hold Still ◆ — ATTACK
+
+Assemble a hand and make an **Occluded Hand Strike** within reach (normal MAP applies).
+
+- **Hit:** Normal Strike damage and **grabbed**; **Escape DC 38** (Athletics DC). The grab ends at the end of the Occlusion's next turn, on Escape, or when the target leaves its reach, whichever happens first.
+- **Miss:** No grab; resolve the Strike normally.
+
+Maintain at most **two** grabbed creatures at a time; a further grab immediately releases one previous target of the Occlusion's choice. Targets can Escape normally. **All grabs end on Dispersal.** This ability is an on-hit effect, not a free second attack.
+
+### You Don't Recognize Me ◆ — MENTAL, CONCENTRATE, ILLUSION
+
+**One creature within 30 feet that can perceive the Occlusion** attempts **DC 34 Will** as its silhouette briefly resembles someone nearly remembered.
+
+| Result | Effect |
+|---|---|
+| Critical success / Success | Unaffected. |
+| Failure | **Dazzled** until the end of its next turn. |
+| Critical failure | **Dazzled and off-guard** until the end of its next turn. |
+
+The apparition supplies **no true subject-specific Memory** or hidden-profile information.
+
+### That's Not What Happened ◆◆ — MENTAL, CONCENTRATE
+
+**One creature within 30 feet** attempts a **DC 34 basic Will save** against **6d8 mental damage** from a genuine first-person recollection belonging to the *false* reconstruction.
+
+| Result | Additional effect beyond basic-save damage |
+|---|---|
+| Critical success / Success | None. |
+| Failure | **Stupefied 1** until the end of its next turn. |
+| Critical failure | **Stupefied 2** until the end of its next turn. |
+
+### Get Away From Me! ◆◆ — MENTAL, EMOTION, FEAR, CONCENTRATE
+
+**All living creatures other than the Occlusion in a 20-foot emanation** attempt **DC 34 Will** as contradictory silhouettes erupt from its body.
+
+| Result | Effect |
+|---|---|
+| Critical success | Unaffected. |
+| Success | **Frightened 1**. |
+| Failure | **Frightened 2; fleeing** until the end of the creature's next turn. |
+| Critical failure | **Frightened 3; fleeing** until the end of the creature's next turn. |
+
+**Recharge:** after use, immediately roll **1d4** and count that many of the Occlusion's subsequent turns; reuse is available on the turn **after** that count has elapsed. Reconstruction resets the cooldown.
+
+The Occlusion is the source of fleeing. A fleeing creature must escape using actual OPEN routes or ordinary means of opening them. Fleeing grants **no free movement, bypass, special terminal permissions, or override** of the Vault's corridor AND-gates. Frightened recovers normally; ending fleeing does not end frightened.
 
 ### Reactive Strike ↻
-The Occlusion uses the standard **Reactive Strike** reaction.
 
-Movement granted by **Emergency Egress** does not trigger this reaction.
+Use standard **Reactive Strike**. Movement from **Emergency Egress does not trigger** this reaction.
 
-### Compare Engram ◆
-**CONCENTRATE**
+### Combat Preferences — After Stalk and Compare
 
-**Requirement:** The Occlusion is in the sector containing the active comparison terminal.
+Use the first practical option, without abandoning the Recognition destination:
 
-Compare the active candidate Engram's three indexed traits against the hidden subject's profile:
+1. **Two or more ungrabbed living creatures in range; fear ready:** **Get Away From Me!** to push off interference.
+2. **One creature in melee range:** **Hold Still**; if already holding a viable grab and it has two actions, prefer **That's Not What Happened** against an interfering creature.
+3. **No reachable Strike, but visible creature in range:** **You Don't Recognize Me**.
+4. **Otherwise:** ordinary **Occluded Hand Strike**.
 
-- **Subject Age** — Child / Adult
-- **Subject Role** — Civilian / Keeper / Order
-- **Engram Provenance** — Short-Term / Long-Term / Archive
+Pursuit always outranks damage optimization. No condition, candidate Form, or personal clue changes Stalk targeting or shortest-route movement.
 
-For each mismatched trait, resolve one **Smash**.
+## Dispersal and Reconstruction
 
-| Candidate Match | Smashes |
-|---:|---:|
-| **3 / 3** | **0** |
-| **2 / 3** | **1** |
-| **1 / 3** | **2** |
-| **0 / 3** | **3** |
+At **0 HP**, the Occlusion **Disperses normally**. If the corrupted Engram's Reconstruction Condition remains true, resolve the Source's **Class II Stabilization Window, Threshold 12**. A later reconstruction returns at **full HP** and restores the Source's Ward normally.
 
-After all Smashes resolve, end that comparison cycle and end the sector's Overload.
-
-On a **3 / 3** result, mark the candidate **Validated**. No Smash occurs. The authentic Engram remains mounted at that terminal as a low-strength Recognition point, and the Core's **Reintegrate Memory** function becomes available for that Engram.
-
-The Smash count is exact information. Do not modify it because of checks, conditions, damage, or GM judgment.
-
-### Tactical Priority
-On its turn, the Occlusion normally:
-
-1. determines its current Recognition target;
-2. uses **Stalk** if it is not already in that target's sector;
-3. uses **Compare Engram** if it reaches the active terminal;
-4. otherwise uses remaining actions against creatures it can currently reach or perceive, without abandoning those first three priorities.
-
-**Non-diagnostic combat preference, after Stalk / Compare requirements:**
-- If at least two ungrabbed living creatures are in range and **Get Away From Me!** is available, use it to drive off interference.
-- If one living creature is available for melee contact, use **Hold Still** to seize it. If it already has a viable grab and can spend two actions, prefer **That's Not What Happened** against an interfering target.
-- If it cannot reach a creature for a Strike but can perceive one in range, use **You Don't Recognize Me** to disrupt it.
-- Use the ordinary **Occluded Hand** Strike if no listed option is applicable.
-
-These are deterministic operating preferences, not the choices of a tactical mastermind. Conditions, comparisons, fear, and candidate Forms **never** alter which sector the Occlusion Stalks toward or how it chooses a shortest route. It does not delay a comparison to inflict a condition or select a condition to leak hidden traits.
-
-The Occlusion is not tactically omniscient. Its danger comes from deterministic pursuit, the Vault's topology, and the consequences of sharing a sector with it.
-
-### Normal Dispersal
-At 0 HP the Occlusion **Disperses** normally.
-
-If the Corrupted Engram's Reconstruction Condition remains true, use the Source's normal Class II Stabilization Window at **Threshold 12**. A later reconstruction returns the Occlusion at full HP and restores the Source's Ward normally.
-
-Damage does not alter the Mastermind profile, Smash count, or Closure Capacity. Combat creates breathing room; it does not identify the subject.
+Dispersal releases all grabs and provides time for Darkwing to access the Core; it does **not** alter the hidden subject, comparison results, Smash count, or Closure Capacity. **Combat buys the opening; Reintegrate Memory resolves the Source.**

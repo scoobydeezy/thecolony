@@ -31,413 +31,268 @@ provenance:
   - doc: Encounters
     heading: 7. The Shape of Someone — Cult Route
 ---
+:::gm-note
+**At the table:** The Party's interpretations from *The Thin Place* supply the Shape's Forms. Begin with the seated rite and a Will save for each participant; the lowest result determines the Shape's **first active Form**. Make each correspondence visible. This is an objective raid, not a damage race.
 
-## At the Table
+**Faction spotlight:** Cult of the Unknown. Maelyn and the faithful sincerely believe that each Form reveals part of a single external Unknown. They do not already know the answer.
 
-**Objective:** relinquish projections, then receive the Weight they actually created. **Board:** six selected art stations and Totems, central Face, PC Capture Strength, and active Form Claims. **Threshold:** three Releases flip all projections; the second phase is guided return, not another kill phase.
-
+**Objective:** Release **three** projected Forms, then guide the remaining Weight back into the Face. **Finish:** The Face becomes a truthful Anchor for the Weight of generations of projection.
+:::
 
 ## Before Play
 
-Prepare twelve distinct Form prompts with matching tokens; use the owning creature's package names and abilities. Select the six used in the rite without changing what the participants said. Do not add powers because a miniature has an extra horn or limb.
+- **Use the selections from *The Thin Place*.** Each participating PC's previously chosen artwork supplies one Form Station and Totem. Preserve their actual interpretation; it makes **one of the card's two Claims Resonant**. Both Claims remain available. If either Claim fits equally, favor mechanical variety. The full gallery has twelve options; only the participating selections enter this rite.
+- **Board:** :ref[Pilgrim's Ritual Floor]{#map.pilgrims-ritual-floor}, **80 × 80 feet** on a 5-foot grid. The Face's **empty frame / ritual locus** occupies the central **15-foot square**; six outer Stations sit roughly **30 feet** from center, each occupying a **15-foot square**. The *physical silver mask* rises from its frame and remains on the Shape throughout the fight; the **center remains the interaction zone** for the Ward, Release, and Receive actions. Leave clear routes and verify sightlines. These dimensions are staging, not a universal Source radius.
+- **Tokens:** PCs; Large Shape marker with **three Form slots** and the physical Face marker attached; **central empty-frame marker**; six outer plinths, artwork cards and matching Totems; one Capture Strength marker per participating PC; Released/active markers; initiative and condition markers.
+- **Card backs and Will saves:** Keep the six chosen artwork cards accessible for the phase transition. Leave room on each participating PC's card to note their **opening Will-save degree** and whether its first-Assumption effect has been used. Do not add abilities based on a miniature's appearance.
 
-### Table Components
+**Optional presentation:** reflective blank mask, sculpted Shape with changeable features, printed ritual floor. See :ref[the ritual-floor brief]{#map.pilgrims-ritual-floor}.
 
-**Required play materials:**
+## How to Run This Encounter
 
-- The :ref[Pilgrim's Ritual Floor]{#map.pilgrims-ritual-floor} on a 5-foot grid (80 × 80 feet), with the station zones marked.
-- PC tokens; a Large marker for the Shape, with a three-slot Form display beside it.
-- Seven single-square plinth markers (six outer, one central for the Face) and a Face marker; a plain mask card works.
-- The six station cards selected at the Thin Place (blank backs, flipped together at the authored transition) and six matching Totems.
-- Six Capture Strength markers and an active/Released marker for each Form.
-- Initiative and ordinary condition markers.
+The players already chose artworks in *The Thin Place*. Those choices weren't ritual instructions; they were **unwitting contributions to the Shape**. Run the encounter as a progression from apparently successful revelation to the discovery that the Party has been supplying the features all along.
 
-**Optional presentation:** a reflective blank Face, a sculpted Shape miniature, printed floor art.
+1. **Invite them to sit.** Like the pilgrim in the demonstration, the PCs settle before the blank silver mask. Each participant makes a Will save. The lowest total determines which artwork the Shape approaches **first**; the degree of each participant's save affects that artwork's **first Assumption** if and when it happens.
+2. **Let something emerge.** Void-black wisps assemble around the mask, which rises from its frame and stays fixed where the creature's face should be. The rest of the Shape is less coherent than other Veiled: an unfinished silhouette waiting for an anatomy. It crosses to the lowest roller's artwork and **Assumes that Form immediately**. Show the exact feature the player noticed. This is the opening demonstration of its power, not a conventional extra monster turn.
+3. **The Shape seeks more Forms.** Each artwork now has a matching outer Station and Totem. The Shape tries to occupy Stations and gain the abilities the Party projected. Its features change with the Stations it controls. The players can physically interrupt a Form by **taking that Station's Totem**.
+4. **Darkwing fights over the space, not the HP bar.** PCs combine their Capture Strength to hold Stations. Controlling **two Available Stations** opens the Warded center. A carrier brings a taken Totem to that center and **Releases** it, admitting that the feature came from an observer rather than a single external Someone. Released Forms cannot return. Reducing the Shape to 0 HP merely buys a round before it reconstructs.
+5. **The third Release overturns the premise.** Flip **all six** artworks to their blank backs. Every assumed feature disappears, leaving the mobile, mask-wearing **Formless Shape**: genuine Weight without the supposed universal person behind the Cult's images.
+6. **Guide the Weight home.** Blank Stations still matter: hold two to open the center. The Formless Shape no longer fights; it follows the greatest concentration of PC attention. Darkwing draws it into the central ritual locus, then a PC who has Released a Form **Receives the Unknown**. The Weight returns to the Face as the true record of generations of *imagining*, not an actual individual the art depicted.
 
-For a first tabletop layout, use an 80-foot square with the Face at its center. Place the six outer station centers roughly 30 feet from it, distributed evenly around the room. Mark each station's control zone as a 15-foot square and preserve open routes between them. The central interaction zone is a 15-foot square around the Face. These are authored staging dimensions, not a universal Source radius; check bases, movement and sightlines before play. The :ref[ritual-floor map brief]{#map.pilgrims-ritual-floor} records the drawing specification.
+**What to emphasize aloud:** every Form looks recognizably like someone's earlier artwork; **Taking** makes that feature vanish; **Releasing** means it can never return. Maelyn begins delighted and curious, then has to witness the meaning of her own rite change. **Do not have her explain the answer.**
 
-## The Shape Takes Form
+**The center is not a second mask.** The actual silver Face is worn by the moving Shape for the entire encounter. Its empty frame marks the fixed **ritual locus** where projected Forms are relinquished and the remaining Weight is received. The Face's Ward still governs this central zone. The Party need not touch or chase the moving mask to use a Release action.
 
-:::read-aloud
-The first feature is recognizable because one of you just described it. Another joins it at the wrong angle. The blank face at the center has not changed, but the thing gathering around it has begun to look like the words spoken in this room.
+## Opening — The Shape Takes Form
+
+Darkwing has seen the Cult's peaceful demonstration and accepted its invitation. **Do not repeat the introduction or choose artworks again.** Begin with the PCs seated in front of the Face, outside the central 15-foot Ward zone; let players position their own tokens around the frame before initiative.
+
+:::secret
+The Face began as a mundane contemplative mask. Generations of attention supplied genuine mnemonic Weight: the accumulated memory of being imagined, feared, hoped for, and interpreted. Its Composite is **not** a hidden, singular Forgotten person. The Cult mistakes its own projections for revelations of one external Unknown.
 :::
 
-Name each visible correspondence when it appears. Maelyn initially treats disagreement as partial revelation: **“Wait. Let us see what it is showing us.”** If that fails under observation, let her watch rather than instantly supply the answer. Tarn, if present, moves guests out of dangerous approaches: **“Mind your feet. Wiv me. That's it.”** To Maelyn he uses her name quietly, then asks **“Want a hand?”** while indicating the clear route. He can offer protection without ordering her away from her own decision. He is not an extra Capture Strength source unless the encounter expressly provides one.
+### 1. The Seated Rite
 
-At each Release, use the player's actual interpretation: the wings, reach, or protection they supplied falls away. After the third, turn all six cards to their blank backs. Pause long enough to make the absence readable, then show the remaining Weight following concentration under the existing procedure. Do not announce another enemy health bar or call it the Forgotten person beneath the mask.
+:::read-aloud
+Maelyn invites you to take your places before the silver mask, as the pilgrim did during the demonstration. Chairs and cushions form a loose semicircle in the grass. The work of the artisan court continues beyond the pavilion, but the people nearest you grow quiet.
 
-**Record:** interpretations, Released Forms, individual Capture Strength, current station control, and the actual destination of the remaining Weight. After resolution, Maelyn can hold a blank card for a moment: **“I thought I was listening.”** That admission does not resolve her later difficulty letting guests leave. Record the Face's custody and terms separately from gratitude.
+The featureless mask sits in its plain wooden frame.
 
-If Tarn is there for that admission, let him stay beside her without finding a lesson to teach. **“Don't have to say anyfin' yet.”** He can gather the abandoned cups while she collects herself. His tenderness does not erase what happened or require her to accept his comfort.
+**MAELYN:** “There is nothing you need to say. Only give it your attention. Let it show you what it wishes.”
+
+For a time, all you hear is the wind passing beneath the pavilion roof.
+:::
+
+**Roll now — DC 35 Will save for each participating PC.** This is an encounter-specific opening roll, **not** the Face's Mnemonic Backlash (no damage and no Backlash reflection). Record the **total** and **degree of success** beside that PC's previously selected artwork. An observer who declines the rite is not forced to roll or given a Form Station.
+
+| Will save | First time **that PC's Form** is Assumed |
+|---|---|
+| **Critical success** | Its **automatic Resonant Expression** does not fire on this first Assumption. The Shape still gains **both Claims**, and the marked Claim remains Resonant for ordinary use while active. |
+| **Success / failure** | **No special modifier.** Resolve Resonant Expression normally. |
+| **Critical failure** | **Both Claims activate for free** on this first Assumption: immediately use each Claim with an action cost once, using the Resonant version for the marked Claim and the base version for the other. Passive effects become active; reactions still require their normal triggers. Resolve any explicit on-capture effects. |
+
+These modifiers apply **once per selected artwork**, on its first Assumption only—even if that happens later in the battle. They neither alter its permanent Claims nor affect later Assumptions. For a Claim that has no activatable action, do not invent a free Strike or invent a trigger; its passive/reactive rules simply apply normally. If an action Claim has no legal target, its free use is lost rather than saved for later.
+
+**Opening Form:** Select the artwork belonging to the participating PC with the **lowest Will-save total**. This Station is where the Shape goes first.
+
+### 2. A Face Without a Body
+
+:::read-aloud
+Thin, void-black wisps begin to gather at the edges of the mask. They curl around the frame, searching for one another, until a darkness deeper than the pavilion's shadows hangs in front of you.
+
+The mask lifts from its stand.
+
+For a moment it floats alone. Then the darkness gathers behind it—forms that stretch, divide, and lose their edges again. This silhouette seems reluctant to settle, its outline continuing to undulate and shift, as though something were trying to remember what a person is supposed to look like.
+
+The silver mask remains perfectly smooth, worn where the thing's face ought to be.
+
+It seems to look beyond you, to the artwork surrounding the pavilion.
+:::
+
+**Point to the lowest roller's selected artwork.** Let the players recognize it. The Shape drifts across the floor toward that Station; this is a **scripted opening movement before normal turns**, not an extra Stride or a tactical choice. Place its Large marker in that Station, with the mask attached, and begin the encounter.
+
+:::read-aloud
+It stops in front of [SELECTED ARTWORK].
+
+The dark outline leans toward it. Something in the figure begins to change—you see [SOME BORROWED FEATURE]. It settles into the blackness as though it had always belonged there.
+
+The mask does not change at all.
+:::
+
+**Name and describe the specific borrowed feature**—antlers, many arms, a doorway-like outline, a third eye, wings, chains, lantern, geometry, stone, water, broken chains, or an enormous hand.
+
+**Opening procedure:** Roll initiative, then immediately **Assume** that Station's Form as a scripted start-of-encounter trigger, applying the saved Will result and the creature's normal Form rules. Mark the result used. This gives the Shape **one active Form** before the first normal turn; it does **not** gain a free full turn. From that point forward, run Station control and Assumptions normally.
+
+Maelyn initially watches with astonished delight: **“Wait. Let us see what it is showing us.”** Let her concern grow only as the borrowed features and the Shape's hostility become unmistakable. Tarn, if present, moves the artisans and guests clear.
 
 # Encounter
 
-## Running the Shape
+## GM Quick Reference
 
-Use :ref[the Shape and twelve Form packages]{#creature.shape-of-someone} and :ref[the Face’s Source profile]{#source.face-of-the-unknown}.
+| Moment | GM procedure |
+|---|---|
+| **Opening** | Seated PCs roll **DC 37 Will**; lowest total chooses the Shape's opening Station. Begin with **one Form Assumed**, resolving that PC's first-Assumption Will modifier. Mask stays on Shape; frame stays at center. |
+| **Start state** | Each PC's **Capture Strength = 1**; Shape = **ceil(P / 2)** (normally **3**); six Stations/Totems are Available. |
+| **On the Shape's turn** | Contest Stations and **Assume** available Forms, using its three slots and the embedded creature rules. Prioritize Totem carriers and Ward control. |
+| **Hold the outer Stations** | Party controls an Available Station with combined Strength **2+**; if the Shape is there, it must also **match or exceed the Shape's Strength**. |
+| **Open the Face** | Hold **two Available Stations simultaneously** to suppress the Ward. Losing either restores the Ward. |
+| **Take Form ◆** | At a controlled Station, take its Totem. The Station becomes unavailable and the Shape loses that Form. **This is not Release.** |
+| **Release Form ◆◆** | Carry a Totem into the open Face zone, relinquish the projection, remove the Form permanently; the releasing PC's Strength becomes **2**. No check. |
+| **Third Release** | Flip **all six** artworks; remove Totems and active Forms. Replace Composite with the **Formless Shape**. |
+| **Formless phase** | Hold **two Blank Stations** to open the Face. At the **end of each round**, the Formless Shape moves toward the strongest nearby concentration of PC Strength. Guide it into the center. |
+| **Receive the Unknown ◆◆** | With Strength **2**, Ward suppressed and Formless Shape at the Face, receive its Weight. No check; encounter ends. |
 
-### Narrative Container
-Pilgrim's Rest surrounds the smooth **Face of the Unknown** with generations of mutually contradictory devotional art. The Cult sincerely believes the Unknown possesses many Forms and that each witness receives only one partial truth.
+**Track:** available/carried/Released Totems; Station control; PC Strength (1 or 2); up to three active Forms; Releases (0–3). Also check off each artwork's **one-time Will modifier** when it is first Assumed. In Phase Two, track the Formless Shape's position instead of Form abilities.
 
-The Face began as a mundane contemplative mask. Generations of repeated ritual attention gradually supplied mnemonic Weight to it until the mask itself became a Source. It now carries the accumulated memory of being imagined: hopes, fears, desires, expectations, and projected Forms repeatedly directed toward the same blank vessel.
+### Embedded References
 
-Darkwing is invited to perform the Cult's rite.
+**Creature and twelve Form packages**
 
-The central inversion is deliberate:
+::embed{#creature.shape-of-someone}
 
-> **In most Veiled encounters, player authorship helps resolve the Incursion. In this encounter, player authorship creates it.**
+**The Face's Source profile, Ward, and Backlash**
 
-### Opening State
-- The **Face of the Unknown** occupies the central zone and is the active Source.
-- Six or more small artworks / illustrated cards are available as ritual prompts.
-- Each participating PC selects one image and answers a prompt such as **“What stands out to you?”** or **“What does this Form reveal?”**
-- Each selected interpretation becomes one **Form Station** around the battlefield and one physical **Form Totem** associated with that station.
-- The Cult believes these are partial revelations of one external being.
-- The Shape initially manifests as a **Composite / Form Resonance** assembled from the Party's projections.
-- Each PC begins with **Capture Strength 1**.
-- The Shape's Capture Strength is **ceil(P / 2)**, where P is the number of participating PCs.
+::embed{#source.face-of-the-unknown}
 
-The exact PF2e statistics, Form packages, card-specific abilities, and Source numbers belong in *the mechanical reference entries linked on this page*.
+The precise Shape statistics, Claim abilities, Assume mechanics, dropped-Totem handling, and Source effects come from :ref[the Shape]{#creature.shape-of-someone} and :ref[the Face]{#source.face-of-the-unknown}.
 
-### Battlefield Grammar
-The encounter is deliberately reducible to visible raid state.
+## Phase One — Take and Release the Forms
 
-**Outer Form Stations**
-- Each selected projection has one outer zone and one matching Totem.
-- A station with its Totem present is **Available**.
-- A Totem being carried is **Carried**.
-- A successfully relinquished Totem is **Released** and cannot return.
+### 1. Control the Stations
 
-**Capture Strength**
-- A PC contributes their current Capture Strength while physically inside an outer zone.
-- A PC starts at **1**.
-- After that PC successfully Releases a Form at the Face, their Capture Strength permanently becomes **2** for the rest of the encounter.
-- An outer zone without the Shape present is controlled by Darkwing when PCs inside it have combined Capture Strength **2 or greater**.
-- If the Shape is present, Darkwing must equal or exceed the Shape's Capture Strength to prevent it from controlling that zone.
+Each Station contains one of the participating PCs' selected artworks and a matching Totem. Its artwork has **one Representation, two Claims, and one Resonant Claim** determined by the player's earlier interpretation.
 
-No per-round attunement or individual control timer is tracked. Position plus current Capture Strength is the state.
+| Station / Totem state | Effect |
+|---|---|
+| **Available** — Totem at Station | Can be controlled by either side; Shape can Assume its Form. Can help suppress the Ward. |
+| **Carried / dropped** — Totem away from Station | Station is unavailable; its Form cannot be Assumed and cannot help suppress the Ward. Dropped Totem stays in its square until recovered. |
+| **Released** — Totem returned to Face | Remove Totem and flip artwork; Form and both Claims can never return this encounter. |
 
-### The Face's Mnemonic Ward
-The central Source begins inside a mnemonic Ward that functions as the encounter's raid gate.
+**Capture Strength** is positional; no attunement timer or control counter.
 
-While Darkwing controls fewer than **two outer Form Stations simultaneously**:
-- the central Face zone is effectively inaccessible;
-- attacking the mask accomplishes nothing useful;
-- entering or directly interacting with the Warded zone triggers the Face's mnemonic Backlash / rejection effect according to the creature implementation.
+- **PCs:** Each begins at **1**; after personally Releasing a Form, their Strength permanently becomes **2** for this encounter.
+- **Shape:** `ceil(P / 2)`, where **P** is the number of participating PCs (**3** for six).
+- **Station without Shape:** Darkwing controls it when PCs inside total **2+** Strength.
+- **Station with Shape:** Darkwing must also **equal or exceed the Shape's Strength** to contest it and prevent the Shape from controlling it. If their total is lower, the Shape controls it.
 
-While Darkwing simultaneously controls **two or more outer Stations**:
-- the central Ward is **suppressed**;
-- the Face zone becomes safely accessible;
-- a carried Form Totem can be brought to the Source and Released.
-
-The Ward therefore has a simple visible condition:
+**The Face's Projected Ward:** Although the **actual mask is worn by the Shape**, the **empty frame at center** marks the Face's ritual locus. With fewer than **two outer Stations** controlled simultaneously by Darkwing, that center rejects entry or direct interaction through the Face's **Backlash**; attacking the moving mask gains nothing useful. With **two or more** Stations controlled, the Ward is suppressed and the center can be entered safely for Release. **No second mask or Source exists.**
 
 > **Hold two hills → the center opens.**
 
-### Phase One — The Shape of Someone
-The Shape moves between outer Stations and attempts to acquire the Forms Darkwing projected into the rite.
+**Tactical reminder:** Removing a Totem makes that Station unavailable **immediately**; recalculate the Ward. Before anyone has Strength 2, holding a third Station gives the Party room to remove a Totem without closing the center.
 
-When the Shape controls an Available Station, it can **Assume** that Station's Form. Place the corresponding Form token or physical marker on the creature. The Shape has a limited number of active Form slots; exact capacity and abilities belong in *the mechanical reference entries linked on this page*.
+### 2. Take a Form ◆
 
-The feature should visibly match the player's earlier interpretation.
+**Requirement:** You are inside an **Available Station controlled by Darkwing**.
 
-A player who said the wings meant freedom sees literal wings appear.
-A player who focused on antlers sees horns become a charge weapon.
-A player who read open arms as protection sees the Composite gain a protective ability.
+Interact to take its Totem:
 
-This correspondence is the encounter's core evidence.
+1. Mark the Totem **Carried** and the Station **unavailable**.
+2. Remove that Form and **both Claims** from the Shape if active; the Shape cannot Assume it while the Totem remains away.
+3. Recalculate Station control and the Ward.
 
-### Player Leverage — Take the Form
-When Darkwing controls an Available outer Station, a PC there can take its physical Totem.
+A dropped Totem stays in its square. If returned to its Station, it is Available again under the creature's recovery rules. **Taking interrupts projection; it does not resolve it.**
 
-Once the Totem leaves the Station:
-- that Station no longer supplies its Form;
-- the Shape immediately loses that Form if currently expressed;
-- the Form cannot be reacquired unless the Totem returns to the Station;
-- the Totem itself becomes the raid objective the carrier must bring to the center.
+### 3. Release a Form ◆◆
 
-Taking a Form is **not** Restoration.
+**Requirements:** You carry an unreleased Totem, are in the **central Face zone**, and the **Ward is suppressed**.
 
-It interrupts the projection.
+The player relinquishes the claim that their chosen artwork depicts a true aspect of one external Someone. Invite their own words, using their original interpretation as evidence. Examples: **“The wings were something I saw.”** / **“We decided those hands meant protection.”** / **“I don't know what you are.”**
 
-### Boss Counterplay
-The Shape's priorities are visible and objective-driven rather than arbitrary:
+- Remove the Totem; mark its artwork **Released** (face-down).
+- Its Form and both Claims are permanently unavailable.
+- The releasing PC's Capture Strength increases to **2**.
+- Increase the Release count. **No check or additional action.**
 
-1. Stop a Totem carrier approaching an open Face.
-2. Break control of one of the two Stations suppressing the Ward.
-3. Recover a dropped Totem and return it to its Station.
-4. Capture an Available Station whose Form improves its current configuration.
-5. Attack convenient threats when no raid objective is more urgent.
-
-This should make the encounter read like a raid rather than an ordinary damage race.
-
-### Release the Form
-A carried Totem can be Released only at the central Face while its Ward is suppressed.
-
-The carrier physically returns the projection to the Source and consciously relinquishes the claim that this interpretation describes an external Someone.
-
-The player states the distinction in their own words, for example:
-
-> **“The wings were something I saw.”**
-
-> **“We decided those hands meant protection.”**
-
-> **“That meaning came from us.”**
-
-> **“I don't know what you are.”**
-
-The exact PF2e action cost belongs in *the mechanical reference entries linked on this page*, but once the raid conditions are satisfied the Release should not require a redundant final truth-check roll. Reaching the Source with the Totem while maintaining the battlefield condition is the practical task that earns the Restoration.
-
-On a successful Release:
-- the Totem becomes permanently **Released**;
-- its Form can never return during this encounter;
-- the releasing PC's Capture Strength becomes **2**.
-
-The encounter therefore becomes progressively easier to coordinate as Darkwing understands it. Players who have relinquished projection become better at holding the ritual topology without being defined by it.
-
-### Revelation
-The required insight should emerge during play rather than be taught by Cult doctrine.
-
-Darkwing can observe:
-- features appearing only after they were described or emphasized;
-- the Shape gaining exactly the qualities associated with specific artworks;
-- removing a Totem removing the corresponding Form;
-- no stable underlying appearance remaining as projections are withdrawn.
-
-The discovery is:
+Show the specific borrowed feature falling away. The discovery is for the players to make, not for Maelyn to explain:
 
 > **The artwork is not depicting the creature. The artwork is building it.**
 
-The Cult initially interprets every change as the Unknown revealing another authentic aspect of itself. They do not possess the answer in advance.
+### The Shape's Tactics
 
-### Phase Transition — Three Releases
-After **three Forms have been Released**, the Party has established enough truthful Form information that reality can no longer defend the assumption that any of the six ritual projections intrinsically belongs to one external being.
+The Shape **begins with one active Form** belonging to the lowest Will roller. Whenever it later gains control of another Available Station, it can **Assume** that Form according to the embedded creature rules. Display up to **three active Form tokens**; each feature and ability should correspond visibly to a player interpretation. Apply any still-unused **first-Assumption Will modifier** as that Form first appears.
 
-The result should be dramatically physical:
+Priorities, in order:
 
-- flip **all six** projection cards / artworks to their blank reverse sides;
-- remove every remaining Form Totem from the outer Stations;
-- remove every active Form token from the Shape;
-- the Composite loses its asserted anatomy and becomes the **Formless Shape**.
+1. Stop a Totem carrier approaching an open Face.
+2. Break control of a Station suppressing the Ward.
+3. Recover a dropped Totem and return it to its Station.
+4. Capture an Available Station with a useful Form.
+5. Attack convenient threats.
 
-This is a real phase transition but a fake-out as a second conventional boss phase.
+This is an objective raid: the Shape tries to **keep the projections**, not simply win a damage race.
 
-Darkwing appears to have uncovered the monster's “true form.”
+## Transition — The Third Release
 
-They have actually proven there was no hidden true creature underneath the projections.
+**Immediately after the third Release** (allow any currently resolving activity to finish):
 
-### Phase Two — The Formless Shape
-The Formless Shape represents the accumulated Weight that remains after the false referent has been removed.
+1. Flip **all six** artwork cards to their **blank backs**, including Forms not individually Released.
+2. Remove every remaining Totem and active Form token.
+3. The Composite loses its claimed anatomy. **The actual silver mask remains visible at its center**; it does **not** Disperse normally.
+4. Replace it with the **Formless Shape**, still carrying the mask.
 
-It is not a Forgotten person.
-
-It is thousands of genuine acts of human reaching stripped of the claim that they describe one Someone.
+Pause for the visual reversal. Darkwing may think it has exposed a monster's true body. **There was no hidden Someone underneath.** The remaining Weight is the real residue of generations of attention and imagination.
 
 > **The projections were false. The projecting was real.**
 
-The Formless Shape should have no normal tactical identity built from the previous Forms. Its phase-two behavior is deterministic and follows Recognition rather than intent.
+## Phase Two — Return the Weight
 
-It moves toward the **strongest concentration of Capture Strength** available to it. Exact movement, tie-breaking, and Backlash implementation belong in *the mechanical reference entries linked on this page*, but the table-facing rule should remain predictable enough that Darkwing can deliberately lure it.
+### Formless Shape
 
-Capture Strength therefore changes meaning without changing rules:
+| Property | Rule |
+|---|---|
+| **Appearance** | Shapeless Weight moving around the same smooth silver mask; the mask remains physically with it. |
+| **Defense / attacks** | **No AC, HP, Strikes, or Claim abilities.** Cannot be damaged or Dispersed by attacks. |
+| **Speed** | **30 feet**. |
+| **Capture Strength** | None. It no longer contests Stations. |
+| **Outer Stations** | All six are now **Blank Stations**, with no Totems or Claims. They can still be controlled using the same PC Strength rules. |
+| **Ward** | Hold **two Blank Stations** simultaneously to suppress it. |
 
-- Phase One: it lets Darkwing contest the Shape's projected Forms.
-- Phase Two: it represents how strongly the remaining Weight recognizes and follows Darkwing's attention.
+### Seek Recognition — End of Each Round
 
-### Returning the Weight
-The six outer Stations remain as **blank zones** after the cards flip.
+The Formless Shape follows the strongest concentration of PC attention rather than making tactical choices:
 
-Darkwing must again control at least **two** of them to suppress the Face's Ward.
+1. For **each PC**, add the Capture Strength of **all PCs within 10 feet of that PC**, including themself.
+2. Target the PC with the **highest local total**.
+3. Break ties by choosing the PC **nearest the Formless Shape**, then **nearest the Face**.
+4. The Formless Shape **Strides up to 30 feet** by the shortest legal route toward that PC.
 
-While those zones are held, the rest of the Party uses its Capture Strength and positioning to draw the Formless Shape into the central Face zone.
+**Raw Weight:** A creature **entering its space** or **starting a turn adjacent to it** is subjected to the Face's Mnemonic Backlash (:stat{#source.face-of-the-unknown key=backlash}), at most **once per turn**.
 
-Once:
-- two blank outer zones are controlled;
-- the Face's Ward is suppressed;
-- the Formless Shape has been guided into the central zone;
+### Receive the Unknown ◆◆
 
-Darkwing can complete the encounter by **Receiving the Unknown**: recognizing that the Weight belongs to generations of people imagining, hoping, fearing, and reaching toward the unknown rather than to one external being supposedly revealed by those projections.
+**Requirements:** (1) Darkwing controls **two Blank Stations**, suppressing the Ward; (2) the Formless Shape is **inside the central Face zone**; and (3) the acting PC has **Capture Strength 2**.
 
-The Weight returns to the Face.
+Acknowledge that this Weight belongs to generations of people projecting hopes, fears, and interpretations—not to a singular external being. **No check required.** The Formless Shape follows its own silver mask into the center and collapses back into it. Return the physical mask marker to its frame: the Face becomes a **Stabilized Anchor for its own Weight**. The encounter ends.
 
-No separate “kill phase” is required.
+## Alternate Outcomes
 
-### Resolution — Source Becomes Anchor
-The Face remains the correct vessel.
+### Benign / No-Fight Mastery
 
-What changes is its meaning.
+If the Party notices **during the seated rite or scripted emergence**, before the first automatic Assumption resolves, that features appear *after* their interpretations and freely relinquishes those projections, honor the insight. Each projected Form relinquished before coherence counts as already Released, and its PC starts at **Capture Strength 2**. At **three** such Releases, the singular Composite never forms; a benign, unstable manifestation remains instead. Do not force combat to preserve a planned encounter.
 
-Before the encounter:
+### If the Party Declines or Does Not Intervene
 
-> **These accumulated Forms are evidence of an external Unknown.**
+The Cult continues its ordinary rites. An unperformed rite is **not** a failed raid and grants no custody or control of the Face. The Cult's unresolved assumption about one external Unknown remains available for *The Open Door* to challenge later.
 
-Afterward:
+## Resolution — Source Becomes Anchor
 
-> **These accumulated Forms are evidence of generations of people imagining and reaching toward the unknown.**
+The Face remains the correct vessel; **the meaning of its Weight changes**.
 
-The same object that produced the Incursion can therefore become the truthful **Anchor** for its own stabilized Weight.
+| Before | After |
+|---|---|
+| These accumulated Forms prove that one external Unknown is revealing itself. | These accumulated Forms record generations of people imagining and reaching toward the unknown. |
 
-Maelyn can entrust the Face to Darkwing as the campaign's reusable Form Keystone.
+Maelyn may entrust the Face to Darkwing as the reusable **Form Keystone**, but gratitude and **custody/permission** are separate decisions. She can hold a blank card and say quietly, **“I thought I was listening.”** This realization does **not** resolve her later struggle to let guests leave. If Tarn is present, he stays beside her: **“Don't have to say anyfin' yet.”** His care does not erase what happened or dictate her response.
 
-### Benign / No-Fight Mastery Path
-The full raid is the expected and desired path, not a punishment for failing a ritual roll.
+**Record for continuity:** who participated, their original words and Resonant Claims, Releases, the Source's stabilized state, any unusual ending, and the Face's actual custody and terms.
 
-However, the opening ritual should expose enough causal information that exceptional play can solve the governing truth before initiative.
-
-Critical observations or unusually strong checks may reveal that a feature appears **after** a participant describes it rather than before.
-
-If Darkwing independently infers that their interpretations are supplying Form and begins relinquishing those projections before the singular Composite coheres, each successfully released projection can begin the encounter already resolved, with that PC already at Capture Strength 2.
-
-If enough projections are relinquished before coherence—normally the same threshold of three—the full Shape never forms. The rite instead produces a benign, unstable manifestation that never mistakes the Party's Forms for one singular person.
-
-This is a mastery reward, not a hidden “correct” pre-combat sequence.
-
-### GM Notes
-
-#### Systems Established
-**Form, Composite reconstruction, Form Resonance, projection as battlefield state, Capture Strength, Source Ward as raid gate, Source → Anchor, supplied mnemonic Weight, Incursions without a singular Forgotten person beneath them, player authorship as both danger and Restoration.**
-
-The exact Face Source block, Shape statistics, Form-slot abilities, card packages, Capture actions, dropped-Totem handling, Formless movement algorithm, and phase-two Backlash belong in *the mechanical reference entries linked on this page*.
-
-### Station and Totem Procedures
-
-#### Encounter Board State
-
-Place the **Face of the Unknown** in a central zone and six selected **Form Stations** around the battlefield. Each Form Station is represented by one artwork card and one matching **Form Totem**.
-
-Each selected artwork has one fixed **Representation** and two mechanical **Claims** from different Claim families. The player's interpretation during the ritual does **not** remove either Claim. Instead, it marks one of the two as **Resonant**: the meaning that participant supplied most strongly to the representation.
-
-If the player's interpretation clearly supports one Claim, mark that Claim Resonant. If either interpretation fits equally well, choose the option that improves encounter balance and mechanical variety.
-
-Only the six selected artwork cards participate in a given encounter, even though twelve are available in the gallery.
-
-#### Capture Strength
-
-Let **P** equal the number of participating PCs.
-
-**The Shape's Capture Strength:** `ceil(P / 2)`.
-
-Each PC begins with **Capture Strength 1**. A PC who successfully **Releases a Form** at the Face permanently increases to **Capture Strength 2** for the remainder of the encounter.
-
-For the usual six-player table:
-
-* The Shape has **Capture Strength 3**.
-* Each PC begins at **Capture Strength 1**.
-* An outer Form Station without the Shape present is controlled by Darkwing when PCs inside it have a combined **Capture Strength of at least 2**.
-* If the Shape is inside the Station, Darkwing must have combined Capture Strength **equal to or greater than the Shape's Capture Strength** to contest it and prevent the Shape from controlling it.
-* If Darkwing's total is lower than the Shape's Capture Strength, the Shape controls the Station.
-
-A Station whose Totem is being carried or has been Released is not **Available** and cannot be controlled or used to suppress the Face's Ward during Phase One.
-
-#### Form Totems
-
-Each Available Form Station contains one matching **Form Totem**.
-
-**Take Form ◆**  
-**Requirement:** Darkwing controls the Station containing the Totem.  
-A creature in the Station Interacts to pick up its Form Totem.
-
-When a Totem is taken:
-
-* its Station becomes unavailable;
-* that Station no longer contributes to suppressing the Face's Ward;
-* the Shape immediately loses the corresponding active **Form**, including both of that Form's Claims;
-* the Shape cannot Assume that Form while the Totem is carried.
-
-A carried Totem is a held object for encounter purposes. If its carrier drops it, the Totem remains in that square until picked up or reclaimed.
-
-The Projected Ward and Backlash belong to :ref[the Face]{#source.face-of-the-unknown}.
-
-#### Release Form ◆◆
-
-**Requirements:** You are carrying an unreleased Form Totem; you are inside the Face's central zone; the Projected Ward is suppressed.
-
-You relinquish the projection's claim to describe the Unknown and return the accumulated Form to the Face as acknowledged projection rather than revelation.
-
-* The Totem is **Released** and removed from play.
-* Its artwork is flipped face-down or otherwise visibly marked as Released.
-* The Shape immediately loses that Form, including both Claims, if it somehow still possesses it.
-* That Form can never be Assumed again during the encounter.
-* Your Capture Strength permanently increases from **1 to 2** for the remainder of the encounter.
-
-No check is required. Reaching the Face with the Totem while maintaining the raid state is the mechanical test.
-
-### Running the Formless Transition
-
-#### Phase Transition — Three Released Forms
-
-Immediately after the **third Form Totem is Released**:
-
-1. End the Shape's current action or activity after it resolves.
-2. Flip **all six active artwork cards** face-down, including Forms that were not individually Released.
-3. All remaining Form Totems become inert and are removed from play.
-4. Remove every active Form token from the Shape.
-5. The Shape does **not** Disperse normally.
-6. Replace it with the **Formless Shape**.
-
-The first three Releases establish the governing truth strongly enough that reality can no longer justify any of the projected Forms, not merely the three individually returned to the Face.
-
----
-
-### Formless Shape — Phase Two
-
-The Formless Shape is not a second damage boss. It is the accumulated Weight remaining after the asserted external Form has been disproven.
-
-It has **no AC, HP, Strikes, or Claim abilities** and cannot be damaged or Dispersed by attacks.
-
-**Speed** 30 feet  
-**Capture Strength** none; it no longer contests Form Stations
-
-#### Blank Stations
-
-After the phase transition, all six outer Stations become **Blank Stations**. They no longer contain Totems or Claims, but they can still be controlled using the same Capture Strength rules.
-
-Darkwing must control at least **two Blank Stations** simultaneously to suppress the Face's Projected Ward during Phase Two.
-
-#### Seek Recognition
-
-At the **end of each round**, determine the strongest concentration of Darkwing Recognition:
-
-1. For each PC, total the Capture Strength of all PCs within 10 feet of that PC, including that PC.
-2. Identify the PC whose local total is highest.
-3. Ties go to the tied PC nearest the Formless Shape.
-4. If still tied, use the tied PC nearest the Face.
-
-The Formless Shape then Strides up to its Speed by the shortest legal route toward that PC.
-
-It is not choosing tactically. It follows the strongest available concentration of Recognition.
-
-#### Raw Weight
-
-A creature that enters the Formless Shape's space or begins its turn adjacent to it is subjected to the Face's Mnemonic Backlash (:stat{#source.face-of-the-unknown key=backlash}). A creature can be affected by Raw Weight only once per turn.
-
-#### Receive the Unknown ◆◆
-
-**Requirements:**
-
-* the Face's Projected Ward is suppressed by control of at least two Blank Stations;
-* the Formless Shape is inside the Face's central zone;
-* you have Capture Strength 2.
-
-You acknowledge the remaining Weight as generations of projection, attention, hope, fear, and interpretation rather than evidence of one external person.
-
-No check is required.
-
-The Formless Shape collapses into the Face. The encounter ends. The Face becomes a **Stabilized Anchor for its own Weight** rather than an unresolved Source reconstructing an imagined Someone.
-
-## If the Party Does Not Intervene
-
-The Cult continues its ordinary rites. Do not count an unperformed rite as a failed raid or award control of the Face. Their unresolved belief in receiving an external Someone carries into The Open Door; that later encounter must supply its own necessary evidence.
+### GM Design Notes
 
 :::design
-## GM Notes
-
-### Shape of Someone — Tuning Notes
-
-* The Shape is intentionally **durable rather than maximally accurate or damaging**. Increase HP before increasing AC if six level-12 PCs can burn through it too easily.
-* **390 HP** is the first-pass target. A likely first tuning increase is **430 HP** if Projected Reconstruction is occurring too often or too cheaply.
-* The base chassis is deliberately plain. Most tactical identity should come from the current **three-Form build**, which grants six available Claims and three Resonant emphases.
-* Claim combinations are not expected to be uniformly balanced. Some combinations should be exceptionally strong, while others can be situational or absurd. The encounter is balanced as a whole through objective pressure, not by making every authored Shape equally optimized.
-* The Face's **Source Level, Class, and exact Backlash** should be finalized after the raid loop is playtested. Do not derive them automatically from Creature 16.
-The Face’s missing Source values are supplied in its owning entry.
+- The Shape is **durable, not maximally accurate or damaging**. Its plain chassis gains tactical identity from up to **three active Forms** (six Claims, three Resonant emphases). Uneven or absurd Claim combinations are intentional.
+- First-pass **390 HP**; consider **430 HP** if Projected Reconstruction proves too frequent or too inexpensive in testing. Increase HP before AC for a six-PC level-12 party.
+- The Face's Source Level, Class, and precise Backlash belong to :ref[its owning Source entry]{#source.face-of-the-unknown}; do not infer them from Creature 16.
+- **Opening variation:** DC 37 Will is an encounter-specific first-Assumption modifier; it does not deal Backlash. A critical failure can be dramatic when both Claims have active uses, but passive/reaction combinations never invent off-trigger actions.
+- **Lessons:** Form Resonance; projections as battlefield state; Capture Strength; Source Ward; Source → Anchor; authentic Weight without a singular Forgotten person; authorship as both danger and release.
 :::

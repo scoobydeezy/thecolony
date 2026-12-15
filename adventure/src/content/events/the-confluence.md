@@ -38,12 +38,23 @@ provenance:
   - doc: Campaign Outline
     heading: Session 8 — The Confluence
 ---
+:::gm-note
+**At the table:** *The Confluence* is Act II's climax. The factions' partial answers move from investigation into action and collide around the person or Asset under greatest pressure. Show those operations in motion rather than a debate, and give time to what the Party does inside them.
+
+**Entering question:** *When every faction acts on its own answer at once, what will the Party protect?*
+
+**Objective:** preserve people and meaningful evidence while incompatible institutional answers collide. **Preparation:** give each present actor a concrete objective, method and red line. **Trigger:** Darkwing knows enough to recognize the conflict, several factions are implementing partial answers, and branch pressure makes collision unavoidable. Two completed routes are a pacing expectation, never a gate.
+:::
 
 ## Before Play
 
-Use what the application and your own notes hold from Act II to select the actual collision. No map, miniatures or props are needed. Write one immediate demand, one concrete action already underway, and one thing each participating faction will not willingly surrender. Bring two or three spokespeople into focus; other institutions can act through orders, staff, or absences. Do not conjure every faction leader into one room regardless of campaign state.
+- **Collision:** Use what the application and your own notes hold from Act II to select the actual collision.
+- **Faction actors:** Write one immediate demand, one concrete action already underway, and one thing each participating faction will not willingly surrender. Bring two or three spokespeople into focus; other institutions can act through orders, staff, or absences. Do not conjure every faction leader into one room regardless of campaign state.
+- **Materials:** No map, miniatures or props are needed.
 
 ## The Assembly
+
+Faction projects have become actions. Choose the person or Asset under greatest actual pressure, drawing participants from progressed goals and direct play.
 
 :::read-aloud
 Someone has covered the ordinary business on the Assembly's table with new papers. A messenger waits for a signature before leaving. Another has returned without the person they were sent to fetch. Outside, work is already being done in the names of decisions the room has not yet agreed to make.
@@ -69,14 +80,6 @@ If Tarn accompanies her, he notices the prepared chair and then looks to Maelyn:
 
 If questioned afterward, either can acknowledge that they were close and disagreed about how to care for people. Neither owes the Party a complete private history. If one is absent, omit the exchange; their past does not summon them into the Assembly or require a substitute to reveal it.
 
-## Opening State
-
-Faction projects have become actions. Choose the person or Asset under greatest actual pressure, drawing participants from progressed goals and direct play.
-
-## At the Table
-
-**Objective:** preserve people and meaningful evidence while incompatible institutional answers collide. **Preparation:** give each present actor a concrete objective, method and red line. **Trigger:** Darkwing knows enough to recognize the conflict, several factions are implementing partial answers, and branch pressure makes collision unavoidable. Two completed routes are a pacing expectation, never a gate.
-
 ## Stage the Collision
 
 Use :ref[the Colony Turn]{#rule.colony-turn} and actual campaign state. Show the operation in motion—custody, seizure, relocation, Closure or an attempted Reading—rather than convening seven speakers for a debate. Allies can act independently. Central NPCs retain choices the Party did not authorize.
@@ -91,14 +94,14 @@ A normal threshold can open into the Manor, with Silas waiting. Treat this as th
 Darkwing’s reconstruction carries Vara as a distributed second anchor. Serevan initiates Closure: separate people from one another and from objects, engrams or records that sustain the reconstruction. Kelda’s role follows her actual relationship and availability. The diagnosis can be correct while the coercive remedy repeats the original injustice. Preserve enough of Vara’s pattern for the surviving anchors to converge at the Manor. The eclipse begins **after** the Observer reveal and the Party’s truthful acknowledgment of the relationship.
 :::
 
-## Resolution
+## Outcomes and Handoff
+
+:ref[The Observer]{#event.the-observer} holds the complete reveal and ends Act II on both paths.
+
+### Resolution
 
 Record who has custody of people, evidence and Keystones; which goals changed; what Vara actually chose; and the state of any threatened Asset. Do not award a universal faction reconciliation simply because Darkwing survived the collision.
 
 :::design
 The stopped-path rejected Reading follows the latest explicit user ruling recovered from Campaign Narrative Outline. It overrides the older export’s suggestion that the Book accepts a portion. User ruling, 2026-11-19: the second Reading happens while the Party is in the Assembly with the factions, and they do not interrupt it.
 :::
-
-## Outcomes and Handoff
-
-:ref[The Observer]{#event.the-observer} holds the complete reveal and ends Act II on both paths.

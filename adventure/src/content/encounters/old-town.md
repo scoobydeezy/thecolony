@@ -6,7 +6,7 @@ name: Old Town
 summary: Old Tom teaches the Party about names.
 function: "Identity: Name"
 synopsis: >-
-  The Party enters abandoned Old Town expecting the ruins of a Duskwood attack and instead finds details that refuse to fit the story. At the old cemetery they meet Tom, who calls everyone “Sunny” despite remembering people, places, objects, and relationships with remarkable precision. The cemetery's unresolved graves manifest six misassembled lives as an unstable Chorus whose fragments migrate between bodies whenever they are dispersed. The Party learns to recognize each person's recurring Pattern, find the grave and history it belongs to, and give that life a truthful Name; each Named Boundary restores one life and Anchors its grave. Old Town's buried truth becomes clear: its catastrophe began within the Colony, and the Shattered's habit of exposing evidence without preserving provenance risks repeating it. Tom is briefly relieved, but whoever he calls “Sunny” remains unfound.
+  The Party enters abandoned Old Town. At the old cemetery they meet Tom, who calls everyone “Sunny” despite remembering people, places, objects, and relationships with remarkable precision. The cemetery's unresolved graves manifest six misassembled lives as an unstable Chorus whose fragments migrate between bodies whenever they are dispersed. Old Town's buried truth becomes clear: its catastrophe began within the Colony, and the Shattered's habit of exposing evidence without preserving provenance risks repeating it. Tom is briefly relieved, but whoever he calls “Sunny” remains unfound.
 part: part.act-2
 chapter: the-manor-routes
 order: 2
@@ -29,14 +29,27 @@ provenance:
     heading: 6. Old Town — Shattered Route
 ---
 
-## At the Table
+:::gm-note
+**At the table:** This scene introduces :ref[Old Tom]{#npc.tomlin-cobb} and the Old Town cemetery, and teaches the Name component of identity. Give Tom's precise but nameless memory time to register before the field wakes.
 
-**Objective:** recognize and Name all six distinct lives. **Board:** one permanent Shell per PC (normally six), each with Head, Arms and Back fragments; Recognition Locks belong to configurations. **Track:** which lives are Named, current fragments, and Dispersal returns. **Limit:** this resolves the acute Chorus; Sundara’s grave, whistle and Name remain for Sunny.
+**Faction spotlight:** The Shattered. They sent Darkwing to look rather than believe; what the cemetery shows undermines the official Duskwood story and also shows what exposing evidence without care can cost.
 
+**Encounter objective:** recognize and Name all six distinct lives.
+
+**Trigger:** during Tom's ordinary circuit, his attempt to identify whom he means by “Sunny” wakes the field.
+
+**Board:** one permanent Shell per PC (normally six), each with Head, Arms and Back fragments; Recognition Locks belong to configurations. 
+
+**Track:** which lives are Named, current fragments, and Dispersal returns. 
+
+**Finish:** the sixth Named Boundary ends the acute Chorus. 
+:::
 
 ## Before Play
 
-Use the cemetery drawing and grave key in Sunny as the shared physical board, keeping its later solution hidden. Before play assign the six life kernels to six ordinary graves; use the later calibration positions if no positions have already been established. They must not include Sundara's grave. The player board shows many ordinary markers, with no six highlighted answers.
+- **Board:** Use the cemetery drawing and grave key in Sunny as the shared physical board, keeping its later solution hidden. The player board shows many ordinary markers, with no six highlighted answers.
+- **Graves:** Before play assign the six life kernels to six ordinary graves; use the later calibration positions if no positions have already been established. They must not include Sundara's grave.
+- **Guide:** Check whether Kivren is free and available after the Broken Bell. If not, use directions from Damaris; Tom and the encounter remain accessible.
 
 ### Table Components
 
@@ -49,105 +62,225 @@ Use the cemetery drawing and grave key in Sunny as the shared physical board, ke
 
 **Optional presentation:** Shell miniatures with swappable parts, printed cemetery art.
 
-## Arrival
+## Arrival — Through the Ruins
+
+**The Shattered send Darkwing to see the district for itself.** If Kivren is free and available, Tavia insists that he guide the Party to the cemetery. He knows the safe path well enough to find it, but would much rather stay at the Broken Bell. If he was captured, killed, or otherwise cannot accompany them, Damaris can give usable directions.
+
+### An Unwilling Guide
 
 :::read-aloud
-The newer wall leaves the ruins on its far side. Among them, someone has cleared a path barely wide enough for a barrow. An old groundskeeper works a stone back into its bed, tests it with one hand, and looks up. “Mind that corner, Sunny. It's loose.”
+At the tavern door, Tavia catches Kivren by the back of his coat as he tries to slip past.
+
+**TAVIA:** “You know the way. Show them.”
+
+Kivren's head jerks toward the broken wall, then toward the warm tavern behind him. His beak clicks twice.
+
+**KIVREN:** “There it is. Through the window. Very clear view.”
+
+A feathered arm points in the general direction of Old Town. Tavia doesn't let go.
+
+**TAVIA:** “Take them.”
+
+He gives a little strangled squawk, adjusts the patch over his eye, and starts walking.
+
+**KIVREN:** “They are taking them. But they wish it noted that this was not their idea.”
 :::
 
-Tom distinguishes visitors by what they do. If they return a tool, he remembers which hand received it. If they step on a grave, he knows exactly whose place they crossed, even when the Name will not come. **“Not that one. The one beside the path. She liked to see who was coming.”** Use such relational details only for the fixed life evidence being examined; do not point toward Sundara yet. If Kivren is present, Tom's irritation concerns exposure without care, not secrecy for its own sake.
+If Kivren is absent, begin with the walk below. His presence supplies nervous commentary, not indispensable information.
 
-On manifestation, describe mismatched parts and demonstrate one fixed bodily tell before explaining the investigation action. Show fragments moving when they actually swap. Keep true owner labels on the GM side of each piece; do not print the six working historical Names on player tokens. A blank Name slip is filled only after successful Recognition, with the players' chosen Name.
+### The Streets That Remain
 
-**Run and record:** use a configuration row per Shell, including current fragments, lock, HP and return state. Keep the mechanical tell and skill matrix open. After Naming, put the new Name on its grave and leave it there. Preserve partial progress on retreat. At closure, Tom resumes a particular task rather than announcing that the whole district is healed. Record the six Names, actual grave positions, any unfinished lives, and what the Party learned about the source-burning disaster.
+:::read-aloud
+The warmth and noise of The Broken Bell fade behind you as you begin walking along a ruined street.
+
+The path is almost completely obscured. Cobbles disappear beneath earth and grass. Trees rise through gaps in the paving, their roots prying apart stones that have held together for generations.
+
+On one corner stands the shell of a smithy, its forge choked with fallen brick. Across from it, a row of workshops has burned down to waist-high walls. The iron rings that once held their signs still hang above empty doorways. A wheel lies half buried beneath a young tree.
+
+Farther on, you pass what must have been a market square. Broken counters stand among thistles. A little fountain is dry, its basin filled with leaves. Beyond the market, the pillars of a small temple lean at uneven angles, its carved entrance blackened by fire and threaded with vines.
+
+There were homes here, too—rows of them, sometimes with nothing left but a hearth or a stairway climbing toward a floor that no longer exists.
+
+At several intersections, low barricades of stacked stone cut across the old streets. The buildings on one side are blackened nearly to their foundations. On the other, sections of wall still stand, their stonework much less scarred by fire.
+
+There are no doors to open. No shutters moving in the breeze. It's oddly quiet. Only the sounds of your own steps remain as you walk through a place that once had all the noise of a city.
+:::
+
+Let the party inspect, but don't turn the walk into a scavenger hunt or seed treasure rewards along the route. The district's surviving layout demonstrates that this was an entire community, not merely a row of houses lost in an attack. Burned masonry, missing roofs, decades of growth, and the lack of rebuilding are visible facts. The barricades and uneven fire damage invite questions about whether the district was defended against something arriving from outside—or something the Colony was trying to contain within. Do not supply the answer here.
+
+If Kivren accompanies the Party, he grows quieter the farther they go. His head keeps turning toward gaps between buildings, and he is especially reluctant when the cemetery comes into view.
+
+**KIVREN:** “Not much farther now. They know where the old fellow works. Usually.”
+
+### The Old Cemetery
+
+:::read-aloud
+At the far end of the ruined streets, a narrow path bends between two rows of crumbling stones. Unlike the streets behind you, someone has been keeping this one clear. Cut weeds lie in small piles beside the path. A broken marker has been set upright and propped with fresh stones. Here and there, flowers have been left at graves whose inscriptions have almost worn away.
+
+In front of you stretches a cemetery, much larger than the little tended path suggests. Headstones lean among the grass. Some have cracked; others have sunk nearly to ground level.
+
+An elderly man is kneeling beside a marker, easing it back into place with a small iron bar. Without looking up, he calls over his shoulder:
+
+**TOM:** “Mind that corner, Sunny. It's loose.”
+
+He tests the stone with his palm, then turns to regard you.
+
+**TOM:** “Hello there, Sunny. Haven't seen you around here before.”
+:::
+
+### Tom, the Groundskeeper
+
+Tomlin Cobb is gentle, practical, and extraordinarily specific about the people and places he remembers. The peculiarity is that he calls nearly everyone **Sunny**. He doesn't mistake one visitor for another; he simply cannot keep their personal Names straight.
+
+If Kivren is with them, Tom recognizes him, and his welcome cools.
+
+**TOM:** “How's that eye treating you, Sunny? Now who'd you bring to see me?”
+
+Kivren's beak snaps shut. He does not answer.
+
+:::secret
+Tom's wife, Sundara Cobb, is the origin of the nickname "Sunny." She is buried here, but Tom does not remember her. Sundara's grave, her whistle and full Name, and Tom's part in the enduring district Wound are reserved for the later *Sunny* encounter. This Act II investigation may reveal that the outbreak began within the Colony and that the district was deliberately burned, without establishing that later personal truth.
+:::
+
+Give the Party room to speak with Tom, look at the cemetery, and notice how carefully he distinguishes lives while failing to retrieve their Names.
+
+### When the Field Wakes
+
+During Tom's ordinary circuit, his effort to clarify *which* “Sunny” he means becomes increasingly strained. He remembers what someone did, where they stood, how they moved—but cannot find the Name to separate that life from the others.
+
+:::read-aloud
+**TOM:** “It's been ages since anyone has come round to the cemetery. I keep it up, you know, tending to the grass and the bushes, that sort of thing, in case anyone wanted to pay their respects.”
+
+He looks at you.
+
+**TOM:** “I was beginning to think everyone had forgotten about Old Tom. But here you are, Sunny.”
+
+**TOM:** “Tell me, Sunny, who are you here to remember?”
+
+Tom stops when the wrong person responds.
+
+**TOM:** “No, not you, Sunny. The other Sunny.”
+
+He looks across the headstones. His brow furrows.
+:::
+
+If someone says that isn't their name, Tom responds.
+
+:::read-aloud
+**TOM:** “No, of course it isn't, Sunny. That would be quite silly, wouldn't it?”
+:::
+
+Let this play for a little bit, with the party asking him questions and him calling everyone Sunny despite clearly knowing that isn't their names.
+
+:::read-aloud
+Suddenly Tom's demeanor appears to change. He stares off towards nothing in particular, his keen eyes unfocused.
+
+**TOM:** “Of course, Sunny always used to love walking through the cemetery. She said it helped her remember.”
+
+It's then that you realize that without your notice, a thick fog has begun to roll across the old cemetery.
+
+And mixed in the fog, void-black tendrils snake and swirl among the gravestones.
+
+Dark shapes begin to gather between the markers: shoulders joined with heads, long arms hanging disproportionately from bodies they don't seem to belong to, the black silhouettes appearing before you familiar yet wrong.
+
+Far behind you, Kivren shouts:
+
+**KIVREN:** “They have done their part!”
+
+You turn just in time to see him rounding the corner of a distant alleyway, the sound of his talons skittering on the stone.
+:::
+
+#### Old Town's Buried Truth
+
+:::secret
+Old Town was never truly resolved. During the original catastrophe, **many grave-related Sources** generated an outbreak of zombie-shaped Veiled; the Colony deliberately burned the district and destroyed Source vessels to stop it, causing Rupture, Scars, and the enduring environmental Wound. This history should be learned gradually rather than recited to players. Act II can establish the internal outbreak and the deliberate burning as evidence against the official Duskwood story; the exact chain of Ruptures, Tom's personal connection to Sundara, and the enduring Wound belong to the later *Sunny* investigation. Tomlin Cobb remains there tending the dead. Over decades he became the **dominant living Recognition focus** of its quieted manifestation, though not the original or only Source of its distributed Weight.
+:::
 
 # Encounter
 
-## Running the Chorus
+## How to Run This Encounter
 
-Use :ref[Old Town Corpus and fragment packages]{#creature.old-town-corpus}. The six historical personal names printed there are working labels, never required answers.
+This is **an investigation happening inside a fight**. Six fragmented lives are trying to take shape, but the bodies on the board have borrowed one another's pieces. The Party does not need to defeat the creatures, collect their correct parts, or guess lost names. It needs to recognize **who each life was**, then give that life a Name.
 
-### Narrative Container
-Old Town was never truly resolved. During the original catastrophe, **many grave-related Sources** generated an outbreak of zombie-shaped Veiled; the Colony deliberately burned the district and destroyed Source vessels to stop it, causing Rupture, Scars, and the enduring environmental Wound. This history should be learned gradually rather than recited to players. Tomlin Cobb remains there tending the dead. Over decades he became the **dominant living Recognition focus** of its quieted manifestation, though not the original or only Source of its distributed Weight. His fractured Relationship with Sundara keeps collapsing many remembered personal Names toward **Sunny**; **this Act II encounter does not reveal Sundara's grave, marker, whistle, or true Name**.
+1. **Let the cemetery wake.** Tom's inability to distinguish one “Sunny” from another draws the Chorus into view. Six void-black bodies appear with mismatched heads, arms, and equipment. Kivren flees if present. Show the mismatch immediately: something about each figure is wrong.
 
-Darkwing arrives expecting to investigate a historical crime scene. Instead, asking who “Sunny” is brings the unresolved cemetery problem back into active reconstruction.
+2. **Give each life a recognizable thread.** Every Shell repeats the *same small physical gesture* before acting, regardless of the fragments it wears. Describe the movement without explaining it. The borrowed Arms and Back determine what the body can do in combat; the fixed gesture is the clue to the person underneath. Once the players have seen a gesture, make the **Recognize a Life** activity available—don't require them to invent a special action or solve a pantomime puzzle.
 
-### Opening State
-- Old Town is abandoned behind a newer section of Colony wall constructed after the catastrophe.
-- The cemetery is a **distributed Source field** made from many unresolved graves rather than one portable object.
-- Tom remembers faces, relationships, places, routines, deaths, and belongings with unusual precision, but cannot maintain stable personal Names.
-- The cemetery is metastable rather than dormant: many broken identities repeatedly collapse toward Tom's surviving Relationship with Sundara instead of freely propagating through Old Town.
-- The cemetery is full of ordinary graves, including damaged, illegible, and half-buried markers. **There are not six conspicuously important headstones to match.** Successful Recognition finds the relevant grave among the whole cemetery. Its personal name is illegible, although a motif, epitaph fragment, or Tom's relational recollection may become legible.
-- The six life kernels, grave motifs, and occupational truths in the mechanical reference entries linked on this page are fixed GM evidence; the historical personal-name labels in that reference are **working labels, not names the players must discover**. Players supply each life's Name after truthfully recognizing it.
+3. **Let combat rearrange the evidence.** The Corpora are dangerous and can be fought normally, but reducing one to 0 HP only **Disperses** it. Its parts trade places with other bodies, changing their abilities and sometimes making a life easier to recognize. The dispersed Corpus returns. Damage buys time and new configurations; it does not finish the work.
 
-### Encounter Flow
-1. **The Shattered send Darkwing to look rather than believe.** Physical evidence in Old Town undermines the official account of a Veiled attack arriving from the Duskwood.
-2. **Tom leads them into the cemetery.** His universal “Sunny” initially reads as eccentricity. His otherwise precise memory makes the missing Names conspicuous.
-3. **The field wakes.** During Tom's ordinary circuit of the cemetery, his attempt to identify whom he means by “Sunny” makes the unresolved Recognition surge. **Do not single out, locate, inspect, or reveal Sundara's gravestone in this encounter.** Tom tends many damaged markers, and the Party cannot distinguish her burial plot yet.
-4. **A Chorus manifests.** Create one **Corpus per player present**, normally six. Each Corpus has a permanent Shell and three visibly mismatched, migratory Fragments: Head, Arms, Back.
-5. **The Shell tells on itself.** Immediately before taking its three actions on each turn, every manifested Shell repeats its one fixed, distinctive bodily tell. The motion never changes when the pieces swap, but its meaning may be almost unreadable until some rightful pieces return. Describe the physical motion, not its interpretation; players are free to try to read it, but do not force a game of charades.
-6. **Dispersal redistributes rather than solves.** When a Corpus is Dispersed, its Fragments swap among the remaining unnamed Shells and it later reconstructs. Combat capabilities can move between bodies. A changed configuration can also make a previously failed identification possible again.
-7. **Recognize a Life is the investigation action.** A PC spends **two actions** choosing one observed, unnamed, currently manifested and unlocked Shell, proposes a relevant Recall Knowledge skill, and attempts a **secret** check. Each Shell has two excellent, two reasonable, and two stretch skills; unrelated skills are ineligible. The DC also increases for every incorrect piece currently attached to that Shell. Exact skill tiers, DCs, and outcomes are in the mechanical reference entries linked on this page.
-8. **One failure locks one configuration.** On a failure, place a small **Recognition Lock token beneath that Shell**. Nobody can try again against that Shell until at least one of its actual Head, Arms, or Back pieces changes. Clear the token on a real swap, including one caused by a successful Naming elsewhere. A critical failure supplies a plausible but **false reading of the gesture** and immediately empowers the mistaken Corpus; it does not author a false canonical Name.
-9. **Success discovers a connection, not a written answer.** On a successful check, the PC recognizes the real role or meaning behind the Shell's repeated motion and notices or locates its associated grave among the cemetery's many markers. Tom can confirm relationships and circumstances, but **no legible inscription supplies a personal name**.
-10. **The players supply a Name.** Ask, **“Who were they?”** The player or party chooses the individual's Name (and may add a fitting small detail). The Name is now canon for that life. No second check or extra action is required. The correct Head, Arms, and Back return to that Shell, misplaced parts swap back by the existing conservation rule, and the life becomes a permanent **Named Boundary**.
-11. **The fight resolves all six lives.** Each Named Boundary removes that Corpus from combat and from further fragment migration. No arbitrary three- or four-Name cutoff: the remaining pool becomes increasingly legible as its wrong pieces are eliminated. After five Names, all surviving fragments belong to the final Shell; it can still be Named using the same procedure (its configuration is fully correct). Clear any Recognition Lock on that last Shell when it becomes the sole remaining life, so the encounter cannot deadlock.
-12. **The missing Sunny remains.** As the six lives find their own Named Boundaries, Tom becomes clearer, but his repeated “Sunny” persists. Darkwing may suspect the fragment points to one unresolved person, yet **neither her grave, any surviving inscription, nor her full Name is located or revealed here**. The damaged **SUNDA—** marker, its associated Fractured Object, and final Name recovery belong to **Sunny**. Sundara's Name is fixed GM truth, not one of the six player-authored Corpus Names.
+4. **Turn Recognition into a human connection.** A PC studies an observed Shell using an appropriate skill. On success, connect its repeated gesture to a real life and one ordinary grave. Tom can help give that connection meaning, but he cannot provide a personal Name. The check establishes *which person this is*; the players aren't hunting for a legible inscription or guessing a secret answer.
 
-### Player Leverage
-Darkwing can:
-- Disperse Corpora for temporary safety and to force fragment swaps that change both combat abilities and Recognition difficulty.
-- Watch the fixed pre-action Shell tells and choose skills that fit the observed motion. **Head/Arms/Back show context; the Shell is the persistent individual.**
-- Attempt **Recognize a Life ◆◆** when a Shell's current pieces and an available skill make the check attractive.
-- Use Tom's memories and the graveyard's ambient evidence to understand successful Recognition; no six-grave search grid, clue-counter, or player biography quiz is required.
-- After a successful check, author the personal Name and create a permanent Named Boundary; the players never need to manually gather the correct three pieces before Naming.
+5. **Ask, “Who were they?”** Let the player or Party **author the Name**. The rightful fragments briefly reunite, the life becomes coherent, and its Corpus leaves the fight permanently. Put the Name on its grave. Every restored life makes the remaining puzzle smaller; an unsuccessful Recognition can be tried again after that Shell's pieces change.
 
-The tell is always a concrete repeated movement, not the personality, ancestry, or abilities of whatever pieces happen to be attached. Its ambiguity becomes understandable through **skill choice, the current three fragments, and one roll**, not through mandatory pantomime interpretation.
+6. **Finish all six, but leave Old Town unfinished.** The last Named Boundary ends the acute Chorus. Play Tom's quiet closing moment. The six graves are now truthful Anchors, but Tom still calls everyone Sunny, and the larger Wound that ruined Old Town remains for the later *Sunny* encounter.
 
-### Restoration / Truth Condition
-For each Corpus, the underlying truth is:
+**GM emphasis:** The players should see **the same life beneath changing appearances**. Describe the fixed tells and visible fragment swaps clearly; let skill checks supply truthful interpretation, and let the players supply the Names. The detailed procedures below are for adjudicating each step.
 
-> **This recurring behavior belongs to this particular life, represented by this grave, not to whichever borrowed fragments it currently wears.**
+## GM Quick Reference
 
-A successful Recognition establishes that association. The players then answer **“Who were they?”** and supply the Name that fixes this individual's boundary. The GM controls the fixed life evidence and fragment ownership; the players control the previously unrecoverable personal name and may add compatible biographical detail. The six old working names in the GM mechanical reference are placeholders, not solution strings.
+**Goal:** Name **all six** forgotten lives. Damaging a Corpus buys time and changes its pieces; only a **Named Boundary** removes a life from the Chorus permanently.
 
-### Resolution
-When **all six** Corpora are Named, the acute Chorus ends. Each restored individual settles into their proper grave as an Anchor, and the cemetery's fragment interchange stops.
+| When | At the table |
+|---|---|
+| **Start** | Place six fixed Shells with scrambled Head, Arms and Back fragments. None begins correctly assembled. Kivren flees if present. |
+| **Each Corpus turn** | Describe its **fixed Shell tell**, then take its three actions using its **current** fragments. |
+| **A PC investigates** | **Recognize a Life ◆◆:** secret skill check against the Shell's skill tier + **3 per wrong fragment**. |
+| **Recognition fails** | Lock that Shell's current configuration. On critical failure, also give false evidence and empower it. |
+| **A Corpus Disperses** | Roll **1d6 each** for Head, Arms and Back; swap same-type fragments with the rolled unnamed Corpora. It reconstructs under its creature rules. |
+| **Recognition succeeds** | Reveal the connected grave and true life. Ask **“Who were they?”** Record the player's Name, reunite its fragments, and remove that Corpus permanently. |
+| **Six Names restored** | The Chorus ends. Play Tom's closing scene; Old Town itself remains unresolved. |
 
-This resolves the **acute Incursion**, not Old Town.
+### Set Up the Chorus
 
-The larger spill remains unresolved. Tom remains its dominant false attractor. The district is still dangerous and still geographically contained rather than healed. **Do not reveal Sundara's particular gravestone or its associated object as a closing clue.** The six previously identified and Anchored graves remain valid, known places and can reward prior investigation in Sunny.
+The cemetery is a **distributed Source field** spanning many graves. Its six relevant graves are ordinary markers among many others; **do not highlight them on the player board**. A successful Recognition identifies the correct grave without requiring players to search every headstone. Tom can supply relationships and circumstances, **never the missing Name**.
 
-Darkwing leaves knowing both that the official Duskwood story is false and that Old Town's catastrophe is still, in an important sense, happening.
+Each numbered **Shell** is one permanent life, with an unchanging bodily tell. Its attached **Head, Arms, and Back** are interchangeable: the Head shows an apparent identity, Arms determine active capabilities, and Back supplies secondary abilities. A fragment can be attached to the wrong Shell; the Shell's underlying life never changes.
 
-### GM Notes
+**True configurations — GM-only owner labels, never player answers:**
 
-#### Systems Established
-**Chorus, Corpora, repeatable Shell tells, fragment-dependent Recognition DC, skill-relevance tiers, configuration-based Recognition Lock, player-authored Names, Named Boundaries, graves as restored Anchors, distributed Source fields, Resonance cascade, partial relief without full Resolution.**
+| # | Shell / Head | Arms | Back |
+|---:|---|---|---|
+| 1 | Mara | Rescue Hook | Lifeline Coil |
+| 2 | Dorrik | Mason's Maul | Mason's Frame |
+| 3 | Seraith | Apothecary Hands | Apothecary Rack |
+| 4 | Koru | Signal Lantern | Courier Rig |
+| 5 | Ketha | Defender's Spear | Broad Shield |
+| 6 | Szik | Star-Staff | Mnemonic Lattice |
 
-The complete action, six tell scripts, skill matrix, DCs, false-Recognition consequences, fragment-slot abilities, and randomized swap procedure belong in *the mechanical reference entries linked on this page*.
+**Curate the opening scramble only:** give every Shell at least one wrong fragment, with no fully correct configuration. Put the Star-Staff visibly in play; include at least one dangerous Arms/Back pairing and one strikingly mismatched pairing. Later swaps are **always rolled**, even if they produce powerful or absurd combinations. A correct set need not be weak.
 
-### Recognition and Fragment Procedure
+Track each Shell's **number, current Head/Arms/Back, HP, Recognition Lock, Dispersed/returned state, and Named status**. Keep the fixed tell scripts, grave evidence and fragment abilities in the linked creature reference; put owner identifiers on the GM-facing sides of props. Record the six authored Names on slips as they are earned.
 
-#### Recognize a Life ◆◆
-**CONCENTRATE, SECRET** — Encounter-specific two-action Recall Knowledge activity.
+### Creature Reference
 
-**Requirements:** Choose one **currently manifested, unnamed Corpus** whose fixed Shell tell you have observed. It is not **Recognition Locked**. A Corpus can be targeted even if its current head, arms, or back belongs to someone else. The Grave field is accessible as a whole: the PC does not need to stand beside, select, or individually search a particular marker.
+::embed{#creature.old-town-corpus}
 
-**Procedure:** The character says what sort of action or practice they are trying to understand and selects one plausible skill. The GM makes a **secret Recall Knowledge check** against the tier DC below, modified by the current mismatch. A player is not required to solve a charade or guess a specific occupation to declare the activity. The skill's relevance represents their interpretive approach. Use only the six explicitly eligible skills for that Shell from the table; the other skills do not work. A listed Lore can be attempted as normal if the character possesses it. If a player proposes an ineligible skill, explain that this approach cannot identify the Shell **before** they commit the activity; do not roll against a secret impossible DC.
+Use :ref[Old Town Corpus and fragment packages]{#creature.old-town-corpus} for fixed tells, abilities, statistics, and reconstruction timing. The reference's personal-name labels are **working identifiers**, not names to be guessed.
 
-**Recognition DC = skill-tier base DC + 3 per incorrect Fragment currently attached to the selected Shell.** Compare each of its actual Head, Arms, and Back to that Shell's true set. Do not count its fixed Shell itself, and do not count a Fragment's visual oddness as additional mismatch.
+## Run the Encounter
 
-| Skill tier | Base DC | 0 wrong | 1 wrong | 2 wrong | 3 wrong |
+### On Each Corpus Turn
+
+**Show the Shell tell immediately before its three actions.** The gesture stays the same no matter which fragments it wears. Describe the motion, not what it means. Its **current** Arms and Back determine its combat abilities; a fragment swap changes those capabilities visibly.
+
+The Party can use ordinary PF2e combat and positioning, Disperse Corpora for relief and reshuffling, consult Tom, or attempt **Recognize a Life**. No player must pantomime an occupation, match a prepared list of names, or physically assemble all three correct parts before succeeding.
+
+### Recognize a Life ◆◆
+
+**CONCENTRATE, SECRET** — two-action, encounter-specific Recall Knowledge activity.
+
+**Target:** one **manifested, unnamed, unlocked Shell** whose fixed tell the PC has observed. It can wear any fragments. The character chooses a plausible skill and describes what they're trying to understand; the GM rolls secretly. **No grave-search action or position near a marker is required.** If the proposed skill is not eligible for that Shell, say so *before* the player spends the activity.
+
+**DC = skill-tier base + 3 for each of the Shell's three attached fragments that belongs to someone else.** The Shell itself never counts as a mismatch.
+
+| Skill tier | Base | 0 wrong | 1 wrong | 2 wrong | 3 wrong |
 |---|---:|---:|---:|---:|---:|
 | **Excellent** | 24 | 24 | 27 | 30 | 33 |
 | **Reasonable** | 30 | 30 | 33 | 36 | 39 |
 | **Stretch** | 36 | 36 | 39 | 42 | 45 |
-| **Unrelated** | — | Not eligible | Not eligible | Not eligible | Not eligible |
+| **Unlisted** | — | — | — | — | — |
 
-These DC tiers are a deliberate encounter-specific adjustment for a six-PC level-12 party (the expected level is 12 or 13, possibly higher). The creature level remains 10. Use the character's actual skill modifier and ordinary PF2e critical success/failure rules; the table measures *relevance*, not training or proficiency.
-
-| Shell (GM working label) | Two Excellent skills | Two Reasonable skills | Two Stretch skills |
+| Shell | Excellent | Reasonable | Stretch |
 |---|---|---|---|
 | **1 — Rescuer** | Nature, River Lore | Survival, Medicine | Society, Crafting |
 | **2 — Mason** | Crafting, Engineering Lore | Society, Athletics¹ | Arcana, Nature |
@@ -156,117 +289,65 @@ These DC tiers are a deliberate encounter-specific adjustment for a six-PC level
 | **5 — Defender** | Society, Warfare Lore | Athletics¹, Medicine | Religion, Survival |
 | **6 — Cartographer** | Occultism, Cartography Lore | Arcana, Crafting | Nature, Religion |
 
-¹ **Athletics used as a knowledge check** describes understanding trained posture, weight transfer, and bodily technique, not physically overpowering a Shell. For this special Recall Knowledge use, roll with **Intelligence + Athletics proficiency** rather than Strength + Athletics proficiency. This skill is eligible only for the listed Shells and tiers.
+¹ For this knowledge use only, **Athletics = Intelligence + Athletics proficiency**, not Strength. A Lore skill requires the PC to possess it. These tiers measure relevance, not proficiency, and are tuned for roughly six level-12 PCs.
 
-**Critical Success:** Connect the Shell's stable tell to a particular grave and its genuine work, responsibility, or lived practice. Reveal the grave's motif and surviving epitaph and provide an additional illuminating detail from Tom or the surroundings. Its personal name is **not legible**. The party may now author that person's Name and form a Named Boundary immediately, with no further action or roll.
+| Result | Resolve immediately |
+|---|---|
+| **Critical success** | Identify the life, its grave, tell, occupation/responsibility and surviving motif or epitaph; add one illuminating detail from Tom or the surroundings. **Name it now.** |
+| **Success** | Reveal enough truthful grave, tell and life evidence to identify the person. **Name it now.** |
+| **Failure** | No reliable identity. Place a **Recognition Lock** on that Shell. |
+| **Critical failure** | Give a convincing **false interpretation**, never a canonical Name. Corpus regains **20 HP** (max its normal HP), becomes **quickened 1 until the end of its next turn** (extra action only **Stride or Strike**), and receives a **Recognition Lock**. |
 
-**Success:** Connect the Shell to its particular grave and a truthful interpretation of its tell; reveal enough motif/epitaph/relational context to make the correspondence legible. The personal name is **not legible**. The party now authors its Name and forms a Named Boundary immediately, with no further action or roll.
+**Recognition Lock:** nobody may attempt Recognition on that Shell again until **its actual Head, Arms or Back changes**. Clear the Lock after a real fragment swap or a Named Boundary that changes its attached pieces; swapping a piece with itself does not count. An absent Dispersed Shell may lose its Lock from a real swap, but cannot be targeted until it manifests again. When only one unnamed Shell remains, clear its Lock regardless.
 
-**Failure:** No reliable identification. Put one **Recognition Lock** token beneath the selected Shell. It cannot be the target of another Recognize a Life attempt by **any character** until its actual Head, Arms, or Back configuration changes.
+### When a Corpus Disperses — Fragment Swap
 
-**Critical Failure — False Recognition:** Give one **convincing but incorrect interpretation** of the motion (never an obligatory historical name). The Corpus immediately **regains 20 HP, up to its maximum**, and becomes **quickened 1 until the end of its next turn**; the extra action can be used only to **Stride or Strike**. Put the same Recognition Lock token beneath it. The false reading is not canon, cannot create a Named Boundary, and does not itself swap Fragments.
+For the **Dispersed, unnamed Corpus**, roll three independent d6s, **in this order**:
 
-**Recognition Lock clearing:** Remove the token from each unnamed Shell whose **actual attached Head, Arms, or Back piece changes**, whether through Dispersal redistribution or Named Boundary restoration. A d6 roll that swaps a piece with itself does not change configuration and does not clear the token. The lock belongs to **that Shell's current configuration**, not to one character or one skill. When only one unnamed Corpus remains, clear any outstanding lock: the other five completed Named Boundaries uniquely constrain its remaining identity. A Named Corpus is removed permanently and never uses this token again.
+1. **Head:** swap its Head with the Head on the rolled numbered Corpus.
+2. **Arms:** swap Arms with the Arms on the rolled Corpus.
+3. **Back:** swap Back with the Back on the rolled Corpus.
 
-**Graves and authorship:** Do not put six special name cards on the board. A successful check includes locating the right ordinary grave somewhere in the cemetery—no grave-search bookkeeping. Tom remembers relationships and patterns, not Names. Ask **“Who were they?”**; the group supplies the Name and may add one compatible personal detail. Their choice **replaces the GM working label** for that life but never changes its Shell number, profession, fixed fragments, or existing grave evidence. The Name is true because the recognized identity boundary has been established, not because a player guessed a secret string.
+**Reroll a number belonging to a Named Corpus.** A roll of the Dispersed Corpus's own number leaves that slot unchanged. **Dispersed but still unnamed Corpora are valid swap destinations**; their pieces can change off the battlefield and return with them. Every swap exchanges pieces of the same type—**nothing enters an off-board pool**.
 
-**Last life:** All six must be Named. After five Named Boundaries, all surviving interchangeable Fragments belong to the last unnamed Shell and its mismatch modifier is **+0**. Use the same check if Darkwing still needs Recognition; the encounter does not end automatically at four or five Names. If Darkwing has already established the last connection through the other five, applying that truth and authoring its Name needs no redundant roll.
+After all three rolls, clear Recognition Locks on **any unnamed Shell whose actual attached piece changed**. The Corpus returns according to its creature rules; Dispersal alone does not restore its Name. Do not curate the rolls after the opening scramble.
 
-#### Fragment Redistribution
-When an **unnamed** Corpus Disperses, resolve the following immediately:
+### When a Life Is Recognized — Named Boundary
 
-1. Roll **1d6 for its Head**. Swap that Head with the Head currently occupying the corresponding numbered Corpus.
-2. Roll **1d6 for its Arms**. Swap those Arms with the Arms currently occupying the corresponding numbered Corpus.
-3. Roll **1d6 for its Back**. Swap that Back with the Back currently occupying the corresponding numbered Corpus.
-4. A roll equal to the Dispersed Corpus's own number causes no swap for that Fragment.
-5. A Dispersed but unnamed Corpus remains a valid destination. Fragments can therefore move onto a currently absent Corpus and return with it later.
-6. A **Named** Corpus is not a legal destination. Reroll results that point to a Named Corpus.
+Recognition links a **fixed Shell**, a truthful life, and its actual grave. Its original inscription remains illegible.
 
-Each die is rolled independently. A Dispersal can therefore move zero, one, two, or all three Fragments.
+1. Ask the player or Party: **“Who were they?”** They choose the personal **Name** and may add one compatible biographical detail. **No second roll or action.** A fully evidenced connection already established through play likewise needs no redundant check.
+2. Locate that Shell's **true Head, Arms, and Back**, wherever they are attached.
+3. Return them to their proper Shell, **swapping** each displaced same-type fragment into the slot from which its rightful piece came.
+4. Briefly show the now-coherent person. Hostility ends; remove that Corpus and all four of its pieces **permanently**, recording its player-authored Name on its grave.
+5. Clear Locks on remaining unnamed Shells whose attached fragments changed. Named Corpus numbers are thereafter excluded from Dispersal rolls.
 
-The same-type swap rule preserves the total Fragment set exactly:
+**All six lives must be Named.** After five Named Boundaries, the last Shell's remaining fragments are all its own (**+0 mismatch**). Clear any Lock; use Recognition if its connection is not yet established, or proceed directly to Naming if it already is. The encounter cannot deadlock on the final Shell.
 
-> **Head swaps with Head. Arms swap with Arms. Back swaps with Back.**
+## Resolution
 
-No Fragment enters an abstract off-board pool.
+When the **sixth Named Boundary** is formed, the acute Chorus ends and the six graves become truthful Anchors.
 
-**Recognition Lock interaction:** After the three swaps, remove any Recognition Lock tokens from unnamed Shells whose Head, Arms, or Back **actually changed**. The Dispersed Shell can be Recognition Locked while absent; it remains ineligible to be targeted until it reconstructs, and a real piece change clears its token even during Dispersal.
+:::read-aloud
+The last figure stands motionless among the graves.
 
-#### Named Boundary
-When **Recognize a Life** succeeds, the party has truthfully connected that Shell to its particular grave and the life it represents. The player or party now **authors the personal Name**, because its original inscription is illegible. Speaking or otherwise presenting that authored Name immediately Restores the **Name** path; **there is no second action or skill check**. Existing printed personal names are GM working labels only, never required guess strings. A direct, fully evidenced connection already established through play likewise needs no redundant recognition roll.
+Its head turns toward one particular stone, then the darkness folds inward, and the figure is gone.
 
-Resolve the Named Boundary immediately:
+The cemetery grows quiet.
 
-1. Locate that life's true Head, Arms, and Back Fragments wherever they currently are.
-2. Return each true Fragment to the Named life's Shell.
-3. Each displaced Fragment swaps into the corresponding slot from which the rightful Fragment was recovered, preserving conservation.
-4. The correctly assembled Corpus becomes briefly coherent and ceases hostile behavior.
-5. The life and all four of its pieces are removed permanently from the active Chorus.
-6. Its Corpus number remains reserved but is now **Named and removed**. Future Fragment Redistribution rerolls that number; this permanent Named state is distinct from a temporary **Recognition Lock** token.
-7. Clear Recognition Lock tokens from any remaining unnamed Shell whose pieces changed during this restoration. If only one unnamed life remains, clear its lock regardless, because the other five names uniquely constrain the last configuration.
+Tom looks around at the graves, then kneels beside the stone nearest him. He brushes a little dirt from its base and straightens the flowers resting there.
 
-A Named Boundary does not require the assembled true configuration to be tactically weaker than the scrambled one. Some true configurations are intentionally excellent combat packages. The hostility ends because the life has become truthfully bounded, not because understanding has weakened it.
+**TOM:** “There. That's better.”
 
-### Preparing the Six Bodies
+He looks up at you.
 
-#### True Configurations
-These are mechanical fragment-owner labels, **not** player-facing historical Names. When a player authors a Name, keep the row's Shell number and piece assignment unchanged and record the new Name beside that row. The correct assemblies are:
+**TOM:** “Thank you, Sunny.”
+:::
 
-| Corpus | Shell | Head | Arms | Back |
-|---:|---|---|---|---|
-| **1** | Mara | Mara | Rescue Hook | Lifeline Coil |
-| **2** | Dorrik | Dorrik | Mason's Maul | Mason's Frame |
-| **3** | Seraith | Seraith | Apothecary Hands | Apothecary Rack |
-| **4** | Koru | Koru | Signal Lantern | Courier Rig |
-| **5** | Ketha | Ketha | Defender's Spear | Broad Shield |
-| **6** | Szik | Szik | Star-Staff | Mnemonic Lattice |
+**This resolves the Chorus, not Old Town.** The district's distributed Weight and older Wound remain; Tom still calls everyone Sunny. The six Anchored graves persist and can help in the later *Sunny* encounter. **Do not identify Sundara's grave, whistle or full Name here.**
 
-These true configurations are **not** intended to be uniformly weak. Ketha's Spear + Shield and Szik's Star-Staff + Lattice are deliberately strong coherent combinations.
-
-#### Starting Scramble
-Do not begin the encounter with correctly assembled lives.
-
-Before play, assign the eighteen migratory Fragments so that:
-
-* every Corpus begins with at least one visibly incorrect Fragment;
-* no Corpus begins fully correct;
-* every life retains its fixed Shell tell and its associated grave evidence, even if the tell initially looks misleading;
-* the Star-Staff is immediately visible somewhere on the battlefield;
-* at least one opening Arms + Back combination is tactically dangerous;
-* at least one opening combination is visually or tactically absurd.
-
-The **opening scramble may be curated** for readability and first-round drama.
-
-After the first Corpus Disperses, do not curate subsequent migrations. Resolve Fragment Redistribution by the dice and allow the Chorus to produce whatever combinations result.
-
-#### Deliberately Uneven Combinations
-Examples of desirable emergent configurations include:
-
-* **Star-Staff + Courier Rig** — mobile artillery that can use a two-action burst and immediately Step.
-* **Star-Staff + Broad Shield** — difficult-to-remove ranged threat that also protects neighboring Corpora.
-* **Signal Lantern + Mnemonic Lattice** — amplified 30-foot control cone.
-* **Defender's Spear + Broad Shield** — exceptionally coherent defensive package; also Ketha's true configuration.
-* **Rescue Hook + Mason's Frame** — nearly immovable controller that drags other creatures toward itself.
-* **Apothecary Hands + Lifeline Coil** — an inappropriate caretaker that pulls creatures closer in order to subject them to remembered treatment.
-* **Mason's Maul + Courier Rig** — highly mobile heavy melee package with terrain disruption.
-* **Apothecary Hands + Mason's Frame** — durable but slow debuffer whose defensive rig works against its need to reach patients.
-
-Do not treat silly configurations as mechanical failures. They are evidence that genuine Fragments are being assembled without a stable Name boundary.
-
-#### Readability Principle
-At any moment, a Corpus should be readable as four questions:
-
-> **Shell — Which underlying life am I tracking?**  
-> **Head — Whose visible identity is incorrectly attached here?**  
-> **Arms — What can this body actively do right now?**  
-> **Back — What secondary trait, defense, mobility, or reaction does it currently possess?**
-
-A player should be able to watch a Corpus Disperse, see a Fragment physically change bodies, and immediately understand why the next creature now possesses that capability.
-
-## If the Party Does Not Intervene
-
-Keep every Named Boundary already earned. Do not erase Names to reset the board. Tom remains at the cemetery; the surviving unresolved field can quiet again when the immediate confrontation ends, without resolving Old Town. The later Sunny encounter remains available.
+Record the **six authored Names and graves**, unresolved lives and partial results, any Party deductions about the **internal outbreak and deliberate burning**, and the state of Tom and the district. If Darkwing withdraws before completing all six, keep every Named Boundary and the actual surviving encounter state; don't reset earned progress. The field may quiet again without being healed.
 
 :::design
-The source supplies six fixed life kernels despite its one-Corpus-per-player phrasing. For a different table size, retain the six lives and reduce simultaneous active bodies if needed; do not invent new historical lives or discard the final Naming requirement without a balance pass.
+The source defines **six fixed lives** even when the active-body count is expressed as one Corpus per PC. For a different party size, retain all six lives and adjust simultaneous active bodies rather than adding or removing historical identities.
 :::

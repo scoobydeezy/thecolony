@@ -1571,3 +1571,50 @@ Extends the user's Act I heading standardization (A Life, Containment, Duskwood,
 - **Nesting fixes:** Witness Me's six rooms and Secret Storage Cache go under Waypoint Clues (`####`). The Breach's two empty wrappers (Return to Service, Reinitialization and Recapture) are siblings, so nothing goes deeper than `####`. No file skips a level; `# Encounter` is the only h1.
 - **Left as is:** Witness Me's two `### Set the Hearth` sections (an overview and the action reference; already duplicated, at `###` and `##`).
 - Checks: validator clean; GM build 447 pages / 192,303 links clean (no anchor depended on a renamed heading); privacy scan 914 files clean.
+
+## 2026-12-08 — Act II/III events and encounters restructured to the Act I pattern (user request)
+
+User choices: restructure and fill the pattern's gaps with new writing; embed each encounter's main opposition; all 24 files in one pass. The spec was derived from A Life, Duskwood, Bad Maps, Containment, Prisoners, The House of Abiding, The Calling and An Opportunity.
+
+- **Encounters (11)**, in this order:
+  - a heading-less `:::gm-note` (At the table, Faction spotlight where one faction is central, Encounter objective / Trigger / Track / Finish from the old `## At the Table`);
+  - `## Before Play` as bold-labelled bullets, with Table Components;
+  - the narrative scene(s), with GM truth in `:::secret`;
+  - `# Encounter`;
+  - `## Running the …`, holding:
+    - a Keep in view table;
+    - `### Encounter Setup` with who-wants-what bullets;
+    - `### Creatures` / `### Sources` / `### Hazard` embeds;
+    - `### Rules` (Tactics, What the Party Can Do, then the encounter's own procedures);
+    - `### Staging the …`;
+    - the resolution mechanics;
+  - `## Resolution` with `### GM Notes`;
+  - the closing sections (If the Party Does Not Intervene, Printed Evidence, Front Handoff last for the Act III fronts).
+- **Embeds:**
+  - Old Town: the Corpus.
+  - Shape: the Shape and the Face.
+  - Playing for Keeps: the Occlusion and the Corrupted Engram.
+  - Revolutionaries: the six rescuers and the extraction tunnel.
+  - Witness Me: the House Keeper and the Veiled House.
+  - Sunny: Veiled Sundara and the Shambler Troop.
+  - The Breach: the Mother, her Source, the Central Scar, Sheep Duty and the observation beam.
+  - Milltown: the Flood and the Floodwarden.
+  - The Tangled Web: the Counterfeit Weaver and the Spider Focus.
+  - The Open Door: the Welcome.
+  - The Burden: the Book of Names.
+  - Supporting cast stays linked.
+- **Events (13):** the gm-note (At the table, Faction spotlight for the five single-faction events, Entering question); Before Play bullets; scenes in play order, with the old Opening State folded into the first scene and GM truth in `:::secret` or a GM-facing section; `## Outcomes and Handoff` last.
+- **The Burden** (finale overview) has no narrative scene and no objective line. Contribution Strength stays a `###` with faction `####` and outcome `#####`: the only place deeper than four levels. Its four phase pages are unchanged.
+- **Text conservation:** a checker compared each file with its pre-restructure snapshot. No body sentence was lost. The remaining "missing" lines are:
+  - removed headings;
+  - the "Objective:" → "Encounter objective:" relabel;
+  - Revolutionaries' "procedure above" → "below" (the procedure moved);
+  - The Open Door's response table turned into bold-led bullets, word for word.
+  - Frontmatter is byte-identical.
+- **New writing** (506 sentences: gm-note lines, Keep in view cells, who-wants-what bullets, beat headings, transitions) is listed per file in `RESTRUCTURE-REVIEW.md` for the user to review.
+- **Depth:** after the restructure, Old Town's six-bodies prep, Witness Me's waypoint rooms and Set the Hearth steps, and The Tangled Web's evidence key were raised to `###` sections so their parts sit at `####`.
+- **For the author:**
+  - Playing for Keeps' stopped-branch text says neither Vara's nor Marek's record is the hidden subject, while its GM Key maps two of the five OCC records to them. The new Vara bullet avoids taking a side.
+  - The Manor keeps its existing inline "At the table:" paragraph about the map, so the file has two such labels.
+  - The Light Remains has two near-duplicate lines side by side ("The light remains", and Silas's closing note) after its summary paragraphs were spread into their sections.
+- Checks: validator clean; GM build 447 pages / 192,504 links clean; privacy scan 915 files clean; designer build 467 pages / 205,830 links clean.

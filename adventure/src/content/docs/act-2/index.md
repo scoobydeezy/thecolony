@@ -23,73 +23,138 @@ part:
       arrangement: sequence
 ---
 
-## The Act in Brief
+## The Questions of Act II
 
-Start with [Preparing Act II](/docs/act-2/preparing-act-2/). Each encounter lists its own table components; the application or your own notes carry the played state between routes.
-
-The Reading has changed what the Party can recognize, not settled what the Colony should do. Presence leads the stopped path toward the Manor; absence leads the successful path there. Five investigations expose useful institutional methods and the mistakes hidden inside them.
-
-## The Act Question
+The Reading has revealed what the Colony does to its Keepers. It has not settled whether that burden should continue to be carried in the same way—or who is responsible for what happens next.
 
 :::branch{when=path.the-reading-is-stopped}
 > **What did the Party save, and what did it leave unresolved?**
 :::
 
 :::branch{when=path.the-reading-succeeds}
-> **Who did the Party agree to forget, and what remains after the system works?**
+> **What did the Reading take from the Party, and what remains after the system works?**
 :::
 
-On both paths, the shared deeper question is:
+Both paths confront the same underlying question:
+
+> **What has the Reading left the living responsible for?**
+
+To begin answering it, Darkwing must learn something the Colony's institutions have spent generations approaching from different directions:
 
 > **What information is required before a forgotten life can be reconstructed truthfully?**
 
-## Emotional Progression
+## The Shape of the Act
+
+Act II begins with the consequences of the Reading and ends when the Colony's competing answers can no longer coexist without consequence.
 
 :::branch{when=path.the-reading-is-stopped}
-> **Relief → opportunity → doubt → responsibility**
+**Relief → opportunity → doubt → responsibility**
+
+Vara survives. No immediate catastrophe follows, but the Order's authority is shaken and every faction begins reconsidering what is possible. Uldren seeks a refuge where Vara can remain a person rather than become another institution's symbol. Her presence leads Darkwing to the Manor.
 :::
 
 :::branch{when=path.the-reading-succeeds}
-> **Absence → pursuit → recognition → responsibility**
+**Absence → pursuit → recognition → responsibility**
+
+The Reading succeeds. Vara is forgotten, but the Party's relationships with her leave material and emotional traces that the Ritual cannot neatly erase. Perrik's records expose new contradictions, leading Darkwing toward an apparently ownerless Manor. Her absence leads them there.
 :::
 
-## Routes Through the Act
+Both paths discover the same annotated map, the same unanswered questions, and a Colony whose institutions are already moving.
 
-The routes are optional and independent: Name at Old Town, Form at Pilgrim’s Rest, Memory in the Vault, Choice in the tunnel, and Context in the Veiled House. About two substantial investigations is the pacing expectation; no completion count or full Keystone collection gates the endgame. The Clearing House remains a support resource throughout.
+## The Manor
 
-## Pressure and Convergence
+The Manor is the turning point between following the Colony's mysteries and choosing which ones to confront.
 
-Use faction operations as a soft clock: seals, recalls, relocation, preparation and independent NPC choices. The Confluence begins when investigation becomes implementation. The Observer’s complete reveal ends the act.
+Its map identifies places where the Observer has recognized contradictions, institutional failures, and unanswered questions. These annotations provide genuine leads without prescribing their order or importance.
 
-On the stopped path, the eclipse begins during the Confluence and Vara’s completed second attempt is rejected. On the successful path, the Observer’s question helps restore Relationship and the eclipse then begins without a new Reading. Act III opens with the eclipse already underway on both paths.
+The Manor's resident remains unseen. For now, the Party encounters his work rather than the person behind it.
 
-## What Changes by the End
+The map opens several investigations, but the Colony is not a collection of problems waiting patiently to be solved. Every faction has its own priorities, agents, and resources. Darkwing's freedom to investigate does not suspend anyone else's freedom to act.
 
-Record recovered Identity, Keystone access, people and Assets preserved, faction stance, open personal promises and what the Party asked Vara to carry. No completed route makes its institution wholly right. Missing lessons remain locally available when needed later.
+## The Investigations
 
-## Resources: the Clearing House
+Five substantial routes explore different components of Identity. Each demonstrates a useful institutional method, the truth that method can recover, and the danger of treating that truth as complete.
 
-:ref[The Clearing House]{#location.clearing-house} is circled on the Observer's map. :ref[Perrik]{#npc.perrik-tallow} and the :ref[Claims Registry]{#asset.claims-registry} are Act II's **cross-reference engine**: the Party can revisit them between substantial routes and bring whatever it has recovered.
+- **Name — Old Town / The Shattered.** A correct Name establishes which fragments belong to one life. Exposing what was hidden does not necessarily repair what was harmed.
+- **Form — Pilgrim's Rest / Cult of the Unknown.** Recognition can supply a convincing shape without proving that shape is true. Receiving the unknown does not grant authority to define it.
+- **Memory — Engram Vault / EGRESS.** A remembered experience can be genuine even when the person reconstructed from it is false. Accurate preservation is not complete understanding.
+- **Choice — Dawn's Tunnel / Dawn Assembly.** A person's decisions are part of their Identity, including decisions others believe were mistaken. Rescue becomes coercion when the person being rescued loses the right to refuse.
+- **Context — Veiled House / Witnesses.** Correct objects and relationships can produce false conclusions when separated from the circumstances that gave them meaning.
 
-The Claims Registry traces the material wake a life leaves: property, debt, dependents, payments, maintenance, inheritance, contracts, civic obligations and supply chains. For example:
+The routes are independent. One does not unlock another, and no particular order is required.
 
-- Broken Bell evidence can expose Old Town ownership discontinuities.
-- An EGRESS subject number can be connected to a vanished household.
-- Dawn excavation evidence can reveal historical purchases or false property claims.
-- A Veiled House object can be traced through taxes, repairs or transfers after its owner was forgotten.
+About two substantial investigations is the expected pace, not a completion requirement. The Party may pursue more, but faction activity continues while it does so.
+
+No fixed number of completed routes or collected Keystones gates the endgame. Identity lessons not experienced here remain discoverable through local evidence when they become necessary later.
+
+## The Clearing House
+
+:ref[The Clearing House]{#location.clearing-house} is another location circled on the Manor map, but it is not a sixth substantial route.
+
+:ref[Perrik]{#npc.perrik-tallow} and the :ref[Claims Registry]{#asset.claims-registry} provide a cross-reference resource the Party can revisit throughout the act.
+
+The Registry traces **Pattern** through the material consequences of a life: property, debts, dependents, contracts, purchases, maintenance, inheritance, and obligations. Evidence recovered from the other routes can be brought to Perrik, who may reveal connections no single institution could recognize.
 
 > **Forgetting a person does not erase what their life changed.**
 
-Bring a specific record, object, obligation or absence. Perrik traces a material connection and explains its limits; he does not conjure an absent Name from accounting. The Party does not need to own the Claims Registry: reliable access to Perrik and the Clearing House can be enough to make Pattern available later. Record any bargain, personal trust or access restriction established here for his finale contribution.
+Perrik can establish material connections, not conjure missing Names or recover an entire Identity from accounting alone. Reliable access to his expertise may be as valuable as possession of the Registry itself.
 
-The local administrator cares about the Colony's functioning; the wider Consortium also sees commercial value in contracts that remain reliable here. Keep those motives distinct when negotiating.
+The local administrator's commitment to practical continuity and the wider Consortium's commercial ambitions remain distinct interests.
 
-:::design
-The Clearing House should not become a sixth full encounter (Campaign Outline, "Manor Support Node — Aspis / The Clearing House").
+## The Confluence
+
+The Confluence begins when investigation becomes implementation.
+
+As Darkwing uncovers partial truths, the Colony's factions begin acting upon their own. The Order moves to preserve stability, reformers organize, researchers implement new procedures, and rival institutions pursue contested people and Assets.
+
+Use the between-session Colony Turns to establish this movement. Show the results through visible changes: recalled patrols, sealed facilities, relocated Assets, public declarations, preparations, and personal decisions.
+
+The Confluence is not triggered by a route count or a predetermined session boundary. It emerges when competing operations and the consequences of the Reading create a collision Darkwing can no longer address through isolated investigations.
+
+The Party must decide what to protect, whom to support, what to oppose, and which partial answers might be made compatible.
+
+No faction should emerge wholly vindicated.
+
+> **Every institution has learned something true. None has learned enough to act without consequence.**
+
+## The Observer
+
+The first visit to the Manor revealed a map of the Colony.
+
+The second reveals the person who drew it—and the Party's place within his work.
+
+After the Confluence, :ref[The Observer]{#npc.silas-venn} invites Darkwing back to the Manor. He reveals that he has been studying how institutions preserve their answers after forgetting the questions that produced them.
+
+He has not manufactured the Colony's crisis or orchestrated the Party's decisions. He has been watching what outsiders do when inherited answers prove insufficient.
+
+The Colony is his evidence. **The Party is his experiment.**
+
+:::branch{when=path.the-reading-is-stopped}
+The eclipse has already returned during the Confluence. Vara's second completed Reading fails to restore the old equilibrium. The Observer's revelation occurs while the consequences of that failure are unfolding.
 :::
 
-## Suggested Pacing
+:::branch{when=path.the-reading-succeeds}
+The Observer asks the Party to confront the relationship preserved within its accumulating evidence of a forgotten person. By truthfully recognizing who Vara was to them, Darkwing reopens a connection to the Book's inheritance. The eclipse begins without another Reading.
+:::
 
-Allow each investigation its full procedure and aftermath. Session numbers are planning estimates. Communicate urgency through visible consequences rather than cutting off a third route by fiat.
+Both paths enter Act III with the eclipse underway and the inherited solution unable to restore the old equilibrium.
+
+## What to Carry Forward
+
+Act II does not end with a completed investigation. It ends with the Party having changed the conditions under which the Colony must confront its inheritance.
+
+Record the Identity components recovered, Keystone access, Assets and people preserved or lost, faction relationships, active operations, personal promises, and the consequences of choices made around Vara.
+
+Pay particular attention to what the Party has asked Vara to carry, whether her agency was respected, and which institutions have acquired the power to act upon their conclusions.
+
+The Party has learned enough to recognize that the Colony's answers are incomplete.
+
+Act III will ask what happens when those answers fail together.
+
+## Preparing the Act
+
+Begin with [Preparing Act II](/docs/act-2/preparing-act-2/). Prepare the Reading-specific opening, the Manor map and available leads, the current faction state, and the operational consequences already established by play.
+
+Each route owns its encounter components. The campaign application carries the evolving state of factions, characters, Assets, and goals between sessions.
 
 ::part-contents
