@@ -106,8 +106,8 @@ The two Reading paths approach this crisis differently:
 
 | Path | What Happens |
 |---|---|
-| **The Reading Is Stopped** | The eclipse returns amid :ref[The Confluence]{#event.the-confluence}, as Vara's interrupted Reading is resumed. The Observer reveals himself afterward. |
-| **The Reading Succeeds** | :ref[The Observer]{#event.the-observer} reveals himself first. As the Party's reconstruction of Vara becomes sufficiently coherent, the eclipse returns without another Called Keeper beginning a Reading. |
+| **The Reading Is Stopped** | The eclipse returns amid :ref[The Confluence]{#event.the-confluence}, as Vara's interrupted Reading is resumed. The Observer reveals himself afterward, in :ref[Totality]{#event.totality}. |
+| **The Reading Succeeds** | The eclipse also returns amid :ref[The Confluence]{#event.the-confluence}: as the Party's reconstruction of Vara becomes sufficiently coherent, it begins without another Called Keeper beginning a Reading. The Observer reveals himself afterward, in :ref[Totality]{#event.totality}. |
 
 In both cases, the returning eclipse reveals that the Colony's inherited solution can no longer restore the stability it once provided.
 

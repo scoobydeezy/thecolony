@@ -1618,3 +1618,14 @@ User choices: restructure and fill the pattern's gaps with new writing; embed ea
   - The Manor keeps its existing inline "At the table:" paragraph about the map, so the file has two such labels.
   - The Light Remains has two near-duplicate lines side by side ("The light remains", and Silas's closing note) after its summary paragraphs were spread into their sections.
 - Checks: validator clean; GM build 447 pages / 192,504 links clean; privacy scan 915 files clean; designer build 467 pages / 205,830 links clean.
+
+## The Observer and Eclipse consolidated into Totality (2026-12-25)
+
+User ruling: the Act II event *The Observer* and the Act III event *Eclipse* are merged into **Totality**, which already holds their scenes. Both events had their bodies emptied to "DELETE THIS EVENT".
+
+- **Deleted through the API** (`DELETE /api/narrative/events/{id}`; files and DB rows removed): `event.the-observer` (6e2cbd25-…), `event.eclipse` (63813803-…).
+- **Connections redirected:** The Confluence → Totality (thread.the-observer), and The Manor's stopped variant → Totality (thread.the-observer). The deleted events' own outgoing edges (Observer → Eclipse on thread.the-reading and thread.the-keeper; Eclipse → Totality on thread.the-reading) now sit inside Totality itself and were dropped, not redirected. Follow-up (user): The Confluence → Totality now also carries thread.the-reading and thread.the-keeper, so both threads still run from Act II into Totality.
+- **Totality:** `order` 2 → 1 (now first in Act III › Catastrophe). Added the links it took over (asset.ritual-chamber, npc.silas-venn) and the Observer provenance (Campaign Outline › The Observer Reveal; Character Briefs › The Observer - Silas Venn › Relationship to the Party / The Manor).
+- **Prose refs → Totality:** The Confluence (handoff, outcome, design note; dropped the stale "update The Observer" instruction), silas-venn.md (second visit), running/reading-and-branches.md (path table, rewritten so that the eclipse begins at the Confluence on both paths and the Observer reveals himself in Totality).
+- **Sources:** migration-map `narrative.observer-timing` targets → [the-confluence, totality] plus a 2026-12-25 reconciliation line; removed from `campaign.remaining-chapters`; coverage.yaml homes/citedBy updated. Historical review records (narrative-canon-check, remaining-reconciliation, narrative-outline, etc.) left as written.
+- Checks: validator clean (379 entities).

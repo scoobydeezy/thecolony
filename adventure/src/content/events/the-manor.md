@@ -45,7 +45,7 @@ variants:
     synopsis: >-
       Uldren needs somewhere outside the Order's immediate control where Vara will not become Dawn's political centerpiece. Witness records identify a large Manor from which possessions were once recovered after its owner could no longer be established; the house is believed to be empty. The Party brings Vara there as an improvised safe house and finds subtle evidence that someone still maintains and uses the property. Inside is a detailed annotated map of the Colony, its factions, and several actionable leads.
     leadsTo:
-      - to: event.the-observer
+      - to: event.totality
         thread: thread.the-observer
       - to: event.the-broken-bell
         thread: thread.the-reckoning-is-coming

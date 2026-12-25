@@ -300,7 +300,6 @@ documents:
       basis: rule
       status: in-progress
       citedBy:
-        - event.eclipse
         - event.the-manor
         - event.the-morning-after
         - thread.crescent-island
@@ -413,7 +412,7 @@ documents:
       lines: 26
       subheadings: 1
       home:
-        - event.the-observer
+        - event.totality
         - thread.the-observer
       basis: provenance
       status: migrated
@@ -436,7 +435,6 @@ documents:
       lines: 65
       subheadings: 5
       home:
-        - event.eclipse
         - event.totality
       basis: provenance
       status: in-progress
@@ -748,9 +746,8 @@ documents:
       basis: name
       status: in-progress
       citedBy:
-        - event.eclipse
         - event.the-manor
-        - event.the-observer
+        - event.totality
         - thread.the-manor
         - thread.the-observer
       concepts:

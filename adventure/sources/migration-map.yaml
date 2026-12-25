@@ -181,7 +181,7 @@ concepts:
   # Narrative rulings (ADVENTURE-BOOK-PLAN.md §13), recorded once the event files existed.
   narrative.observer-timing:
     status: migrated
-    targets: [event.the-confluence, event.the-observer, event.eclipse]
+    targets: [event.the-confluence, event.totality]
     provenance:
       - { doc: Campaign Outline, heading: Session 8 — The Confluence > If the Reading Was Stopped, role: states, reconciled: true }
       - { doc: Campaign Outline, heading: Session 8 — The Confluence > If the Reading Succeeded, role: states, reconciled: true }
@@ -190,6 +190,7 @@ concepts:
       - { doc: Character Briefs, heading: The Observer - Silas Venn > Relationship to the Party, role: states, reconciled: true }
     reconciliation:
       - "2026-11-18 (user): The Observer ends Act II and holds the whole reveal, in either order. Reading stopped: the eclipse begins at the Confluence, then the Observer calls the Party back. Reading succeeded: the Observer reveals himself, then the eclipse begins. Eclipse opens Act III with the eclipse already begun. Both source documents were edited to say so."
+      - "2026-12-25 (user): The Observer and Eclipse are consolidated into Totality, which opens Act III. On both paths the eclipse begins at the Confluence; the Observer's reveal happens in Totality. The two events were deleted."
 
   narrative.final-reading:
     status: migrated
@@ -213,7 +214,6 @@ concepts:
     targets:
       - event.aletheia
       - event.an-opportunity
-      - event.eclipse
       - event.prisoners
       - event.the-broken-bell
       - event.the-calling
@@ -223,7 +223,6 @@ concepts:
       - event.the-light-remains
       - event.the-manor
       - event.the-morning-after
-      - event.the-observer
       - event.the-thin-place
       - event.the-veiled-house
       - event.the-way-out

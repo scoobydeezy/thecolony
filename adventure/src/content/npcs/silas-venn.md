@@ -164,7 +164,7 @@ Its anomalous legal status, uncertain relationship to the Claims Registry, and l
 The Manor contains his annotated map, accumulated observations, faction patterns, and evidence of ongoing habitation. The Party first encounters the place before encountering him.
 The two Manor visits frame Act II:
 **First visit:** The Party sees the board.  
-**Second visit:** After the Confluence, the Observer invites Darkwing through an impossible threshold back to the Manor, and the Party learns that it is on the board. If the Reading was stopped, the eclipse has already begun at the Confluence. If the Reading succeeded, his full revelation precedes the eclipse. See :ref[The Observer]{#event.the-observer} for the scene’s branch timing.
+**Second visit:** After the Confluence, the Observer invites Darkwing through an impossible threshold back to the Manor, and the Party learns that it is on the board. If the Reading was stopped, the eclipse has already begun at the Confluence. If the Reading succeeded, his full revelation precedes the eclipse. See :ref[Totality]{#event.totality} for the scene’s branch timing.
 
 ## Relationship to the Keeper’s Father
 
