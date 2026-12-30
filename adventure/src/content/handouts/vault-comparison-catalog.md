@@ -41,7 +41,7 @@ audience: players
 :::
 
 :::gm-note
-**Before distributing the authentic comparison catalog:** Replace **`[RECORDED NAME TBD]`** with the PC's forgotten sister's established archival name. **Never identify her as the PC's sister in the player-facing table**; that relationship remains something to uncover. If the name has not been established, keep the placeholder on the GM draft and resolve it before handing out the candidate list.
+**Before distributing the authentic comparison catalog:** Replace **`[RECORDED NAME TBD]`** with the PC's forgotten sister's established archival name. **Never identify her as the PC's sister in the player-facing table**; that relationship remains something to uncover. If the name has not been established, keep the placeholder on the GM draft and resolve it before handing out the candidate list. See [Integrating Player Characters](/docs/running/integrating-player-characters/).
 
 Reveal the **five matching OCC records** during the surface archive search in *The Institute*.
 

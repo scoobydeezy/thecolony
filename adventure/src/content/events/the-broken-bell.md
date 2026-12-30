@@ -73,7 +73,7 @@ This is a gathering place for people with few other welcoming doors: Fractured r
 :::read-aloud
 The room behind the bar is small. A kettle warms on a little stove; mismatched chairs crowd around a heavy table. Old pamphlets have been pinned beside notices written in several hands, with official responses tucked under their corners. Curtains are drawn across a broad window.
 
-Three people are in the room. A woman at the table is leaning over a set of documents. Another stands near the far wall, one shoulder against the plaster, watching you enter.
+Three people are in the room. A dark-skinned woman with buzzed hair is at the table is leaning over a set of documents. A red-haired orc woman stands near the far wall, one shoulder against the plaster, watching you enter.
 
 And a tengu with an eyepatch is halfway through reaching for a cup when he sees you.
 

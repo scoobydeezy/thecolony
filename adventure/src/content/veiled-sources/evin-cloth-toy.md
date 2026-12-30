@@ -50,10 +50,10 @@ For the Infant manifestation only, a Dispersal's Stabilization Window uses a Rec
 
 At :ref[Containment]{#encounter.containment}, scheduled medication given to Gressa before her assigned orderly administers it first triggers a **Caretaker / Pattern** reconstruction. Its condition is continued care substantially reproducing Evin's recurring caretaker Patterns. The existing Relationship suppression does not suppress this new Pattern profile. These routes develop the missing truth; recognizing mother and child alone cannot Restore the whole life during Bad Maps.
 
-### Routed into the EGRESS Cell
+### Routed into EGRESS Containment
 
-The cell is a new vessel for this same Weight, not another Source. It is fixed, has Capacity II, and uses an engineered care-loop scaffold. After routing, the Caretaker’s Reconstruction Condition is that the scaffold remains powered and active. Transfer preserves the Source’s statistics and current state.
+At :ref[Containment]{#encounter.containment}, EGRESS can route this Weight out of Gressa into a compatible Class II **receiving object**. That object becomes the new vessel for the same Weight, not another Source. EGRESS then holds it in a small windowed compartment in Cell 11 of Occlusion Containment, like the other registered Sources, inside an engineered care-loop scaffold. After routing, the Caretaker's Reconstruction Condition is that the scaffold remains powered and active. Transfer preserves the Source’s statistics and current state.
 
-While the facility functions, its boundary prevents the Incursion from crossing, being forced across, or targeting beyond the cell. Failure of that boundary leaves ordinary Veiled rules in force; it neither destroys nor resolves Weight. Pattern Restoration before routing permits a Stabilized, Unanchored state. Classification alone leaves an unresolved Nurse and Bed continuing their routine.
+While the facility functions, the cell's boundary prevents the Incursion from crossing, being forced across, or targeting beyond the cell. Failure of that boundary leaves ordinary Veiled rules in force; it neither destroys nor resolves Weight. Pattern Restoration before routing permits a Stabilized, Unanchored state. Classification alone leaves an unresolved Nurse and Bed continuing their routine.
 
 Use :ref[Tuned Suppression]{#rule.containment section="Tuned Suppression"} and :ref[Controlled Routing]{#rule.containment section="Controlled Routing"}; the reconstruction profiles are :ref[Infant]{#creature.evin-infant} and :ref[Caretaker]{#creature.evin-caretaker} with :ref[the Bed]{#creature.caretaker-bed}.

@@ -2,7 +2,7 @@
 title: "Character Progression and Rewards"
 description: "The expected party level, rewards, treasure, and Keystones as rewards."
 sidebar:
-  order: 6
+  order: 7
 readiness:
   status: compiled
 canon:

@@ -4,7 +4,7 @@ id: npc.tavia-rusk
 slug: tavia-rusk
 name: Tavia Rusk
 role: Shattered Cell Operative
-ancestry: Human
+ancestry: Orc
 class: Rogue
 background: Bounty Hunter
 level: 8

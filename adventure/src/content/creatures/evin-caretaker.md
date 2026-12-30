@@ -40,7 +40,7 @@ strikes:
     type: melee
     bonus: 26
     damage: 3d8+12 bludgeoning
-    traits: [reach 15 feet, nonlethal]
+    traits: [reach 15 feet]
 provenance:
   - doc: Creatures
     heading: Evin Peakwalker Reconstruction (Caretaker / Nightmare Nurse) — Creature 13

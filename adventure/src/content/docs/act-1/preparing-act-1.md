@@ -24,19 +24,11 @@ Each encounter lists its own table components under **Table Components**, separa
 ### A Forgotten Connection
 
 :::secret
-Before play, identify one PC whose established backstory has room for a sibling they cannot remember.
-
-At some point in the past, that sibling left home, traveled independently to the Colony, and eventually became a Keeper. They completed the Reading before Marek Cairn and were Forgotten.
-
-The PC has no memory of their sibling's existence and need never have visited or heard of the Colony.
-
-Establish the sibling's name, their approximate history, and a few details of the relationship that once existed. These might survive in an inexplicable family possession, a familiar habit, a document, or an emotional association the PC cannot explain.
-
-Do not contradict established character history or dictate how the PC must feel upon learning the truth. Leave room for the player to help give the recovered relationship its meaning.
+Before play, identify one PC whose established backstory has room for a **sister** they cannot remember. She traveled independently to the Colony, became a Keeper, and completed the Reading before Marek Cairn. The PC has no memory of her and need never have visited or heard of the Colony.
 
 Throughout Act I, Vara should take a particular interest in this PC. She may give them her first nickname, seek out their opinion, or gravitate toward them when uncertain. Let that attachment develop according to how the PC responds.
 
-The sibling's identity should not be revealed before the Reading. Their story becomes a recurring personal thread through Act II and may find its resolution during the final reconstruction.
+Don't reveal the sister before the Reading. Her archival name must be fixed before *The Institute*, and the PC remembers her in *Totality*. [Integrating Player Characters](/docs/running/integrating-player-characters/) covers the PC Integration Pass, her history and surviving evidence, Vara's relationship with the PC, and a preparation worksheet.
 :::
 
 ## Prepare by Story Stage

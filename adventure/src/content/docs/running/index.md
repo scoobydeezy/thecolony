@@ -37,6 +37,8 @@ Read [The Campaign at a Glance](/docs/running/campaign-at-a-glance/) for the pre
 
 Use [How to Use This Book](/docs/running/how-to-use/) for navigation and markers. [Preparing Act I](/docs/act-1/preparing-act-1/) covers the act's preparation; each encounter lists its own table components. Choose a few details from [The Colony](/docs/setting/) that make the place worth knowing.
 
+Once the actual Party is known, complete the PC Integration Pass in [Integrating Player Characters](/docs/running/integrating-player-characters/). One PC's forgotten sister must be prepared before the first session.
+
 ## Between Sessions
 
 [The Colony Turn](/docs/running/colony-turn/) turns recorded consequences into the next session's starting world. [Preparing and Running Sessions](/docs/running/preparing-and-running-sessions/) turns those changes into situations the Party can understand, enter, and influence. In Act III, :ref[Act III Front Outcomes]{#rule.act-three-fronts} connects the five fronts to the finale.

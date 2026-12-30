@@ -5,7 +5,7 @@ name: The Guards
 status: draft
 level: 10
 rarity: common
-size: Medium
+size: Large
 traits:
   - Veiled
   - Echo

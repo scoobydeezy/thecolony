@@ -46,4 +46,4 @@ provenance:
 **Cradling Arms:** she ordinarily does not target intruders unless they threaten the basin or actively obstruct the fry.
 
 ### Labor Cry ◆◆
-**AUDITORY, MENTAL** — Every creature that can hear the Mother within **40 feet** attempts **DC 34 Fortitude**: critical success unaffected; success **deafened** until the start of its next turn; failure **deafened** until the end of its next turn and **stupefied 1** for that duration; critical failure as failure plus **stunned 1**. **Frequency:** once every 1d4 rounds, rolled after use. A loud, telegraphed Cry can visibly strain overhead braces and trigger the Beam hazard below; it need not be an aggressive tactical choice.
+**AUDITORY, MENTAL** — Every creature that can hear the Mother within **40 feet** attempts **DC 34 Fortitude**: critical success unaffected; success **deafened** until the start of its next turn; failure **deafened** until the end of its next turn and **stupefied 1** for that duration; critical failure as failure plus **stunned 1**. **Frequency:** once every 1d4 rounds, rolled after use. It need not be an aggressive tactical choice.

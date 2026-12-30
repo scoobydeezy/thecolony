@@ -2142,7 +2142,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       confirmed: true
@@ -2161,7 +2160,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2192,7 +2190,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2213,7 +2210,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2234,7 +2230,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2255,7 +2250,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2276,7 +2270,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2297,7 +2290,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       confirmed: true
@@ -2316,7 +2308,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2337,7 +2328,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2358,7 +2348,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       confirmed: true
@@ -2377,11 +2366,9 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
-        - hazard.observation-beam
         - hazard.sheep-duty
       confirmed: true
       note: Compiled or retained as design guidance; see remaining-reconciliation.yaml and MIGRATION-REVIEW.md. Range homes identify the owning chapter and supporting references.
@@ -2399,7 +2386,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       citedBy:
@@ -2420,7 +2406,6 @@ documents:
         - creature.the-mother
         - creature.egress-security-frame
         - hazard.sheep-duty
-        - hazard.observation-beam
       basis: name
       status: in-progress
       confirmed: true

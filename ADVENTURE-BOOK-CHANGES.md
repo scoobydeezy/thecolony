@@ -1629,3 +1629,76 @@ User ruling: the Act II event *The Observer* and the Act III event *Eclipse* are
 - **Prose refs → Totality:** The Confluence (handoff, outcome, design note; dropped the stale "update The Observer" instruction), silas-venn.md (second visit), running/reading-and-branches.md (path table, rewritten so that the eclipse begins at the Confluence on both paths and the Observer reveals himself in Totality).
 - **Sources:** migration-map `narrative.observer-timing` targets → [the-confluence, totality] plus a 2026-12-25 reconciliation line; removed from `campaign.remaining-chapters`; coverage.yaml homes/citedBy updated. Historical review records (narrative-canon-check, remaining-reconciliation, narrative-outline, etc.) left as written.
 - Checks: validator clean (379 entities).
+
+## Integrating Player Characters (2026-12-28)
+
+New Introduction page `docs/running/integrating-player-characters.md` (sidebar order 5, before Preparing and Running Sessions). Source: the PC integration brief, saved with the user's corrections as `adventure/sources/integrating-player-characters-brief.md`.
+
+- **User corrections over the brief:** the thread is **required** and prepared before Session 1. The sister's archival name must be fixed before *The Institute* / *Playing for Keeps*. The PC fully remembers her at the start of Act III, in *Totality* (The Last Straw).
+- **Aligned with existing canon:** the relationship is a **sister** (an adult Keeper, Read before Marek; authentic record E-1.52/a/R121-2, OCC E-9.73/c-OCC/R122-3, profile Adult / Keeper / Long-Term). The brief's distant-relative and Aletheia-as-ancestor options were dropped. "Session 3 investigation" became The Incursion Investigation.
+- **Darkwing note** (brief §18): in a `:::design` block, per the user's ruling. Designer build only; the privacy scan is clean.
+- **Sidebar:** Preparing and Running Sessions 5 → 6, Character Progression and Rewards 6 → 7.
+- **Cross-references:**
+  - `running/index.md` (Before the First Session) and `preparing-and-running-sessions.md` (Preserve Narrative Promises): one link each.
+  - `act-1/preparing-act-1.md` § A Forgotten Connection: shortened to the fixed facts plus Vara's interest. "Sibling" became "sister", and "may find its resolution during the final reconstruction" became the Institute-name and Totality-return timing. Links to the new page.
+  - `handouts/vault-comparison-catalog.md` GM note, `events/totality.md` § The Last Straw, and the `act-3/preparing-act-3.md` payoff row: one link each.
+- **Checks:** validator clean (379 entities, 231 markdown files). The GM build has no "(missing)" refs and all anchors resolve. Privacy scan 915 files clean. The designer build validates and shows the Darkwing note.
+- **Canon-check fixes:**
+  - The page now names The Reading's existing +1 Appeal bonus for the selected PC, and Vara's unexplained fragment of the sister's relationship during the Reading, instead of claiming there is no mechanical effect.
+  - The Prisoners row now matches the event: Vara doesn't volunteer the compass; whoever notices it and asks is up to play.
+  - Rebuilt clean.
+
+## Integrating Player Characters: The Missing Party Member (2026-12-28)
+
+The user's amendment (saved as `adventure/sources/missing-party-member-amendment.md`) adds an **optional** second framework to `docs/running/integrating-player-characters.md`.
+
+- **New `## The Missing Party Member`** (after When Plans Change, before the worksheet). It turns the rotating-GM absence into a mystery. Shared opening: the GM's PC is sent ahead to scout Aspis and misses the rendezvous. Truth is chosen before play:
+  - **Genuine Forgetting:** the mechanism is left undesigned, in `:::secret`. The Scar Horizon rule is offered only as a starting point, with the amendment's prohibitions. This section includes the party-retirement guidance.
+  - **Apparent Forgetting:** Aspis interception, with a fair-misdirection table. Perrik is not complicit, and the story hands off to the next GM.
+  - **Also:** presentation, Through the Acts (renamed from "Across the Campaign" to avoid duplicating the existing heading), Alongside the Other Threads, The Reading and the Finale, guardrails, and two closing truths.
+- **Intro** gets a paragraph naming both frameworks (sister required, Missing Party Member optional). The frontmatter description is updated.
+- **Worksheet:** new `### The Missing Party Member (optional)` with Shared, Genuine, Apparent and Retirement fields.
+- **Design note:** the Vic plan (`:ref` to `pc.vic-the-houseless`, both versions, his parallels, the unresolved list, "do not finalize or canonize") and a line about the master sergeant. GM text says "optional", never "provisional".
+- No entity, finale or app changes.
+- Checks: validator clean; privacy scan clean (383 snippets); the GM build has no Vic text and the designer build does; the Scar section ref resolves.
+- Canon-check fix: the canon mission order in The Calling names no scout, so The Advance Assignment now tells the GM to add a line to it or issue a separate earlier order. The handout itself is unchanged. The succeeds-path deduction is reworded as a gradual discovery. Rebuilt clean.
+
+## The Breach: build fix, Source embeds, alignment (2026-12-30)
+
+The user reworked `encounters/the-breach.md`, which is now authoritative.
+
+- **Build fix:** the Appendix image `./The Breach — OccCon Pipe Schematic — Player (Revised).svg` (Astro ImageNotFound) and the two `.svg` links were removed. The handout descriptions stay as "to be produced".
+- **Embeds:**
+  - Each `#### Cell NN` now ends with its Source embed (egress-waiting-woman … egress-doorman).
+  - Cell 11 embeds `evin-cloth-toy` § "Routed into EGRESS Containment".
+  - Cell 12 embeds `egress-dragon`, introduced as carried away with the Dragon.
+  - Moved: the Mother's creature and Source embeds to Cell 08; Sheep Duty and the Observation Beam to Cell 04; the Central Scar to § The Central Scar. The old catch-all section was removed.
+- **User rulings applied:**
+  - **Cell effects:** the cell text wins, keeping the reference DCs. Waiting Woman: DC 28 Will, fascinated + enfeebled 1; critical failure adds stupefied 1 and can't move away. Unfixed: DC 30 Fortitude, sickened 1/2, capped at 2. The Background / Optional Containment Effects bullets were rewritten to match, and the passive-occupant list is now 01, 04, 07, 08, 10.
+  - **Sheep:** the vessel is a shepherd's crook (`egress-sheep.md` name and vessel; `sheep-duty.md`). The watcher Frame stands just inside Cell 04, which moved the Observation Beam there. The instant kill now hits the closest creature, Veyra included. Added a GM-leniency note.
+  - **Cell 11:** in `containment.md`, the Weight is routed into a compatible Class II receiving object (EGRESS chooses it; record what it is), which becomes the new Source in a windowed compartment in Cell 11. Updated `evin-cloth-toy.md` (heading renamed) and the Breach's Cell 11 text, table and read-aloud (routed and vacant variants).
+  - **Mother:** her Labor Cry stays in the stat block. The Breach notes her cries are narration unless she is attacked or threatened. `egress-mother.md` now has the vessel behind G-1 and the screen, a still reservoir, the D-8 / P-2 / G-1 procedure in place of the two Interacts, and the Breach's homecoming. The Crafting DC 33 repair and the fry-surge hazard are kept.
+- **Also:**
+  - `egress-dragon.md`: the cell-bound exception no longer applies.
+  - Breach typos fixed: "foritute", "rear of the house", "she sheep".
+  - Index link texts updated; the Central Scar was added.
+- **Noted, not changed:**
+  - Guards are "towering" in the Breach but Medium in the creature file.
+  - The Glassblower's "forced repositioning" has no matching ability.
+  - In Containment the Nurse kills Dr. Fil, but its Open Hand is nonlethal.
+- **Checks:** GM build clean (validator, links, privacy scan). The designer build validates. Every cell renders its Source embed.
+
+## The Breach follow-ups (2026-12-30)
+
+- **Guards:** `creatures/containment-guard.md` size changed from Medium to **Large**, to match "towering".
+- **Glassblower:** the Breach wave text now says it slows the crossing with heat and the molten ground it leaves behind. "Forced repositioning" is gone.
+- **Nurse:** removed `nonlethal` from the Open Hand strike in `creatures/evin-caretaker.md`.
+- **Observation Beam removed:**
+  - `hazard.observation-beam` was deleted through the API (`DELETE /api/content/file`).
+  - Removed its Breach embed, the beam line in Before Play, and the Mother's Labor Cry beam clause.
+  - Removed its 15 lines in `sources/coverage.yaml`.
+- **Sheep suppression and delayed field restoration removed:**
+  - Removed the "Sheep-Specific Suppression" section of `hazards/sheep-duty.md`, and "closed opaque barrier" from its trigger list.
+  - Removed from the Breach: Part II step 7 (warn about Sheep Duty before startup), the "one full round before suppression" warning, the return-to-service and calibration strips in Table Components, the settling-round and one-round-later suppression timing in the Operational Reference, the "Sheep observation" step in the design note, and Nix's "arrangements established during reinitialization".
+  - The cell barriers still come back on at the Homecoming.
+- Checks: GM and designer builds clean (378 entities). Privacy scan clean.

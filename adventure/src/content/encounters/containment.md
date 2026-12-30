@@ -268,7 +268,7 @@ The Party is now in a **controlled clinical/research wing of Occulsion Containme
 
 Veyra Kess, the Institute's Director, receives the Party in the observation wing. **Veyra is a kobold**, impeccably presented, and physically much smaller than most of the researchers nearby. No one seems to notice the difference. Nix supplies technical details; Veyra owns the direction of the research and speaks as someone accustomed to having resources placed at her disposal.
 
-The ward is ordered and carefully controlled: a viewing area, a clearly defined lattice boundary, instruments aimed into a protected observation space, a staff station and a separate receiving cell. One display is calibrated to the **known Baby / Relationship** profile. In addition to the tuned lattice, Gressa has been kept **sedated to reduce the conditions that provoke another Incursion**. The next dose is due; her earlier dose is wearing off.
+The ward is ordered and carefully controlled: a viewing area, a clearly defined lattice boundary, instruments aimed into a protected observation space, a staff station and a separate receiving cell holding a compatible receiving object. One display is calibrated to the **known Baby / Relationship** profile. In addition to the tuned lattice, Gressa has been kept **sedated to reduce the conditions that provoke another Incursion**. The next dose is due; her earlier dose is wearing off.
 
 :::read-aloud
 Nix leads you to a room overlooking a bright observation ward. Copper and dark-metal fittings line its walls, with delicate markings running across glass panels separating the staff stations from the patient area. Instruments hum with a steady, measured rhythm.
@@ -354,7 +354,7 @@ NURSE: “Shhh.”
 
 ### Encounter Setup
 
-**The situation as initiative becomes possible:** The second dose has been administered by the Nurse, Gressa is unconscious inside the tuned boundary, and **Dr. Fil is dead** on the ward floor (or held by the Nurse, as described). The new Pattern has not been classified, and the receiving cell is not ready for it. Place the Nurse, Bed, surviving staff, Veyra, Nix, and any visiting PCs according to the map. The Party may act immediately; the Nurse need not charge them unless they interfere with its idea of care. The death has already happened in the opening and does not repeat.
+**The situation as initiative becomes possible:** The second dose has been administered by the Nurse, Gressa is unconscious inside the tuned boundary, and **Dr. Fil is dead** on the ward floor (or held by the Nurse, as described). The new Pattern has not been classified, and the receiving object is not ready for it. Place the Nurse, Bed, surviving staff, Veyra, Nix, and any visiting PCs according to the map. The Party may act immediately; the Nurse need not charge them unless they interfere with its idea of care. The death has already happened in the opening and does not repeat.
 
 The encounter is a conflict between distinct purposes:
 
@@ -420,7 +420,7 @@ The original :ref[Cloth Toy]{#source.evin-cloth-toy} profile establishes the tra
 
 **Pattern, not resemblance.** The twelve-foot Nurse is an absurdly literal conclusion about the Pattern **someone cared for Gressa**. Its exaggerated cap, apron, instruments, medicines and upright Bed are not evidence that Evin was a professional nurse. The real facts are medication, household supplies, rent, appointments and the continuous work of looking after someone vulnerable.
 
-**First secure the ward.** As the prior sedation begins to wear off, the chart reveals that the next dose was recorded before Dr. Fil could give it. The Nurse administers that dose and kills him; Gressa remains unconscious. The discrepancy is evidence of another Pattern already acting inside a supposedly controlled space. The tuned lattice is still working against the known Baby signature. EGRESS can use its instrumentation to classify the new **Echo / Pattern** profile, creating the possibility of tuned suppression and a receiving cell. That classification is not the same as understanding the life behind it. If the Party disperses or otherwise controls the Nurse, give it breathing room to examine the evidence; do not make an instant knowledge check stand in for documentary investigation.
+**First secure the ward.** As the prior sedation begins to wear off, the chart reveals that the next dose was recorded before Dr. Fil could give it. The Nurse administers that dose and kills him; Gressa remains unconscious. The discrepancy is evidence of another Pattern already acting inside a supposedly controlled space. The tuned lattice is still working against the known Baby signature. EGRESS can use its instrumentation to classify the new **Echo / Pattern** profile, creating the possibility of tuned suppression and a compatible receiving object. That classification is not the same as understanding the life behind it. If the Party disperses or otherwise controls the Nurse, give it breathing room to examine the evidence; do not make an instant knowledge check stand in for documentary investigation.
 
 #### Getting the Records Without Abandoning a Fight
 
@@ -434,12 +434,12 @@ Classification and Restoration must remain distinguishable. A sufficiently class
 
 ### Controlled Routing and Consent
 
-Once Class, Pattern topology, a compatible **Class II** receiving cell and safe working conditions are established, routing can be completed as a supervised procedure **outside initiative**. Do not add an unannounced minigame or failure sequence. The receiver begins **unready**, and the GM marks it ready only when the actual requirements have been met. If the Party insists on attempting transfer during active interference, it must first secure Gressa and the apparatus.
+Once Class, Pattern topology, a compatible **Class II** receiving object and safe working conditions are established, routing can be completed as a supervised procedure **outside initiative**. Do not add an unannounced minigame or failure sequence. The receiver begins **unready**, and the GM marks it ready only when the actual requirements have been met. If the Party insists on attempting transfer during active interference, it must first secure Gressa and the apparatus.
 
-Once the receiving cell is actually ready, Veyra turns toward the apparatus. **Gressa is still unconscious.** Use:
+Once the receiving object is actually ready, Veyra turns toward the apparatus. **Gressa is still unconscious.** Use:
 
 :::read-aloud
-DIRECTOR KESS: “The receiving cell is ready. Keep recording through the transfer.”
+DIRECTOR KESS: “The receiver is ready. Keep recording through the transfer.”
 
 She turns toward Gressa, still asleep beneath her blanket, then looks back to the readings.
 
@@ -454,7 +454,7 @@ Nix can distinguish measured suppression from genuine understanding and will obj
 
 ## After the Incursion
 
-If a transfer proceeds, it frees Gressa from the Class II Weight **without necessarily resolving it**; if the Party insists on waiting for her consent, keep the secured patient and ready apparatus as a pending decision. If the Party establishes only classification, a Nurse still enforcing its routine may continue within a functioning receiving cell. If it truthfully Restores Pattern, the burden may instead remain **Stabilized, Unanchored**. Neither result is automatically Anchoring or Rest.
+If a transfer proceeds, it frees Gressa from the Class II Weight **without necessarily resolving it**. The receiving object becomes the Weight's new Source, and EGRESS later moves it to a small windowed compartment in Cell 11 of Occlusion Containment, as in :ref[The Breach]{#encounter.the-breach}. EGRESS chooses the object; record what it is. if the Party insists on waiting for her consent, keep the secured patient and ready apparatus as a pending decision. If the Party establishes only classification, a Nurse still enforcing its routine may continue within functioning containment. If it truthfully Restores Pattern, the burden may instead remain **Stabilized, Unanchored**. Neither result is automatically Anchoring or Rest.
 
 ### A Glimpse Beyond the Ward
 
@@ -490,4 +490,4 @@ Map specification: :ref[EGRESS Observation Ward]{#map.egress-observation-ward}. 
 
 Use a **70 × 60 foot** ward. Mark Gressa's observation area at one end, the staff exit at the other, a side observation bay, the tuned lattice boundary and a receiving cell beyond an internal partition. Leave a broad working aisle with room for the Nurse's base and independently represented Bed. Place the sedation instruments, chart and **Dr. Fil's unopened next-dose bottle** where they can be seen; show his body and the Nurse's syringe at the opening, rather than staging a second medication reveal.
 
-The existing lattice is labelled with the **known Baby profile**; it does not suppress the new Pattern by proximity. The receiving cell begins **unready for the new profile**. The GM marks it ready only after classification and the routing requirements are met. The map does not create an extra suppression radius or an instant-transfer button. Secure doors and staff passages need physical positions; a successful PC action to reach a control or exit should be adjudicated from the actual map.
+The existing lattice is labelled with the **known Baby profile**; it does not suppress the new Pattern by proximity. The receiving object begins **unready for the new profile**. The GM marks it ready only after classification and the routing requirements are met. The map does not create an extra suppression radius or an instant-transfer button. Secure doors and staff passages need physical positions; a successful PC action to reach a control or exit should be adjudicated from the actual map.

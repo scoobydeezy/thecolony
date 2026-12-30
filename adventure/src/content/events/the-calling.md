@@ -76,6 +76,8 @@ By every assessment available to this Office, the Colony's size, resources, and 
 
 **Your assignment is to ascertain Aspis' interests in the Colony and determine whether its activities warrant intervention by the United Free Opposition.**
 
+**Your associate [GM's PC] has already been sent ahead as an advance scout.**
+
 The Colony's exact location is included in this correspondence. Our intel indicates that Aspis operates in an unofficial capacity as the Colony's primary trading liasons with Isger to the north and Andoran to the south, therefore you should expect to find an administrative Aspis office along a major trade route through the city. Examine the Consortium's operation, corroborate what you are told, and follow any credible leads.
 
 The Colony is an independent political entity. Exercise your infamous discretion, but know you are authorized to act on substantiated threats within your standing field authority. Send an initial report when your findings support one.

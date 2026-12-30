@@ -504,7 +504,7 @@ Allow every willing PC to answer—including *“I don't know.”* Their authent
 :::read-aloud
 And suddenly, you remember her. Varenya Cairn. Vara.
 
-Like a curtain lifting and a spotlight shining on an actor on a stage, the memory of her is vivid and clear.
+Like a curtain lifting and a spotlight shining on a stage, the memory of her is vivid and clear. You see her face, and you remember.
 
 Her obsession with maps. The silly nicknames she gave everyone.
 
@@ -549,7 +549,7 @@ You hear someone scream.
 :::
 
 :::read-aloud
-Behind you, from the doors you just came out of, you hear a new voice.
+Behind you, you hear a new voice.
 
 **THE OBSERVER:** “That, I will admit, I did not see coming.”
 

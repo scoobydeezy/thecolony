@@ -2,7 +2,7 @@
 title: Preparing and Running Sessions
 description: Turn the Colony's changing state into situations the players can understand, enter, and influence.
 sidebar:
-  order: 5
+  order: 6
 readiness:
   status: compiled
 canon:
@@ -65,7 +65,7 @@ Not every session needs a major revelation. A relationship deepened, a practical
 
 When the Party encounters a meaningful question, unresolved relationship, or personal mystery, record what was actually established and why it mattered. A recurring object, an unexplained absence, or an unfinished promise may acquire significance long after its first appearance.
 
-Track the opportunities for those questions to return, but don't force their resolution. A payoff should follow from what the characters have experienced, and an unresolved relationship can remain unresolved when that is the truthful consequence of play. Note whether each promise is open, paid, or deliberately continuing; never mark one paid merely because a page could supply its payoff.
+Track the opportunities for those questions to return, but don't force their resolution. A payoff should follow from what the characters have experienced, and an unresolved relationship can remain unresolved when that is the truthful consequence of play. Note whether each promise is open, paid, or deliberately continuing; never mark one paid merely because a page could supply its payoff. The selected PC's forgotten sister is one such promise; see [Integrating Player Characters](/docs/running/integrating-player-characters/).
 
 **Required information must remain discoverable. Optional emotional payoffs must remain earned.**
 
